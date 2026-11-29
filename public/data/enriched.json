@@ -8430,5 +8430,50 @@
     "addedAt": "2026-11-26T17:40:50.271Z",
     "updatedAt": "2026-11-26T17:40:50.271Z",
     "lastChecked": "2026-11-29T14:53:21.793Z"
+  },
+  {
+    "tmdbId": 1917,
+    "title": "Qui a tué Bambi ?",
+    "year": "2003",
+    "director": "Gilles Marchand",
+    "poster": "https://image.tmdb.org/t/p/w500/wxoqcgk4i99WkMmqKCw4xwUqP2c.jpg",
+    "synopsis": "Isabelle, jeune élève-infirmière, fait un stage dans le service de chirurgie où travaille sa cousine Véronique. La nuit, dans les couloirs du grand hôpital, elle croise le docteur Philipp. Prise de vertige, elle s’évanouit devant lui. Dans les jours qui suivent, alors que ses malaises se répètent, Isabelle est de plus en plus intriguée par ce chirurgien qui semble hanter l’hôpital, de jour comme de nuit, et qui s’intéresse de près à ses troubles.\r Elle est persuadée qu’il cache quelque chose.",
+    "genres": [
+      "Thriller"
+    ],
+    "cast": [
+      "Laurent Lucas",
+      "Sophie Quinton",
+      "Catherine Jacob",
+      "Yasmine Belmadi",
+      "Michèle Moretti"
+    ],
+    "tmdbRating": 6,
+    "tmdbVotes": 41,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0326036",
+    "letterboxdUrl": "https://letterboxd.com/tmdb/1917/",
+    "providers": {
+      "abonnement": [
+        "Cine+ OCS Amazon Channel "
+      ],
+      "vod": [
+        "Molotov TV",
+        "SFR Play",
+        "Apple TV Store",
+        "Orange VOD",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "VIVA by videofutur",
+        "Premiere Max"
+      ]
+    },
+    "availableSince": "2026-11-29T19:54:58.144Z",
+    "wantedBy": null,
+    "addedAt": "2026-11-29T19:54:56.138Z",
+    "updatedAt": "2026-11-29T19:54:56.138Z",
+    "lastChecked": "2026-11-29T19:54:58.144Z"
   }
 ]
