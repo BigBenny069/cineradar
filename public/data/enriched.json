@@ -8480,5 +8480,50 @@
     "addedAt": "2026-11-29T19:54:56.138Z",
     "updatedAt": "2026-11-29T19:54:56.138Z",
     "lastChecked": "2026-11-29T19:59:04.133Z"
+  },
+  {
+    "tmdbId": 1275779,
+    "title": "Disclosure Day",
+    "year": "2026",
+    "director": "Steven Spielberg",
+    "poster": "https://image.tmdb.org/t/p/w500/8GRMeKaDFnuzXBzqGiDMzCFDnwQ.jpg",
+    "synopsis": "Si vous découvriez que nous ne sommes pas seuls, si quelqu'un vous le montrait, vous le prouvait, cela vous effraierait-il ?",
+    "genres": [
+      "Science-Fiction",
+      "Thriller"
+    ],
+    "cast": [
+      "Emily Blunt",
+      "Josh O'Connor",
+      "Colin Firth",
+      "Eve Hewson",
+      "Colman Domingo"
+    ],
+    "tmdbRating": 7.398,
+    "tmdbVotes": 4105,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt15047880",
+    "letterboxdUrl": "https://letterboxd.com/film/disclosure-day/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "TF1+",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max",
+        "ARTE VOD"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-11-29T22:17:20.478Z",
+    "updatedAt": "2026-11-29T22:17:20.478Z",
+    "lastChecked": "2026-11-29T22:17:22.311Z"
   }
 ]
