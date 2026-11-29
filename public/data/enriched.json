@@ -8525,5 +8525,49 @@
     "addedAt": "2026-11-29T22:17:20.478Z",
     "updatedAt": "2026-11-29T22:17:20.478Z",
     "lastChecked": "2026-11-29T22:17:22.311Z"
+  },
+  {
+    "tmdbId": 1325734,
+    "title": "The Drama",
+    "year": "2026",
+    "director": "Kristoffer Borgli",
+    "poster": "https://image.tmdb.org/t/p/w500/37r0FZuv9OAQgMApDoJ8gvd5LWs.jpg",
+    "synopsis": "Un couple comblé voit son bonheur mis à l’épreuve lorsqu’un rebondissement inattendu vient tout bouleverser à une semaine de son mariage.",
+    "genres": [
+      "Romance",
+      "Comédie",
+      "Drame"
+    ],
+    "cast": [
+      "Zendaya",
+      "Robert Pattinson",
+      "Alana Haim",
+      "Mamoudou Athie",
+      "Hailey Benton Gates"
+    ],
+    "tmdbRating": 6.913,
+    "tmdbVotes": 2134,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt33071426",
+    "letterboxdUrl": "https://letterboxd.com/film/the-drama/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-11-29T22:17:52.467Z",
+    "updatedAt": "2026-11-29T22:17:52.467Z",
+    "lastChecked": "2026-11-29T22:17:54.093Z"
   }
 ]
