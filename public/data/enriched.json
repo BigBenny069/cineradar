@@ -8569,5 +8569,50 @@
     "addedAt": "2026-11-29T22:17:52.467Z",
     "updatedAt": "2026-11-29T22:17:52.467Z",
     "lastChecked": "2026-11-29T22:24:34.503Z"
+  },
+  {
+    "tmdbId": 16642,
+    "title": "Les Moissons du ciel",
+    "year": "1978",
+    "director": "Terrence Malick",
+    "poster": "https://image.tmdb.org/t/p/w500/z0LD6ae6KzlnOGYqmAzIgxhEHgq.jpg",
+    "synopsis": "Ouvrier dans une aciérie, Bill s'enfuit de Chicago, emmenant avec lui sa jeune sœur, Linda, et Abby, sa compagne. Tous trois arrivent au Texas au moment où commencent les moissons. Ils sont embauchés chez un riche propriétaire terrien, Chuck. Celui-ci remarque bientôt la beauté d'Abby, que Bill, pour simplifier les choses, fait passer pour sa sœur. Bientôt, le paysan improvisé apprend que Chuck est condamné par la maladie. Sans aucun état d'âme, il pousse Abby à répondre aux avances de Chuck. Un mariage est bientôt projeté pour sceller leur union. Toutefois, avec le temps, Abby finit par s'attacher à cette étrange personnalité, au grand désespoir de Bill...",
+    "genres": [
+      "Drame",
+      "Romance"
+    ],
+    "cast": [
+      "Richard Gere",
+      "Brooke Adams",
+      "Sam Shepard",
+      "Linda Manz",
+      "Robert J. Wilke"
+    ],
+    "tmdbRating": 7.475,
+    "tmdbVotes": 1243,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0077405",
+    "letterboxdUrl": "https://letterboxd.com/film/days-of-heaven/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "LaCinetek",
+        "Apple TV Store",
+        "Orange VOD",
+        "YouTube",
+        "Rakuten TV",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "VIVA by videofutur",
+        "Premiere Max"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-11-30T16:35:08.744Z",
+    "updatedAt": "2026-11-30T16:35:08.744Z",
+    "lastChecked": "2026-11-30T16:35:10.969Z"
   }
 ]
