@@ -19,8 +19,8 @@
     ],
     "tmdbRating": 7.666,
     "tmdbVotes": 831,
-    "letterboxdRating": 4.23,
-    "letterboxdVotes": 91744,
+    "letterboxdRating": 4.24,
+    "letterboxdVotes": 91779,
     "imdbId": "tt0119250",
     "letterboxdUrl": "https://letterboxd.com/film/fireworks-1997/",
     "providers": {
@@ -33,7 +33,7 @@
     "wantedBy": null,
     "addedAt": null,
     "updatedAt": null,
-    "lastChecked": "2026-11-30T17:58:57.386Z"
+    "lastChecked": "2026-12-01T17:28:48.184Z"
   },
   {
     "tmdbId": 1091,
@@ -55,9 +55,9 @@
       "Keith David"
     ],
     "tmdbRating": 8.1,
-    "tmdbVotes": 8495,
+    "tmdbVotes": 8499,
     "letterboxdRating": 4.35,
-    "letterboxdVotes": 1554433,
+    "letterboxdVotes": 1555326,
     "imdbId": "tt0084787",
     "letterboxdUrl": "https://letterboxd.com/film/the-thing/",
     "providers": {
@@ -82,7 +82,7 @@
     "wantedBy": null,
     "addedAt": null,
     "updatedAt": null,
-    "lastChecked": "2026-11-30T17:58:57.724Z"
+    "lastChecked": "2026-12-01T17:28:48.584Z"
   },
   {
     "tmdbId": 440161,
@@ -103,10 +103,10 @@
       "Riz Ahmed",
       "Rebecca Root"
     ],
-    "tmdbRating": 6.831,
+    "tmdbRating": 6.8,
     "tmdbVotes": 2196,
     "letterboxdRating": 3.57,
-    "letterboxdVotes": 97464,
+    "letterboxdVotes": 97487,
     "imdbId": "tt4971344",
     "letterboxdUrl": "https://letterboxd.com/film/the-sisters-brothers/",
     "providers": {
@@ -129,7 +129,7 @@
     "wantedBy": null,
     "addedAt": null,
     "updatedAt": null,
-    "lastChecked": "2026-11-30T17:58:58.468Z"
+    "lastChecked": "2026-12-01T17:28:49.078Z"
   },
   {
     "tmdbId": 1092,
@@ -149,10 +149,10 @@
       "Orson Welles",
       "Paul Hörbiger"
     ],
-    "tmdbRating": 7.889,
-    "tmdbVotes": 2237,
+    "tmdbRating": 7.888,
+    "tmdbVotes": 2238,
     "letterboxdRating": 4.24,
-    "letterboxdVotes": 214693,
+    "letterboxdVotes": 214804,
     "imdbId": "tt0041959",
     "letterboxdUrl": "https://letterboxd.com/film/the-third-man/",
     "providers": {
@@ -177,7 +177,7 @@
     "wantedBy": null,
     "addedAt": null,
     "updatedAt": null,
-    "lastChecked": "2026-11-30T17:58:59.113Z"
+    "lastChecked": "2026-12-01T17:28:49.549Z"
   },
   {
     "tmdbId": 11547,
@@ -199,7 +199,7 @@
     "tmdbRating": 5.679,
     "tmdbVotes": 1522,
     "letterboxdRating": 2.72,
-    "letterboxdVotes": 106601,
+    "letterboxdVotes": 106623,
     "imdbId": "tt0303816",
     "letterboxdUrl": "https://letterboxd.com/film/cabin-fever/",
     "providers": {
@@ -218,7 +218,7 @@
     "wantedBy": null,
     "addedAt": null,
     "updatedAt": null,
-    "lastChecked": "2026-11-30T17:58:59.589Z"
+    "lastChecked": "2026-12-01T17:28:50.004Z"
   },
   {
     "tmdbId": 399170,
@@ -239,9 +239,9 @@
       "Katie Holmes"
     ],
     "tmdbRating": 6.742,
-    "tmdbVotes": 4046,
+    "tmdbVotes": 4048,
     "letterboxdRating": 3.56,
-    "letterboxdVotes": 311847,
+    "letterboxdVotes": 311923,
     "imdbId": "tt5439796",
     "letterboxdUrl": "https://letterboxd.com/film/logan-lucky/",
     "providers": {
@@ -263,13 +263,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/logan-lucky",
-      "checkedAt": "2026-11-30T17:58:59.838Z"
+      "checkedAt": "2026-12-01T17:28:50.243Z"
     },
     "availableSince": "2026-11-23T08:37:51.495Z",
     "wantedBy": null,
     "addedAt": "2026-08-09T16:08:52.772Z",
     "updatedAt": "2026-08-09T16:08:52.772Z",
-    "lastChecked": "2026-11-30T17:59:00.183Z"
+    "lastChecked": "2026-12-01T17:28:50.450Z"
   },
   {
     "tmdbId": 221,
@@ -291,7 +291,7 @@
     "tmdbRating": 7.482,
     "tmdbVotes": 1864,
     "letterboxdRating": 3.82,
-    "letterboxdVotes": 203760,
+    "letterboxdVotes": 203907,
     "imdbId": "tt0048545",
     "letterboxdUrl": "https://letterboxd.com/film/rebel-without-a-cause/",
     "providers": {
@@ -317,7 +317,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-09T16:10:02.797Z",
     "updatedAt": "2026-08-09T16:10:02.797Z",
-    "lastChecked": "2026-11-30T17:59:01.064Z"
+    "lastChecked": "2026-12-01T17:28:51.147Z"
   },
   {
     "tmdbId": 2614,
@@ -341,7 +341,7 @@
     "tmdbRating": 6.819,
     "tmdbVotes": 1499,
     "letterboxdRating": 3.5,
-    "letterboxdVotes": 45554,
+    "letterboxdVotes": 45561,
     "imdbId": "tt0093260",
     "letterboxdUrl": "https://letterboxd.com/film/innerspace/",
     "providers": {
@@ -363,7 +363,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-09T16:34:02.844Z",
     "updatedAt": "2026-08-09T16:34:02.844Z",
-    "lastChecked": "2026-11-30T17:59:02.009Z"
+    "lastChecked": "2026-12-01T17:28:52.061Z"
   },
   {
     "tmdbId": 551,
@@ -386,8 +386,8 @@
     ],
     "tmdbRating": 7.156,
     "tmdbVotes": 1086,
-    "letterboxdRating": 3.52,
-    "letterboxdVotes": 34629,
+    "letterboxdRating": 3.53,
+    "letterboxdVotes": 34637,
     "imdbId": "tt0069113",
     "letterboxdUrl": "https://letterboxd.com/film/the-poseidon-adventure/",
     "providers": {
@@ -405,7 +405,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-09T19:30:27.136Z",
     "updatedAt": "2026-08-09T19:30:27.136Z",
-    "lastChecked": "2026-11-30T17:59:02.967Z"
+    "lastChecked": "2026-12-01T17:28:53.019Z"
   },
   {
     "tmdbId": 27932,
@@ -429,7 +429,7 @@
     "tmdbRating": 5.755,
     "tmdbVotes": 314,
     "letterboxdRating": 2.91,
-    "letterboxdVotes": 7830,
+    "letterboxdVotes": 7834,
     "imdbId": "tt0071110",
     "letterboxdUrl": "https://letterboxd.com/film/airport-1975/",
     "providers": {
@@ -444,7 +444,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-09T19:38:27.239Z",
     "updatedAt": "2026-08-09T19:38:27.239Z",
-    "lastChecked": "2026-11-30T17:59:03.401Z"
+    "lastChecked": "2026-12-01T17:28:53.322Z"
   },
   {
     "tmdbId": 24929,
@@ -467,7 +467,7 @@
     "tmdbRating": 6.4,
     "tmdbVotes": 734,
     "letterboxdRating": 2.81,
-    "letterboxdVotes": 26100,
+    "letterboxdVotes": 26107,
     "imdbId": "tt0095990",
     "letterboxdUrl": "https://letterboxd.com/film/return-of-the-living-dead-part-ii/",
     "providers": {
@@ -482,7 +482,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-13T21:55:35.358Z",
     "updatedAt": "2026-08-13T21:55:35.358Z",
-    "lastChecked": "2026-11-30T17:59:04.333Z"
+    "lastChecked": "2026-12-01T17:28:54.011Z"
   },
   {
     "tmdbId": 109428,
@@ -502,9 +502,9 @@
       "Elizabeth Blackmore"
     ],
     "tmdbRating": 6.673,
-    "tmdbVotes": 5478,
+    "tmdbVotes": 5479,
     "letterboxdRating": 3.4,
-    "letterboxdVotes": 534699,
+    "letterboxdVotes": 534877,
     "imdbId": "tt1288558",
     "letterboxdUrl": "https://letterboxd.com/film/evil-dead/",
     "providers": {
@@ -526,7 +526,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-13T21:59:08.036Z",
     "updatedAt": "2026-08-13T21:59:08.036Z",
-    "lastChecked": "2026-11-30T17:59:04.944Z"
+    "lastChecked": "2026-12-01T17:28:54.549Z"
   },
   {
     "tmdbId": 713704,
@@ -547,9 +547,9 @@
       "Nell Fisher"
     ],
     "tmdbRating": 6.946,
-    "tmdbVotes": 4134,
+    "tmdbVotes": 4135,
     "letterboxdRating": 3.15,
-    "letterboxdVotes": 984925,
+    "letterboxdVotes": 985249,
     "imdbId": "tt13345606",
     "letterboxdUrl": "https://letterboxd.com/film/evil-dead-rise/",
     "providers": {
@@ -571,7 +571,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-13T22:00:03.051Z",
     "updatedAt": "2026-08-13T22:00:03.051Z",
-    "lastChecked": "2026-11-30T17:59:05.540Z"
+    "lastChecked": "2026-12-01T17:28:55.073Z"
   },
   {
     "tmdbId": 270303,
@@ -592,9 +592,9 @@
       "Olivia Luccardi"
     ],
     "tmdbRating": 6.581,
-    "tmdbVotes": 7293,
+    "tmdbVotes": 7295,
     "letterboxdRating": 3.37,
-    "letterboxdVotes": 971839,
+    "letterboxdVotes": 972149,
     "imdbId": "tt3235888",
     "letterboxdUrl": "https://letterboxd.com/film/it-follows/",
     "providers": {
@@ -614,7 +614,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-14T17:23:35.231Z",
     "updatedAt": "2026-08-14T17:23:35.231Z",
-    "lastChecked": "2026-11-30T17:59:05.947Z"
+    "lastChecked": "2026-12-01T17:28:55.365Z"
   },
   {
     "tmdbId": 11533,
@@ -638,7 +638,7 @@
     "tmdbRating": 7.18,
     "tmdbVotes": 737,
     "letterboxdRating": 3.65,
-    "letterboxdVotes": 55246,
+    "letterboxdVotes": 55265,
     "imdbId": "tt0057197",
     "letterboxdUrl": "https://letterboxd.com/film/jason-and-the-argonauts/",
     "providers": {
@@ -653,7 +653,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-14T22:10:28.023Z",
     "updatedAt": "2026-08-14T22:10:28.023Z",
-    "lastChecked": "2026-11-30T17:59:06.560Z"
+    "lastChecked": "2026-12-01T17:28:56.005Z"
   },
   {
     "tmdbId": 38985,
@@ -675,9 +675,9 @@
       "Ramon Bieri"
     ],
     "tmdbRating": 7.484,
-    "tmdbVotes": 734,
+    "tmdbVotes": 735,
     "letterboxdRating": 4.27,
-    "letterboxdVotes": 176758,
+    "letterboxdVotes": 176853,
     "imdbId": "tt0076740",
     "letterboxdUrl": "https://boxd.it/14J6",
     "providers": {
@@ -688,7 +688,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-16T08:52:30.243Z",
     "updatedAt": "2026-08-16T08:52:30.243Z",
-    "lastChecked": "2026-11-30T17:59:07.558Z"
+    "lastChecked": "2026-12-01T17:28:56.791Z"
   },
   {
     "tmdbId": 289,
@@ -709,9 +709,9 @@
       "Conrad Veidt"
     ],
     "tmdbRating": 8.142,
-    "tmdbVotes": 6369,
+    "tmdbVotes": 6371,
     "letterboxdRating": 4.28,
-    "letterboxdVotes": 915324,
+    "letterboxdVotes": 915775,
     "imdbId": "tt0034583",
     "letterboxdUrl": "https://boxd.it/2aG0",
     "providers": {
@@ -735,7 +735,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-16T20:03:44.201Z",
     "updatedAt": "2026-08-16T20:03:44.201Z",
-    "lastChecked": "2026-11-30T17:59:08.066Z"
+    "lastChecked": "2026-12-01T17:28:57.307Z"
   },
   {
     "tmdbId": 15,
@@ -756,9 +756,9 @@
       "George Coulouris"
     ],
     "tmdbRating": 7.962,
-    "tmdbVotes": 6374,
+    "tmdbVotes": 6376,
     "letterboxdRating": 4.19,
-    "letterboxdVotes": 709959,
+    "letterboxdVotes": 710311,
     "imdbId": "tt0033467",
     "letterboxdUrl": "https://boxd.it/71O",
     "providers": {
@@ -784,7 +784,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-16T20:05:21.291Z",
     "updatedAt": "2026-08-16T20:05:21.291Z",
-    "lastChecked": "2026-11-30T17:59:08.759Z"
+    "lastChecked": "2026-12-01T17:28:57.745Z"
   },
   {
     "tmdbId": 916,
@@ -805,10 +805,10 @@
       "Don Gordon",
       "Robert Duvall"
     ],
-    "tmdbRating": 7.165,
-    "tmdbVotes": 1378,
+    "tmdbRating": 7.2,
+    "tmdbVotes": 1379,
     "letterboxdRating": 3.74,
-    "letterboxdVotes": 88582,
+    "letterboxdVotes": 88632,
     "imdbId": "tt0062765",
     "letterboxdUrl": "https://boxd.it/29i2",
     "providers": {
@@ -829,7 +829,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-17T20:18:42.224Z",
     "updatedAt": "2026-08-17T20:18:42.224Z",
-    "lastChecked": "2026-11-30T17:59:09.505Z"
+    "lastChecked": "2026-12-01T17:28:58.364Z"
   },
   {
     "tmdbId": 438674,
@@ -850,10 +850,10 @@
       "Michael Jai White",
       "Jennifer Carpenter"
     ],
-    "tmdbRating": 6.62,
-    "tmdbVotes": 1200,
+    "tmdbRating": 6.618,
+    "tmdbVotes": 1201,
     "letterboxdRating": 3.71,
-    "letterboxdVotes": 75105,
+    "letterboxdVotes": 75116,
     "imdbId": "tt6491178",
     "letterboxdUrl": "https://letterboxd.com/film/dragged-across-concrete/",
     "providers": {
@@ -871,7 +871,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-18T04:27:32.650Z",
     "updatedAt": "2026-08-18T04:27:32.650Z",
-    "lastChecked": "2026-11-30T17:59:09.941Z"
+    "lastChecked": "2026-12-01T17:28:58.865Z"
   },
   {
     "tmdbId": 20424,
@@ -905,7 +905,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-08-21T20:04:27.588Z",
     "updatedAt": "2026-08-21T20:04:27.588Z",
-    "lastChecked": "2026-11-30T17:59:10.212Z"
+    "lastChecked": "2026-12-01T17:28:59.153Z"
   },
   {
     "tmdbId": 1124142,
@@ -929,7 +929,7 @@
     "tmdbRating": 6.6,
     "tmdbVotes": 146,
     "letterboxdRating": 3.41,
-    "letterboxdVotes": 37641,
+    "letterboxdVotes": 37725,
     "imdbId": "tt27706593",
     "letterboxdUrl": "https://letterboxd.com/film/the-rivals-of-amziah-king/",
     "providers": {
@@ -940,7 +940,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-08-21T20:11:46.030Z",
     "updatedAt": "2026-08-21T20:11:46.030Z",
-    "lastChecked": "2026-11-30T17:59:10.586Z"
+    "lastChecked": "2026-12-01T17:28:59.460Z"
   },
   {
     "tmdbId": 60033,
@@ -963,8 +963,8 @@
     ],
     "tmdbRating": 5.235,
     "tmdbVotes": 34,
-    "letterboxdRating": 4.23,
-    "letterboxdVotes": 91744,
+    "letterboxdRating": 4.24,
+    "letterboxdVotes": 91779,
     "imdbId": "tt0117898",
     "letterboxdUrl": "https://letterboxd.com/film/fireworks-1997/",
     "providers": {
@@ -977,7 +977,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-08-21T20:11:46.100Z",
     "updatedAt": "2026-08-21T20:11:46.100Z",
-    "lastChecked": "2026-11-30T17:59:10.995Z"
+    "lastChecked": "2026-12-01T17:28:59.830Z"
   },
   {
     "tmdbId": 83666,
@@ -999,9 +999,9 @@
       "Bill Murray"
     ],
     "tmdbRating": 7.678,
-    "tmdbVotes": 6601,
+    "tmdbVotes": 6602,
     "letterboxdRating": 4.03,
-    "letterboxdVotes": 1146230,
+    "letterboxdVotes": 1146484,
     "imdbId": "tt1748122",
     "letterboxdUrl": "https://letterboxd.com/film/moonrise-kingdom/",
     "providers": {
@@ -1026,13 +1026,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/moonrise-kingdom",
-      "checkedAt": "2026-11-30T17:59:11.216Z"
+      "checkedAt": "2026-12-01T17:29:00.145Z"
     },
     "availableSince": "2026-11-23T08:38:02.930Z",
     "wantedBy": "benoit",
     "addedAt": "2026-08-21T20:11:46.244Z",
     "updatedAt": "2026-08-21T20:11:46.244Z",
-    "lastChecked": "2026-11-30T17:59:11.427Z"
+    "lastChecked": "2026-12-01T17:29:00.233Z"
   },
   {
     "tmdbId": 12101,
@@ -1056,7 +1056,7 @@
     "tmdbRating": 6.92,
     "tmdbVotes": 1540,
     "letterboxdRating": 3.5,
-    "letterboxdVotes": 72823,
+    "letterboxdVotes": 72852,
     "imdbId": "tt0070723",
     "letterboxdUrl": "https://letterboxd.com/film/soylent-green/",
     "providers": {
@@ -1079,7 +1079,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-08-21T20:11:46.827Z",
     "updatedAt": "2026-08-21T20:11:46.827Z",
-    "lastChecked": "2026-11-30T17:59:12.065Z"
+    "lastChecked": "2026-12-01T17:29:00.770Z"
   },
   {
     "tmdbId": 11592,
@@ -1102,7 +1102,7 @@
     "tmdbRating": 6.729,
     "tmdbVotes": 809,
     "letterboxdRating": 3.83,
-    "letterboxdVotes": 116235,
+    "letterboxdVotes": 116283,
     "imdbId": "tt0111127",
     "letterboxdUrl": "https://letterboxd.com/film/serial-mom/",
     "providers": {
@@ -1113,7 +1113,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-08-21T20:11:46.928Z",
     "updatedAt": "2026-08-21T20:11:46.928Z",
-    "lastChecked": "2026-11-30T17:59:12.582Z"
+    "lastChecked": "2026-12-01T17:29:01.181Z"
   },
   {
     "tmdbId": 31089,
@@ -1135,7 +1135,7 @@
     "tmdbRating": 8,
     "tmdbVotes": 4,
     "letterboxdRating": 4.08,
-    "letterboxdVotes": 30532,
+    "letterboxdVotes": 30552,
     "imdbId": "tt0125680",
     "letterboxdUrl": "https://letterboxd.com/film/bullet-in-the-head/",
     "providers": {
@@ -1146,7 +1146,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-08-21T20:11:47.000Z",
     "updatedAt": "2026-08-21T20:11:47.000Z",
-    "lastChecked": "2026-11-30T17:59:13.107Z"
+    "lastChecked": "2026-12-01T17:29:01.639Z"
   },
   {
     "tmdbId": 38643,
@@ -1165,7 +1165,7 @@
     "tmdbRating": 7.6,
     "tmdbVotes": 70,
     "letterboxdRating": 4.09,
-    "letterboxdVotes": 12362,
+    "letterboxdVotes": 12364,
     "imdbId": "tt0379357",
     "letterboxdUrl": "https://letterboxd.com/film/los-angeles-plays-itself/",
     "providers": {
@@ -1178,7 +1178,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-08-21T20:11:47.110Z",
     "updatedAt": "2026-08-21T20:11:47.110Z",
-    "lastChecked": "2026-11-30T17:59:13.467Z"
+    "lastChecked": "2026-12-01T17:29:02.034Z"
   },
   {
     "tmdbId": 294963,
@@ -1199,10 +1199,10 @@
       "Matthew Fox",
       "Lili Simmons"
     ],
-    "tmdbRating": 6.894,
-    "tmdbVotes": 2709,
+    "tmdbRating": 6.895,
+    "tmdbVotes": 2711,
     "letterboxdRating": 3.62,
-    "letterboxdVotes": 216809,
+    "letterboxdVotes": 216873,
     "imdbId": "tt2494362",
     "letterboxdUrl": "https://letterboxd.com/film/bone-tomahawk/",
     "providers": {
@@ -1219,7 +1219,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-08-21T20:11:47.566Z",
     "updatedAt": "2026-08-21T20:11:47.566Z",
-    "lastChecked": "2026-11-30T17:59:13.908Z"
+    "lastChecked": "2026-12-01T17:29:02.462Z"
   },
   {
     "tmdbId": 1119449,
@@ -1242,9 +1242,9 @@
       "Zazie Beetz"
     ],
     "tmdbRating": 7.103,
-    "tmdbVotes": 1258,
+    "tmdbVotes": 1261,
     "letterboxdRating": 3.37,
-    "letterboxdVotes": 345528,
+    "letterboxdVotes": 345883,
     "imdbId": "tt1341338",
     "letterboxdUrl": "https://letterboxd.com/film/good-luck-have-fun-dont-die/",
     "providers": {
@@ -1264,7 +1264,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-08-21T20:11:48.066Z",
     "updatedAt": "2026-08-21T20:11:48.066Z",
-    "lastChecked": "2026-11-30T17:59:14.316Z"
+    "lastChecked": "2026-12-01T17:29:02.913Z"
   },
   {
     "tmdbId": 687163,
@@ -1284,10 +1284,10 @@
       "Lionel Boyce",
       "Milana Vayntrub"
     ],
-    "tmdbRating": 8.615,
-    "tmdbVotes": 9084,
+    "tmdbRating": 8.614,
+    "tmdbVotes": 9093,
     "letterboxdRating": 4.31,
-    "letterboxdVotes": 4858558,
+    "letterboxdVotes": 4863112,
     "imdbId": "tt12042730",
     "letterboxdUrl": "https://letterboxd.com/film/project-hail-mary/",
     "providers": {
@@ -1304,7 +1304,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-08-21T20:11:48.431Z",
     "updatedAt": "2026-08-21T20:11:48.431Z",
-    "lastChecked": "2026-11-30T17:59:14.763Z"
+    "lastChecked": "2026-12-01T17:29:03.328Z"
   },
   {
     "tmdbId": 11324,
@@ -1325,10 +1325,10 @@
       "Max von Sydow",
       "Michelle Williams"
     ],
-    "tmdbRating": 8.194,
-    "tmdbVotes": 26919,
+    "tmdbRating": 8.2,
+    "tmdbVotes": 26923,
     "letterboxdRating": 4.21,
-    "letterboxdVotes": 3978078,
+    "letterboxdVotes": 3980793,
     "imdbId": "tt1130884",
     "letterboxdUrl": "https://boxd.it/1U82",
     "providers": {
@@ -1350,7 +1350,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-22T20:05:56.869Z",
     "updatedAt": "2026-08-22T20:05:56.869Z",
-    "lastChecked": "2026-11-30T17:59:15.221Z"
+    "lastChecked": "2026-12-01T17:29:03.779Z"
   },
   {
     "tmdbId": 923,
@@ -1370,10 +1370,10 @@
       "Gaylen Ross",
       "David Crawford"
     ],
-    "tmdbRating": 7.481,
-    "tmdbVotes": 2435,
+    "tmdbRating": 7.48,
+    "tmdbVotes": 2436,
     "letterboxdRating": 3.95,
-    "letterboxdVotes": 215476,
+    "letterboxdVotes": 215541,
     "imdbId": "tt0077402",
     "letterboxdUrl": "https://letterboxd.com/film/dawn-of-the-dead/",
     "providers": {
@@ -1386,7 +1386,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-25T16:55:40.163Z",
     "updatedAt": "2026-08-25T16:55:40.163Z",
-    "lastChecked": "2026-11-30T17:59:15.840Z"
+    "lastChecked": "2026-12-01T17:29:04.142Z"
   },
   {
     "tmdbId": 27958,
@@ -1408,9 +1408,9 @@
       "Don Scardino"
     ],
     "tmdbRating": 6.599,
-    "tmdbVotes": 677,
+    "tmdbVotes": 678,
     "letterboxdRating": 3.59,
-    "letterboxdVotes": 111841,
+    "letterboxdVotes": 111886,
     "imdbId": "tt0080569",
     "letterboxdUrl": "https://letterboxd.com/film/cruising/",
     "providers": {
@@ -1431,7 +1431,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-25T16:57:52.142Z",
     "updatedAt": "2026-08-25T16:57:52.142Z",
-    "lastChecked": "2026-11-30T17:59:16.314Z"
+    "lastChecked": "2026-12-01T17:29:04.534Z"
   },
   {
     "tmdbId": 73567,
@@ -1455,7 +1455,7 @@
     "tmdbRating": 6.54,
     "tmdbVotes": 1664,
     "letterboxdRating": 3.5,
-    "letterboxdVotes": 81076,
+    "letterboxdVotes": 81111,
     "imdbId": "tt1726669",
     "letterboxdUrl": "https://letterboxd.com/film/killer-joe/",
     "providers": {
@@ -1474,7 +1474,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-25T16:58:45.279Z",
     "updatedAt": "2026-08-25T16:58:45.279Z",
-    "lastChecked": "2026-11-30T17:59:16.803Z"
+    "lastChecked": "2026-12-01T17:29:04.864Z"
   },
   {
     "tmdbId": 1240889,
@@ -1495,10 +1495,10 @@
       "Arthur Conti",
       "Eva Victor"
     ],
-    "tmdbRating": 6.1,
-    "tmdbVotes": 417,
+    "tmdbRating": 6.123,
+    "tmdbVotes": 418,
     "letterboxdRating": 3.62,
-    "letterboxdVotes": 524408,
+    "letterboxdVotes": 525223,
     "imdbId": "tt35298123",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1240889/",
     "providers": {
@@ -1514,7 +1514,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-27T09:43:15.489Z",
     "updatedAt": "2026-08-27T09:43:15.489Z",
-    "lastChecked": "2026-11-30T17:59:17.373Z"
+    "lastChecked": "2026-12-01T17:29:05.314Z"
   },
   {
     "tmdbId": 1191818,
@@ -1536,7 +1536,7 @@
     "tmdbRating": 6.3,
     "tmdbVotes": 22,
     "letterboxdRating": 3.04,
-    "letterboxdVotes": 8489,
+    "letterboxdVotes": 8492,
     "imdbId": "tt30495381",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1191818/",
     "providers": {
@@ -1547,7 +1547,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-27T09:06:23.466Z",
     "updatedAt": "2026-08-27T09:06:23.466Z",
-    "lastChecked": "2026-11-30T17:59:17.953Z"
+    "lastChecked": "2026-12-01T17:29:05.782Z"
   },
   {
     "tmdbId": 1666700,
@@ -1565,8 +1565,8 @@
     ],
     "tmdbRating": 7.4,
     "tmdbVotes": 7,
-    "letterboxdRating": 3.74,
-    "letterboxdVotes": 3742,
+    "letterboxdRating": 3.75,
+    "letterboxdVotes": 3749,
     "imdbId": "tt1864268",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1666700/",
     "providers": {
@@ -1577,7 +1577,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-27T09:07:43.464Z",
     "updatedAt": "2026-08-27T09:07:43.464Z",
-    "lastChecked": "2026-11-30T17:59:18.637Z"
+    "lastChecked": "2026-12-01T17:29:06.320Z"
   },
   {
     "tmdbId": 1182935,
@@ -1601,7 +1601,7 @@
     "tmdbRating": 6.1,
     "tmdbVotes": 20,
     "letterboxdRating": 3.24,
-    "letterboxdVotes": 16667,
+    "letterboxdVotes": 16679,
     "imdbId": "tt32359586",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1182935/",
     "providers": {
@@ -1612,7 +1612,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-27T09:08:23.366Z",
     "updatedAt": "2026-08-27T09:08:23.366Z",
-    "lastChecked": "2026-11-30T17:59:19.299Z"
+    "lastChecked": "2026-12-01T17:29:07.381Z"
   },
   {
     "tmdbId": 399057,
@@ -1634,9 +1634,9 @@
       "Sunny Suljic"
     ],
     "tmdbRating": 7,
-    "tmdbVotes": 4667,
+    "tmdbVotes": 4668,
     "letterboxdRating": 3.69,
-    "letterboxdVotes": 873372,
+    "letterboxdVotes": 873653,
     "imdbId": "tt5715874",
     "letterboxdUrl": "https://letterboxd.com/tmdb/399057/",
     "providers": {
@@ -1658,13 +1658,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/mise-a-mort-du-cerf-sacre",
-      "checkedAt": "2026-11-30T17:59:19.511Z"
+      "checkedAt": "2026-12-01T17:29:07.642Z"
     },
     "availableSince": "2026-11-23T08:38:11.207Z",
     "wantedBy": null,
     "addedAt": "2026-08-30T00:47:18.436Z",
     "updatedAt": "2026-08-30T00:47:18.436Z",
-    "lastChecked": "2026-11-30T17:59:19.799Z"
+    "lastChecked": "2026-12-01T17:29:07.808Z"
   },
   {
     "tmdbId": 42506,
@@ -1687,7 +1687,7 @@
     "tmdbRating": 7.096,
     "tmdbVotes": 204,
     "letterboxdRating": 3.75,
-    "letterboxdVotes": 28470,
+    "letterboxdVotes": 28482,
     "imdbId": "tt0150980",
     "letterboxdUrl": "https://letterboxd.com/tmdb/42506/",
     "providers": {
@@ -1703,7 +1703,7 @@
     "wantedBy": null,
     "addedAt": "2026-08-30T00:50:09.450Z",
     "updatedAt": "2026-08-30T00:50:09.450Z",
-    "lastChecked": "2026-11-30T17:59:20.225Z"
+    "lastChecked": "2026-12-01T17:29:08.275Z"
   },
   {
     "tmdbId": 576,
@@ -1722,10 +1722,10 @@
       "Jaime Sánchez",
       "Warren Oates"
     ],
-    "tmdbRating": 7.589,
-    "tmdbVotes": 1410,
+    "tmdbRating": 7.588,
+    "tmdbVotes": 1411,
     "letterboxdRating": 4.1,
-    "letterboxdVotes": 82005,
+    "letterboxdVotes": 82032,
     "imdbId": "tt0065214",
     "letterboxdUrl": "https://letterboxd.com/film/the-wild-bunch/",
     "providers": {
@@ -1747,7 +1747,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-08-31T06:03:53.362Z",
     "updatedAt": "2026-08-31T06:03:53.362Z",
-    "lastChecked": "2026-11-30T17:59:20.665Z"
+    "lastChecked": "2026-12-01T17:29:08.677Z"
   },
   {
     "tmdbId": 10747,
@@ -1766,10 +1766,10 @@
       "Bill McKinney",
       "John Vernon"
     ],
-    "tmdbRating": 7.456,
-    "tmdbVotes": 1373,
+    "tmdbRating": 7.454,
+    "tmdbVotes": 1374,
     "letterboxdRating": 3.89,
-    "letterboxdVotes": 71900,
+    "letterboxdVotes": 71927,
     "imdbId": "tt0075029",
     "letterboxdUrl": "https://letterboxd.com/film/the-outlaw-josey-wales/",
     "providers": {
@@ -1790,7 +1790,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-08-31T06:03:53.392Z",
     "updatedAt": "2026-08-31T06:03:53.392Z",
-    "lastChecked": "2026-11-30T17:59:21.033Z"
+    "lastChecked": "2026-12-01T17:29:09.150Z"
   },
   {
     "tmdbId": 882059,
@@ -1812,9 +1812,9 @@
       "Brett Gelman"
     ],
     "tmdbRating": 6.649,
-    "tmdbVotes": 914,
+    "tmdbVotes": 915,
     "letterboxdRating": 3.06,
-    "letterboxdVotes": 100578,
+    "letterboxdVotes": 100604,
     "imdbId": "tt13923084",
     "letterboxdUrl": "https://letterboxd.com/tmdb/882059/",
     "providers": {
@@ -1832,7 +1832,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-02T16:01:20.610Z",
     "updatedAt": "2026-09-02T16:01:20.610Z",
-    "lastChecked": "2026-11-30T17:59:21.537Z"
+    "lastChecked": "2026-12-01T17:29:09.767Z"
   },
   {
     "tmdbId": 756999,
@@ -1853,9 +1853,9 @@
       "E. Roger Mitchell"
     ],
     "tmdbRating": 7.496,
-    "tmdbVotes": 6245,
+    "tmdbVotes": 6248,
     "letterboxdRating": 3.34,
-    "letterboxdVotes": 1713319,
+    "letterboxdVotes": 1714033,
     "imdbId": "tt7144666",
     "letterboxdUrl": "https://letterboxd.com/tmdb/756999/",
     "providers": {
@@ -1879,7 +1879,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-02T21:31:18.494Z",
     "updatedAt": "2026-09-02T21:31:18.494Z",
-    "lastChecked": "2026-11-30T17:59:22.021Z"
+    "lastChecked": "2026-12-01T17:29:10.263Z"
   },
   {
     "tmdbId": 8740,
@@ -1902,7 +1902,7 @@
     "tmdbRating": 7.4,
     "tmdbVotes": 923,
     "letterboxdRating": 4.01,
-    "letterboxdVotes": 205250,
+    "letterboxdVotes": 205408,
     "imdbId": "tt0096163",
     "letterboxdUrl": "https://letterboxd.com/tmdb/8740/",
     "providers": {
@@ -1913,7 +1913,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-03T11:33:00.677Z",
     "updatedAt": "2026-09-03T11:33:00.677Z",
-    "lastChecked": "2026-11-30T17:59:22.587Z"
+    "lastChecked": "2026-12-01T17:29:10.749Z"
   },
   {
     "tmdbId": 15050,
@@ -1936,7 +1936,7 @@
     "tmdbRating": 6.2,
     "tmdbVotes": 294,
     "letterboxdRating": 3.17,
-    "letterboxdVotes": 9247,
+    "letterboxdVotes": 9253,
     "imdbId": "tt0085271",
     "letterboxdUrl": "https://letterboxd.com/tmdb/15050/",
     "providers": {
@@ -1950,7 +1950,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-04T07:27:43.641Z",
     "updatedAt": "2026-09-04T07:27:43.641Z",
-    "lastChecked": "2026-11-30T17:59:23.046Z"
+    "lastChecked": "2026-12-01T17:29:11.243Z"
   },
   {
     "tmdbId": 30959,
@@ -1974,7 +1974,7 @@
     "tmdbRating": 7.7,
     "tmdbVotes": 492,
     "letterboxdRating": 4.22,
-    "letterboxdVotes": 73393,
+    "letterboxdVotes": 73439,
     "imdbId": "tt0058279",
     "letterboxdUrl": "https://letterboxd.com/tmdb/30959/",
     "providers": {
@@ -1985,7 +1985,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-04T07:28:26.440Z",
     "updatedAt": "2026-09-04T07:28:26.440Z",
-    "lastChecked": "2026-11-30T17:59:23.516Z"
+    "lastChecked": "2026-12-01T17:29:11.700Z"
   },
   {
     "tmdbId": 28155,
@@ -2008,7 +2008,7 @@
     "tmdbRating": 5.324,
     "tmdbVotes": 91,
     "letterboxdRating": 2.84,
-    "letterboxdVotes": 4104,
+    "letterboxdVotes": 4106,
     "imdbId": "tt0077756",
     "letterboxdUrl": "https://letterboxd.com/tmdb/28155/",
     "providers": {
@@ -2019,7 +2019,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-04T07:29:51.345Z",
     "updatedAt": "2026-09-04T07:29:51.345Z",
-    "lastChecked": "2026-11-30T17:59:24.145Z"
+    "lastChecked": "2026-12-01T17:29:12.267Z"
   },
   {
     "tmdbId": 27302,
@@ -2055,7 +2055,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-04T07:30:32.812Z",
     "updatedAt": "2026-09-04T07:30:32.812Z",
-    "lastChecked": "2026-11-30T17:59:24.619Z"
+    "lastChecked": "2026-12-01T17:29:12.695Z"
   },
   {
     "tmdbId": 8005,
@@ -2074,10 +2074,10 @@
       "Amy Yasbeck",
       "Dave Chappelle"
     ],
-    "tmdbRating": 6.611,
-    "tmdbVotes": 2439,
+    "tmdbRating": 6.61,
+    "tmdbVotes": 2440,
     "letterboxdRating": 3.29,
-    "letterboxdVotes": 129912,
+    "letterboxdVotes": 129961,
     "imdbId": "tt0107977",
     "letterboxdUrl": "https://letterboxd.com/tmdb/8005/",
     "providers": {
@@ -2096,13 +2096,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/sacre-robin-des-bois",
-      "checkedAt": "2026-11-30T17:59:24.839Z"
+      "checkedAt": "2026-12-01T17:29:12.925Z"
     },
     "availableSince": "2026-11-23T08:38:16.560Z",
     "wantedBy": null,
     "addedAt": "2026-09-04T15:05:56.590Z",
     "updatedAt": "2026-09-04T15:05:56.590Z",
-    "lastChecked": "2026-11-30T17:59:24.993Z"
+    "lastChecked": "2026-12-01T17:29:13.080Z"
   },
   {
     "tmdbId": 1204680,
@@ -2125,9 +2125,9 @@
       "Martha Kelly"
     ],
     "tmdbRating": 8.162,
-    "tmdbVotes": 1595,
+    "tmdbVotes": 1599,
     "letterboxdRating": 3.8,
-    "letterboxdVotes": 700179,
+    "letterboxdVotes": 701190,
     "imdbId": "tt1756855",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1204680/",
     "providers": {
@@ -2147,7 +2147,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-05T17:13:07.348Z",
     "updatedAt": "2026-09-05T17:13:07.348Z",
-    "lastChecked": "2026-11-30T17:59:25.386Z"
+    "lastChecked": "2026-12-01T17:29:13.438Z"
   },
   {
     "tmdbId": 1514026,
@@ -2168,10 +2168,10 @@
       "Madison Skyy Polan",
       "Caleb Williams"
     ],
-    "tmdbRating": 6.7,
-    "tmdbVotes": 323,
+    "tmdbRating": 6.694,
+    "tmdbVotes": 325,
     "letterboxdRating": 3.07,
-    "letterboxdVotes": 448127,
+    "letterboxdVotes": 450203,
     "imdbId": "tt37281055",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1514026/",
     "providers": {
@@ -2182,7 +2182,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-05T17:13:52.460Z",
     "updatedAt": "2026-09-05T17:13:52.460Z",
-    "lastChecked": "2026-11-30T17:59:25.887Z"
+    "lastChecked": "2026-12-01T17:29:13.879Z"
   },
   {
     "tmdbId": 950028,
@@ -2203,10 +2203,10 @@
       "Edward Norton",
       "Rachel Thurow"
     ],
-    "tmdbRating": 7.184,
-    "tmdbVotes": 1026,
+    "tmdbRating": 7.188,
+    "tmdbVotes": 1027,
     "letterboxdRating": 3.91,
-    "letterboxdVotes": 1282236,
+    "letterboxdVotes": 1285575,
     "imdbId": "tt14173636",
     "letterboxdUrl": "https://letterboxd.com/tmdb/950028/",
     "providers": {
@@ -2217,7 +2217,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-05T17:16:15.302Z",
     "updatedAt": "2026-09-05T17:16:15.302Z",
-    "lastChecked": "2026-11-30T17:59:26.311Z"
+    "lastChecked": "2026-12-01T17:29:14.339Z"
   },
   {
     "tmdbId": 7227,
@@ -2241,7 +2241,7 @@
     "tmdbRating": 5.604,
     "tmdbVotes": 350,
     "letterboxdRating": 2.91,
-    "letterboxdVotes": 8666,
+    "letterboxdVotes": 8670,
     "imdbId": "tt0075648",
     "letterboxdUrl": "https://letterboxd.com/tmdb/7227/",
     "providers": {
@@ -2255,7 +2255,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-07T14:26:17.347Z",
     "updatedAt": "2026-09-07T14:26:17.347Z",
-    "lastChecked": "2026-11-30T17:59:26.811Z"
+    "lastChecked": "2026-12-01T17:29:14.931Z"
   },
   {
     "tmdbId": 8913,
@@ -2277,7 +2277,7 @@
     "tmdbRating": 6.7,
     "tmdbVotes": 2536,
     "letterboxdRating": 3.25,
-    "letterboxdVotes": 200123,
+    "letterboxdVotes": 200171,
     "imdbId": "tt0098084",
     "letterboxdUrl": "https://letterboxd.com/tmdb/8913/",
     "providers": {
@@ -2297,7 +2297,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-07T17:40:03.357Z",
     "updatedAt": "2026-09-07T17:40:03.357Z",
-    "lastChecked": "2026-11-30T17:59:27.325Z"
+    "lastChecked": "2026-12-01T17:29:15.403Z"
   },
   {
     "tmdbId": 23483,
@@ -2318,9 +2318,9 @@
       "Mark Strong"
     ],
     "tmdbRating": 7.124,
-    "tmdbVotes": 12836,
+    "tmdbVotes": 12838,
     "letterboxdRating": 3.53,
-    "letterboxdVotes": 869378,
+    "letterboxdVotes": 869686,
     "imdbId": "tt1250777",
     "letterboxdUrl": "https://letterboxd.com/tmdb/23483/",
     "providers": {
@@ -2341,7 +2341,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-08T20:37:38.850Z",
     "updatedAt": "2026-09-08T20:37:38.850Z",
-    "lastChecked": "2026-11-30T17:59:27.846Z"
+    "lastChecked": "2026-12-01T17:29:15.855Z"
   },
   {
     "tmdbId": 1050035,
@@ -2363,9 +2363,9 @@
       "Yuko Tanaka"
     ],
     "tmdbRating": 7.946,
-    "tmdbVotes": 1013,
+    "tmdbVotes": 1014,
     "letterboxdRating": 4.35,
-    "letterboxdVotes": 508678,
+    "letterboxdVotes": 508927,
     "imdbId": "tt23736044",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1050035/",
     "providers": {
@@ -2387,13 +2387,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/linnocence",
-      "checkedAt": "2026-11-30T17:59:28.144Z"
+      "checkedAt": "2026-12-01T17:29:16.153Z"
     },
     "availableSince": "2026-11-23T08:38:19.949Z",
     "wantedBy": null,
     "addedAt": "2026-09-11T18:20:45.287Z",
     "updatedAt": "2026-09-11T18:20:45.287Z",
-    "lastChecked": "2026-11-30T17:59:28.348Z"
+    "lastChecked": "2026-12-01T17:29:16.309Z"
   },
   {
     "tmdbId": 1547,
@@ -2417,7 +2417,7 @@
     "tmdbRating": 7.124,
     "tmdbVotes": 2460,
     "letterboxdRating": 3.68,
-    "letterboxdVotes": 413047,
+    "letterboxdVotes": 413196,
     "imdbId": "tt0093437",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1547/",
     "providers": {
@@ -2438,7 +2438,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-12T19:15:49.539Z",
     "updatedAt": "2026-09-12T19:15:49.539Z",
-    "lastChecked": "2026-11-30T17:59:28.923Z"
+    "lastChecked": "2026-12-01T17:29:16.786Z"
   },
   {
     "tmdbId": 37094,
@@ -2460,9 +2460,9 @@
       "Tuesday Weld"
     ],
     "tmdbRating": 7.403,
-    "tmdbVotes": 4371,
+    "tmdbVotes": 4372,
     "letterboxdRating": 3.7,
-    "letterboxdVotes": 237866,
+    "letterboxdVotes": 238010,
     "imdbId": "tt0106856",
     "letterboxdUrl": "https://letterboxd.com/tmdb/37094/",
     "providers": {
@@ -2485,7 +2485,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-12T19:16:47.408Z",
     "updatedAt": "2026-09-12T19:16:47.408Z",
-    "lastChecked": "2026-11-30T17:59:29.542Z"
+    "lastChecked": "2026-12-01T17:29:17.282Z"
   },
   {
     "tmdbId": 319,
@@ -2506,10 +2506,10 @@
       "Val Kilmer",
       "Gary Oldman"
     ],
-    "tmdbRating": 7.539,
-    "tmdbVotes": 3265,
+    "tmdbRating": 7.54,
+    "tmdbVotes": 3266,
     "letterboxdRating": 3.95,
-    "letterboxdVotes": 338751,
+    "letterboxdVotes": 338986,
     "imdbId": "tt0108399",
     "letterboxdUrl": "https://letterboxd.com/tmdb/319/",
     "providers": {
@@ -2527,7 +2527,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-12T19:21:44.291Z",
     "updatedAt": "2026-09-12T19:21:44.291Z",
-    "lastChecked": "2026-11-30T17:59:30.059Z"
+    "lastChecked": "2026-12-01T17:29:17.730Z"
   },
   {
     "tmdbId": 36095,
@@ -2548,10 +2548,10 @@
       "中川安奈",
       "Yukijirō Hotaru"
     ],
-    "tmdbRating": 7.6,
-    "tmdbVotes": 961,
+    "tmdbRating": 7.614,
+    "tmdbVotes": 962,
     "letterboxdRating": 4.28,
-    "letterboxdVotes": 441192,
+    "letterboxdVotes": 441455,
     "imdbId": "tt0123948",
     "letterboxdUrl": "https://letterboxd.com/tmdb/36095/",
     "providers": {
@@ -2564,7 +2564,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-13T05:42:57.714Z",
     "updatedAt": "2026-09-13T05:42:57.714Z",
-    "lastChecked": "2026-11-30T17:59:30.496Z"
+    "lastChecked": "2026-12-01T17:29:18.235Z"
   },
   {
     "tmdbId": 49797,
@@ -2584,10 +2584,10 @@
       "Cheon Ho-jin",
       "Oh San-ha"
     ],
-    "tmdbRating": 7.813,
-    "tmdbVotes": 3260,
+    "tmdbRating": 7.812,
+    "tmdbVotes": 3261,
     "letterboxdRating": 4.04,
-    "letterboxdVotes": 359674,
+    "letterboxdVotes": 359842,
     "imdbId": "tt1588170",
     "letterboxdUrl": "https://letterboxd.com/tmdb/49797/",
     "providers": {
@@ -2606,7 +2606,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-13T05:43:28.969Z",
     "updatedAt": "2026-09-13T05:43:28.969Z",
-    "lastChecked": "2026-11-30T17:59:30.946Z"
+    "lastChecked": "2026-12-01T17:29:18.832Z"
   },
   {
     "tmdbId": 31767,
@@ -2630,7 +2630,7 @@
     "tmdbRating": 7.5,
     "tmdbVotes": 519,
     "letterboxdRating": 4.28,
-    "letterboxdVotes": 232701,
+    "letterboxdVotes": 233309,
     "imdbId": "tt0066993",
     "letterboxdUrl": "https://letterboxd.com/tmdb/31767/",
     "providers": {
@@ -2641,7 +2641,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-13T05:43:59.244Z",
     "updatedAt": "2026-09-13T05:43:59.244Z",
-    "lastChecked": "2026-11-30T17:59:31.362Z"
+    "lastChecked": "2026-12-01T17:29:19.275Z"
   },
   {
     "tmdbId": 9013,
@@ -2665,7 +2665,7 @@
     "tmdbRating": 7.19,
     "tmdbVotes": 1381,
     "letterboxdRating": 3.88,
-    "letterboxdVotes": 133619,
+    "letterboxdVotes": 133661,
     "imdbId": "tt0095631",
     "letterboxdUrl": "https://letterboxd.com/tmdb/9013/",
     "providers": {
@@ -2685,7 +2685,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-13T06:23:21.245Z",
     "updatedAt": "2026-09-13T06:23:21.245Z",
-    "lastChecked": "2026-11-30T17:59:31.852Z"
+    "lastChecked": "2026-12-01T17:29:19.796Z"
   },
   {
     "tmdbId": 3078,
@@ -2705,10 +2705,10 @@
       "Roscoe Karns",
       "Jameson Thomas"
     ],
-    "tmdbRating": 7.829,
-    "tmdbVotes": 1489,
+    "tmdbRating": 7.828,
+    "tmdbVotes": 1490,
     "letterboxdRating": 4.19,
-    "letterboxdVotes": 154343,
+    "letterboxdVotes": 154421,
     "imdbId": "tt0025316",
     "letterboxdUrl": "https://letterboxd.com/tmdb/3078/",
     "providers": {
@@ -2729,7 +2729,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-13T06:26:10.120Z",
     "updatedAt": "2026-09-13T06:26:10.120Z",
-    "lastChecked": "2026-11-30T17:59:32.239Z"
+    "lastChecked": "2026-12-01T17:29:20.291Z"
   },
   {
     "tmdbId": 1585,
@@ -2750,10 +2750,10 @@
       "Thomas Mitchell",
       "Henry Travers"
     ],
-    "tmdbRating": 8.3,
-    "tmdbVotes": 5195,
+    "tmdbRating": 8.279,
+    "tmdbVotes": 5200,
     "letterboxdRating": 4.45,
-    "letterboxdVotes": 815511,
+    "letterboxdVotes": 816116,
     "imdbId": "tt0038650",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1585/",
     "providers": {
@@ -2777,7 +2777,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-13T06:26:34.765Z",
     "updatedAt": "2026-09-13T06:26:34.765Z",
-    "lastChecked": "2026-11-30T17:59:32.887Z"
+    "lastChecked": "2026-12-01T17:29:20.782Z"
   },
   {
     "tmdbId": 12493,
@@ -2800,9 +2800,9 @@
       "Isao Kimura"
     ],
     "tmdbRating": 8.384,
-    "tmdbVotes": 1248,
+    "tmdbVotes": 1249,
     "letterboxdRating": 4.61,
-    "letterboxdVotes": 240589,
+    "letterboxdVotes": 240711,
     "imdbId": "tt0057565",
     "letterboxdUrl": "https://letterboxd.com/tmdb/12493/",
     "providers": {
@@ -2818,7 +2818,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-13T06:28:40.348Z",
     "updatedAt": "2026-09-13T06:28:40.348Z",
-    "lastChecked": "2026-11-30T17:59:33.319Z"
+    "lastChecked": "2026-12-01T17:29:21.312Z"
   },
   {
     "tmdbId": 29259,
@@ -2842,7 +2842,7 @@
     "tmdbRating": 8.2,
     "tmdbVotes": 618,
     "letterboxdRating": 4.5,
-    "letterboxdVotes": 69558,
+    "letterboxdVotes": 69631,
     "imdbId": "tt0054407",
     "letterboxdUrl": "https://letterboxd.com/tmdb/29259/",
     "providers": {
@@ -2863,7 +2863,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-13T06:29:51.529Z",
     "updatedAt": "2026-09-13T06:29:51.529Z",
-    "lastChecked": "2026-11-30T17:59:33.804Z"
+    "lastChecked": "2026-12-01T17:29:21.721Z"
   },
   {
     "tmdbId": 2517,
@@ -2885,7 +2885,7 @@
     "tmdbRating": 8.018,
     "tmdbVotes": 712,
     "letterboxdRating": 4.42,
-    "letterboxdVotes": 146126,
+    "letterboxdVotes": 146237,
     "imdbId": "tt0408664",
     "letterboxdUrl": "https://letterboxd.com/tmdb/2517/",
     "providers": {
@@ -2898,7 +2898,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-13T06:30:52.654Z",
     "updatedAt": "2026-09-13T06:30:52.654Z",
-    "lastChecked": "2026-11-30T17:59:34.198Z"
+    "lastChecked": "2026-12-01T17:29:22.103Z"
   },
   {
     "tmdbId": 220289,
@@ -2919,9 +2919,9 @@
       "Elizabeth Gracen"
     ],
     "tmdbRating": 7.207,
-    "tmdbVotes": 3744,
+    "tmdbVotes": 3746,
     "letterboxdRating": 3.72,
-    "letterboxdVotes": 467894,
+    "letterboxdVotes": 468172,
     "imdbId": "tt2866360",
     "letterboxdUrl": "https://letterboxd.com/tmdb/220289/",
     "providers": {
@@ -2936,7 +2936,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-13T08:02:39.578Z",
     "updatedAt": "2026-09-13T08:02:39.578Z",
-    "lastChecked": "2026-11-30T17:59:34.675Z"
+    "lastChecked": "2026-12-01T17:29:22.705Z"
   },
   {
     "tmdbId": 293670,
@@ -2957,9 +2957,9 @@
       "Kim Hwan-hee"
     ],
     "tmdbRating": 7.403,
-    "tmdbVotes": 2259,
+    "tmdbVotes": 2261,
     "letterboxdRating": 3.98,
-    "letterboxdVotes": 355232,
+    "letterboxdVotes": 355382,
     "imdbId": "tt5215952",
     "letterboxdUrl": "https://letterboxd.com/tmdb/293670/",
     "providers": {
@@ -2978,7 +2978,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-13T08:31:32.899Z",
     "updatedAt": "2026-09-13T08:31:32.899Z",
-    "lastChecked": "2026-11-30T17:59:35.122Z"
+    "lastChecked": "2026-12-01T17:29:23.157Z"
   },
   {
     "tmdbId": 22970,
@@ -2999,9 +2999,9 @@
       "Anna Hutchison"
     ],
     "tmdbRating": 6.67,
-    "tmdbVotes": 9000,
+    "tmdbVotes": 9004,
     "letterboxdRating": 3.36,
-    "letterboxdVotes": 1000074,
+    "letterboxdVotes": 1000376,
     "imdbId": "tt1259521",
     "letterboxdUrl": "https://letterboxd.com/tmdb/22970/",
     "providers": {
@@ -3021,7 +3021,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-13T12:43:36.866Z",
     "updatedAt": "2026-09-13T12:43:36.866Z",
-    "lastChecked": "2026-11-30T17:59:35.704Z"
+    "lastChecked": "2026-12-01T17:29:23.585Z"
   },
   {
     "tmdbId": 1317149,
@@ -3044,7 +3044,7 @@
     "tmdbRating": 8.286,
     "tmdbVotes": 711,
     "letterboxdRating": 4.26,
-    "letterboxdVotes": 386298,
+    "letterboxdVotes": 386837,
     "imdbId": "tt31514146",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1317149/",
     "providers": {
@@ -3065,13 +3065,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/plus-fort-que-moi",
-      "checkedAt": "2026-11-30T17:59:35.995Z"
+      "checkedAt": "2026-12-01T17:29:23.921Z"
     },
     "availableSince": "2026-11-23T08:38:27.799Z",
     "wantedBy": null,
     "addedAt": "2026-09-13T17:01:27.081Z",
     "updatedAt": "2026-09-13T17:01:27.081Z",
-    "lastChecked": "2026-11-30T17:59:36.392Z"
+    "lastChecked": "2026-12-01T17:29:24.078Z"
   },
   {
     "tmdbId": 20770,
@@ -3092,10 +3092,10 @@
       "RuPaul",
       "Melanie Lynskey"
     ],
-    "tmdbRating": 7.127,
-    "tmdbVotes": 922,
+    "tmdbRating": 7.121,
+    "tmdbVotes": 923,
     "letterboxdRating": 4.02,
-    "letterboxdVotes": 1044973,
+    "letterboxdVotes": 1045554,
     "imdbId": "tt0179116",
     "letterboxdUrl": "https://letterboxd.com/tmdb/20770/",
     "providers": {
@@ -3109,7 +3109,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-13T17:01:40.120Z",
     "updatedAt": "2026-09-13T17:01:40.120Z",
-    "lastChecked": "2026-11-30T17:59:36.967Z"
+    "lastChecked": "2026-12-01T17:29:24.569Z"
   },
   {
     "tmdbId": 1052,
@@ -3133,7 +3133,7 @@
     "tmdbRating": 7.276,
     "tmdbVotes": 1450,
     "letterboxdRating": 3.76,
-    "letterboxdVotes": 164091,
+    "letterboxdVotes": 164177,
     "imdbId": "tt0060176",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1052/",
     "providers": {
@@ -3158,7 +3158,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-13T19:18:15.211Z",
     "updatedAt": "2026-09-13T19:18:15.211Z",
-    "lastChecked": "2026-11-30T17:59:37.534Z"
+    "lastChecked": "2026-12-01T17:29:24.951Z"
   },
   {
     "tmdbId": 850165,
@@ -3179,9 +3179,9 @@
       "Holt McCallany"
     ],
     "tmdbRating": 7.508,
-    "tmdbVotes": 1429,
+    "tmdbVotes": 1431,
     "letterboxdRating": 4.12,
-    "letterboxdVotes": 1123305,
+    "letterboxdVotes": 1123590,
     "imdbId": "tt21064584",
     "letterboxdUrl": "https://letterboxd.com/tmdb/850165/",
     "providers": {
@@ -3202,7 +3202,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-13T19:33:24.347Z",
     "updatedAt": "2026-09-13T19:33:24.347Z",
-    "lastChecked": "2026-11-30T17:59:38.050Z"
+    "lastChecked": "2026-12-01T17:29:25.366Z"
   },
   {
     "tmdbId": 27324,
@@ -3226,7 +3226,7 @@
     "tmdbRating": 6.7,
     "tmdbVotes": 770,
     "letterboxdRating": 3.69,
-    "letterboxdVotes": 202185,
+    "letterboxdVotes": 202292,
     "imdbId": "tt0286751",
     "letterboxdUrl": "https://letterboxd.com/tmdb/27324/",
     "providers": {
@@ -3239,7 +3239,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-14T06:49:32.953Z",
     "updatedAt": "2026-09-14T06:49:32.953Z",
-    "lastChecked": "2026-11-30T17:59:38.496Z"
+    "lastChecked": "2026-12-01T17:29:25.723Z"
   },
   {
     "tmdbId": 47620,
@@ -3263,7 +3263,7 @@
     "tmdbRating": 6,
     "tmdbVotes": 98,
     "letterboxdRating": 3.51,
-    "letterboxdVotes": 17540,
+    "letterboxdVotes": 17551,
     "imdbId": "tt0102687",
     "letterboxdUrl": "https://letterboxd.com/tmdb/47620/",
     "providers": {
@@ -3277,7 +3277,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-18T18:02:26.364Z",
     "updatedAt": "2026-09-18T18:02:26.364Z",
-    "lastChecked": "2026-11-30T17:59:39.038Z"
+    "lastChecked": "2026-12-01T17:29:26.342Z"
   },
   {
     "tmdbId": 32646,
@@ -3299,7 +3299,7 @@
     "tmdbRating": 6.9,
     "tmdbVotes": 376,
     "letterboxdRating": 3.94,
-    "letterboxdVotes": 104744,
+    "letterboxdVotes": 104792,
     "imdbId": "tt0114323",
     "letterboxdUrl": "https://letterboxd.com/tmdb/32646/",
     "providers": {
@@ -3316,7 +3316,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-18T18:02:59.050Z",
     "updatedAt": "2026-09-18T18:02:59.050Z",
-    "lastChecked": "2026-11-30T17:59:39.476Z"
+    "lastChecked": "2026-12-01T17:29:26.866Z"
   },
   {
     "tmdbId": 311,
@@ -3336,10 +3336,10 @@
       "Joe Pesci",
       "Burt Young"
     ],
-    "tmdbRating": 8.367,
-    "tmdbVotes": 6345,
+    "tmdbRating": 8.366,
+    "tmdbVotes": 6347,
     "letterboxdRating": 4.22,
-    "letterboxdVotes": 346136,
+    "letterboxdVotes": 346311,
     "imdbId": "tt0087843",
     "letterboxdUrl": "https://letterboxd.com/tmdb/311/",
     "providers": {
@@ -3360,7 +3360,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-20T12:41:45.175Z",
     "updatedAt": "2026-09-20T12:41:45.175Z",
-    "lastChecked": "2026-11-30T17:59:39.909Z",
+    "lastChecked": "2026-12-01T17:29:27.335Z",
     "reported": {
       "platforms": [
         "Disney Plus"
@@ -3397,10 +3397,10 @@
       "Sandra Bernhard",
       "Shelley Hack"
     ],
-    "tmdbRating": 7.762,
-    "tmdbVotes": 2730,
+    "tmdbRating": 7.763,
+    "tmdbVotes": 2731,
     "letterboxdRating": 4.24,
-    "letterboxdVotes": 470100,
+    "letterboxdVotes": 470270,
     "imdbId": "tt0085794",
     "letterboxdUrl": "https://letterboxd.com/tmdb/262/",
     "providers": {
@@ -3424,7 +3424,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-20T16:06:54.091Z",
     "updatedAt": "2026-09-20T16:06:54.091Z",
-    "lastChecked": "2026-11-30T17:59:40.357Z",
+    "lastChecked": "2026-12-01T17:29:27.779Z",
     "reported": {
       "platforms": [
         "Disney Plus"
@@ -3464,7 +3464,7 @@
     "tmdbRating": 7.4,
     "tmdbVotes": 285,
     "letterboxdRating": 3.89,
-    "letterboxdVotes": 24147,
+    "letterboxdVotes": 24157,
     "imdbId": "tt0048641",
     "letterboxdUrl": "https://letterboxd.com/tmdb/11700/",
     "providers": {
@@ -3486,7 +3486,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-21T12:04:36.407Z",
     "updatedAt": "2026-09-21T12:04:36.407Z",
-    "lastChecked": "2026-11-30T17:59:41.036Z"
+    "lastChecked": "2026-12-01T17:29:28.235Z"
   },
   {
     "tmdbId": 474331,
@@ -3508,7 +3508,7 @@
     "tmdbRating": 6.665,
     "tmdbVotes": 662,
     "letterboxdRating": 3.62,
-    "letterboxdVotes": 30226,
+    "letterboxdVotes": 30235,
     "imdbId": "tt7156222",
     "letterboxdUrl": "https://letterboxd.com/tmdb/474331/",
     "providers": {
@@ -3530,13 +3530,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/au-poste",
-      "checkedAt": "2026-11-30T17:59:41.318Z"
+      "checkedAt": "2026-12-01T17:29:28.500Z"
     },
     "availableSince": "2026-11-23T08:38:32.638Z",
     "wantedBy": null,
     "addedAt": "2026-09-21T13:09:56.945Z",
     "updatedAt": "2026-09-21T13:09:56.945Z",
-    "lastChecked": "2026-11-30T17:59:41.524Z"
+    "lastChecked": "2026-12-01T17:29:28.653Z"
   },
   {
     "tmdbId": 1264349,
@@ -3558,8 +3558,8 @@
     ],
     "tmdbRating": 7.4,
     "tmdbVotes": 54,
-    "letterboxdRating": 3.44,
-    "letterboxdVotes": 5999,
+    "letterboxdRating": 3.43,
+    "letterboxdVotes": 6001,
     "imdbId": "tt31522349",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1264349/",
     "providers": {
@@ -3580,13 +3580,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/le-joueur-de-go",
-      "checkedAt": "2026-11-30T17:59:41.827Z"
+      "checkedAt": "2026-12-01T17:29:28.922Z"
     },
     "availableSince": "2026-11-23T08:38:33.159Z",
     "wantedBy": null,
     "addedAt": "2026-09-21T16:28:10.871Z",
     "updatedAt": "2026-09-21T16:28:10.871Z",
-    "lastChecked": "2026-11-30T17:59:42.048Z"
+    "lastChecked": "2026-12-01T17:29:29.171Z"
   },
   {
     "tmdbId": 103328,
@@ -3609,7 +3609,7 @@
     "tmdbRating": 6.985,
     "tmdbVotes": 1321,
     "letterboxdRating": 3.88,
-    "letterboxdVotes": 107671,
+    "letterboxdVotes": 107697,
     "imdbId": "tt2076220",
     "letterboxdUrl": "https://letterboxd.com/tmdb/103328/",
     "providers": {
@@ -3627,13 +3627,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/holy-motors",
-      "checkedAt": "2026-11-30T17:59:42.269Z"
+      "checkedAt": "2026-12-01T17:29:29.413Z"
     },
     "availableSince": "2026-11-23T08:38:33.688Z",
     "wantedBy": null,
     "addedAt": "2026-09-21T16:29:06.127Z",
     "updatedAt": "2026-09-21T16:29:06.127Z",
-    "lastChecked": "2026-11-30T17:59:42.488Z"
+    "lastChecked": "2026-12-01T17:29:29.639Z"
   },
   {
     "tmdbId": 398,
@@ -3656,7 +3656,7 @@
     "tmdbRating": 6.968,
     "tmdbVotes": 1730,
     "letterboxdRating": 3.7,
-    "letterboxdVotes": 120509,
+    "letterboxdVotes": 120545,
     "imdbId": "tt0379725",
     "letterboxdUrl": "https://letterboxd.com/tmdb/398/",
     "providers": {
@@ -3675,7 +3675,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-21T16:29:33.256Z",
     "updatedAt": "2026-09-21T16:29:33.256Z",
-    "lastChecked": "2026-11-30T17:59:42.996Z"
+    "lastChecked": "2026-12-01T17:29:30.093Z"
   },
   {
     "tmdbId": 1255,
@@ -3697,9 +3697,9 @@
       "Go Ah-seong"
     ],
     "tmdbRating": 6.981,
-    "tmdbVotes": 3323,
+    "tmdbVotes": 3324,
     "letterboxdRating": 3.76,
-    "letterboxdVotes": 350525,
+    "letterboxdVotes": 350637,
     "imdbId": "tt0468492",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1255/",
     "providers": {
@@ -3710,7 +3710,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-21T16:30:25.848Z",
     "updatedAt": "2026-09-21T16:30:25.848Z",
-    "lastChecked": "2026-11-30T17:59:43.572Z"
+    "lastChecked": "2026-12-01T17:29:30.691Z"
   },
   {
     "tmdbId": 16061,
@@ -3734,7 +3734,7 @@
     "tmdbRating": 6,
     "tmdbVotes": 393,
     "letterboxdRating": 3.41,
-    "letterboxdVotes": 32708,
+    "letterboxdVotes": 32722,
     "imdbId": "tt1183732",
     "letterboxdUrl": "https://letterboxd.com/tmdb/16061/",
     "providers": {
@@ -3745,7 +3745,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-21T19:14:49.378Z",
     "updatedAt": "2026-09-21T19:14:49.378Z",
-    "lastChecked": "2026-11-30T17:59:44.062Z"
+    "lastChecked": "2026-12-01T17:29:31.199Z"
   },
   {
     "tmdbId": 424,
@@ -3766,10 +3766,10 @@
       "Caroline Goodall",
       "Jonathan Sagall"
     ],
-    "tmdbRating": 8.6,
-    "tmdbVotes": 18251,
+    "tmdbRating": 8.571,
+    "tmdbVotes": 18256,
     "letterboxdRating": 4.55,
-    "letterboxdVotes": 1581878,
+    "letterboxdVotes": 1582635,
     "imdbId": "tt0108052",
     "letterboxdUrl": "https://letterboxd.com/tmdb/424/",
     "providers": {
@@ -3794,7 +3794,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-21T19:15:17.821Z",
     "updatedAt": "2026-09-21T19:15:17.821Z",
-    "lastChecked": "2026-11-30T17:59:44.545Z"
+    "lastChecked": "2026-12-01T17:29:31.588Z"
   },
   {
     "tmdbId": 7555,
@@ -3815,10 +3815,10 @@
       "Graham McTavish",
       "Reynaldo Gallegos"
     ],
-    "tmdbRating": 6.712,
-    "tmdbVotes": 4513,
+    "tmdbRating": 6.711,
+    "tmdbVotes": 4516,
     "letterboxdRating": 3.19,
-    "letterboxdVotes": 130183,
+    "letterboxdVotes": 130243,
     "imdbId": "tt0462499",
     "letterboxdUrl": "https://letterboxd.com/tmdb/7555/",
     "providers": {
@@ -3839,7 +3839,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-21T19:15:47.329Z",
     "updatedAt": "2026-09-21T19:15:47.329Z",
-    "lastChecked": "2026-11-30T17:59:45.050Z"
+    "lastChecked": "2026-12-01T17:29:31.965Z"
   },
   {
     "tmdbId": 44256,
@@ -3862,7 +3862,7 @@
     "tmdbRating": 6.701,
     "tmdbVotes": 102,
     "letterboxdRating": 3.5,
-    "letterboxdVotes": 2712,
+    "letterboxdVotes": 2716,
     "imdbId": "tt0048543",
     "letterboxdUrl": "https://letterboxd.com/tmdb/44256/",
     "providers": {
@@ -3882,7 +3882,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-21T19:16:31.731Z",
     "updatedAt": "2026-09-21T19:16:31.731Z",
-    "lastChecked": "2026-11-30T17:59:45.484Z"
+    "lastChecked": "2026-12-01T17:29:32.386Z"
   },
   {
     "tmdbId": 3009,
@@ -3906,7 +3906,7 @@
     "tmdbRating": 7.409,
     "tmdbVotes": 600,
     "letterboxdRating": 4.06,
-    "letterboxdVotes": 69539,
+    "letterboxdVotes": 69585,
     "imdbId": "tt0057427",
     "letterboxdUrl": "https://letterboxd.com/tmdb/3009/",
     "providers": {
@@ -3931,7 +3931,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-21T19:17:06.944Z",
     "updatedAt": "2026-09-21T19:17:06.944Z",
-    "lastChecked": "2026-11-30T17:59:46.107Z"
+    "lastChecked": "2026-12-01T17:29:32.882Z"
   },
   {
     "tmdbId": 28696,
@@ -3955,7 +3955,7 @@
     "tmdbRating": 6.5,
     "tmdbVotes": 347,
     "letterboxdRating": 3.3,
-    "letterboxdVotes": 19226,
+    "letterboxdVotes": 19228,
     "imdbId": "tt0047677",
     "letterboxdUrl": "https://letterboxd.com/tmdb/28696/",
     "providers": {
@@ -3971,7 +3971,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-21T19:17:44.780Z",
     "updatedAt": "2026-09-21T19:17:44.781Z",
-    "lastChecked": "2026-11-30T17:59:46.705Z"
+    "lastChecked": "2026-12-01T17:29:33.349Z"
   },
   {
     "tmdbId": 1933,
@@ -3993,9 +3993,9 @@
       "Christopher Eccleston"
     ],
     "tmdbRating": 7.62,
-    "tmdbVotes": 7603,
+    "tmdbVotes": 7605,
     "letterboxdRating": 3.79,
-    "letterboxdVotes": 682024,
+    "letterboxdVotes": 682346,
     "imdbId": "tt0230600",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1933/",
     "providers": {
@@ -4017,13 +4017,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/les-autres-0",
-      "checkedAt": "2026-11-30T17:59:47.068Z"
+      "checkedAt": "2026-12-01T17:29:33.618Z"
     },
     "availableSince": "2026-11-23T08:38:38.305Z",
     "wantedBy": null,
     "addedAt": "2026-09-21T21:27:04.546Z",
     "updatedAt": "2026-09-21T21:27:04.546Z",
-    "lastChecked": "2026-11-30T17:59:47.303Z"
+    "lastChecked": "2026-12-01T17:29:33.810Z"
   },
   {
     "tmdbId": 636835,
@@ -4046,7 +4046,7 @@
     "tmdbRating": 7.6,
     "tmdbVotes": 73,
     "letterboxdRating": 3.8,
-    "letterboxdVotes": 1892,
+    "letterboxdVotes": 1894,
     "imdbId": "tt7710486",
     "letterboxdUrl": "https://letterboxd.com/tmdb/636835/",
     "providers": {
@@ -4068,13 +4068,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/sympathie-pour-le-diable",
-      "checkedAt": "2026-11-30T17:59:47.583Z"
+      "checkedAt": "2026-12-01T17:29:34.101Z"
     },
     "availableSince": "2026-11-23T08:38:38.816Z",
     "wantedBy": null,
     "addedAt": "2026-09-21T21:29:17.689Z",
     "updatedAt": "2026-09-21T21:29:17.689Z",
-    "lastChecked": "2026-11-30T17:59:47.799Z"
+    "lastChecked": "2026-12-01T17:29:34.370Z"
   },
   {
     "tmdbId": 8197,
@@ -4098,7 +4098,7 @@
     "tmdbRating": 6.351,
     "tmdbVotes": 662,
     "letterboxdRating": 3.3,
-    "letterboxdVotes": 22913,
+    "letterboxdVotes": 22921,
     "imdbId": "tt0119668",
     "letterboxdUrl": "https://letterboxd.com/tmdb/8197/",
     "providers": {
@@ -4120,13 +4120,13 @@
     "wantedBy": null,
     "addedAt": "2026-09-21T21:30:01.329Z",
     "updatedAt": "2026-09-21T21:30:01.329Z",
-    "lastChecked": "2026-11-30T17:59:48.473Z"
+    "lastChecked": "2026-12-01T17:29:34.960Z"
   },
   {
     "tmdbId": 1061798,
     "title": "Jim Queen à la Recherche de la Chloroqueer",
     "year": "2026",
-    "director": "Marco Nguyen",
+    "director": "Nicolas Athané",
     "poster": "https://image.tmdb.org/t/p/w500/nvmGrOzolKlW1z90rLudSjPm9cG.jpg",
     "synopsis": "Jim, icône sexy de la scène gay parisienne, voit sa vie basculer lorsqu’il contracte l’Hétérose, un étrange virus qui transforme les hommes gays… en hétérosexuels ! Il voit alors tout le monde lui tourner le dos à l’exception de son dernier follower (et premier admirateur), Lucien, un jeune homme qui peine à s’assumer. Ensemble, ils partiront en quête d’un mystérieux remède capable de guérir Jim et d’empêcher l’extinction de l’homosexualité…",
     "genres": [
@@ -4140,10 +4140,10 @@
       "Shirley Souagnon",
       "Francois Sagat"
     ],
-    "tmdbRating": 7.823,
-    "tmdbVotes": 110,
-    "letterboxdRating": 3.96,
-    "letterboxdVotes": 62988,
+    "tmdbRating": 7.82,
+    "tmdbVotes": 111,
+    "letterboxdRating": 3.97,
+    "letterboxdVotes": 63244,
     "imdbId": "tt36955518",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1061798/",
     "providers": {
@@ -4164,7 +4164,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-24T13:55:54.785Z",
     "updatedAt": "2026-09-24T13:55:54.785Z",
-    "lastChecked": "2026-11-30T17:59:49.107Z"
+    "lastChecked": "2026-12-01T17:29:35.735Z"
   },
   {
     "tmdbId": 11216,
@@ -4184,10 +4184,10 @@
       "Salvatore Cascio",
       "Agnese Nano"
     ],
-    "tmdbRating": 8.431,
-    "tmdbVotes": 5077,
+    "tmdbRating": 8.4,
+    "tmdbVotes": 5079,
     "letterboxdRating": 4.52,
-    "letterboxdVotes": 585200,
+    "letterboxdVotes": 585595,
     "imdbId": "tt0095765",
     "letterboxdUrl": "https://letterboxd.com/tmdb/11216/",
     "providers": {
@@ -4209,7 +4209,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-24T17:04:28.152Z",
     "updatedAt": "2026-09-24T17:04:28.152Z",
-    "lastChecked": "2026-11-30T17:59:49.466Z"
+    "lastChecked": "2026-12-01T17:29:36.162Z"
   },
   {
     "tmdbId": 458737,
@@ -4229,9 +4229,9 @@
       "Philip Ettinger"
     ],
     "tmdbRating": 6.972,
-    "tmdbVotes": 1524,
+    "tmdbVotes": 1526,
     "letterboxdRating": 4.03,
-    "letterboxdVotes": 281817,
+    "letterboxdVotes": 281882,
     "imdbId": "tt6053438",
     "letterboxdUrl": "https://letterboxd.com/tmdb/458737/",
     "providers": {
@@ -4251,7 +4251,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-26T10:21:28.464Z",
     "updatedAt": "2026-09-26T10:21:28.464Z",
-    "lastChecked": "2026-11-30T17:59:50.009Z"
+    "lastChecked": "2026-12-01T17:29:36.668Z"
   },
   {
     "tmdbId": 27554,
@@ -4272,10 +4272,10 @@
       "Richard Bright",
       "Kiel Martin"
     ],
-    "tmdbRating": 6.811,
+    "tmdbRating": 6.8,
     "tmdbVotes": 387,
     "letterboxdRating": 3.73,
-    "letterboxdVotes": 78548,
+    "letterboxdVotes": 78618,
     "imdbId": "tt0067549",
     "letterboxdUrl": "https://letterboxd.com/tmdb/27554/",
     "providers": {
@@ -4295,7 +4295,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-28T10:52:08.627Z",
     "updatedAt": "2026-09-28T10:52:08.627Z",
-    "lastChecked": "2026-11-30T17:59:50.460Z"
+    "lastChecked": "2026-12-01T17:29:37.088Z"
   },
   {
     "tmdbId": 968,
@@ -4316,10 +4316,10 @@
       "Chris Sarandon",
       "James Broderick"
     ],
-    "tmdbRating": 7.858,
-    "tmdbVotes": 3597,
+    "tmdbRating": 7.857,
+    "tmdbVotes": 3599,
     "letterboxdRating": 4.31,
-    "letterboxdVotes": 612489,
+    "letterboxdVotes": 612815,
     "imdbId": "tt0072890",
     "letterboxdUrl": "https://letterboxd.com/tmdb/968/",
     "providers": {
@@ -4343,7 +4343,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-28T10:52:23.870Z",
     "updatedAt": "2026-09-28T10:52:23.870Z",
-    "lastChecked": "2026-11-30T17:59:50.943Z"
+    "lastChecked": "2026-12-01T17:29:37.550Z"
   },
   {
     "tmdbId": 34530,
@@ -4367,7 +4367,7 @@
     "tmdbRating": 8.425,
     "tmdbVotes": 234,
     "letterboxdRating": 4.66,
-    "letterboxdVotes": 38298,
+    "letterboxdVotes": 38335,
     "imdbId": "tt0055233",
     "letterboxdUrl": "https://letterboxd.com/tmdb/34530/",
     "providers": {
@@ -4380,7 +4380,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-28T13:48:36.723Z",
     "updatedAt": "2026-09-28T13:48:36.723Z",
-    "lastChecked": "2026-11-30T17:59:51.420Z"
+    "lastChecked": "2026-12-01T17:29:38.013Z"
   },
   {
     "tmdbId": 31217,
@@ -4404,7 +4404,7 @@
     "tmdbRating": 8.171,
     "tmdbVotes": 309,
     "letterboxdRating": 4.58,
-    "letterboxdVotes": 53593,
+    "letterboxdVotes": 53643,
     "imdbId": "tt0053114",
     "letterboxdUrl": "https://letterboxd.com/tmdb/31217/",
     "providers": {
@@ -4417,7 +4417,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-28T13:48:54.975Z",
     "updatedAt": "2026-09-28T13:48:54.975Z",
-    "lastChecked": "2026-11-30T17:59:51.840Z"
+    "lastChecked": "2026-12-01T17:29:38.399Z"
   },
   {
     "tmdbId": 34528,
@@ -4441,7 +4441,7 @@
     "tmdbRating": 8.2,
     "tmdbVotes": 243,
     "letterboxdRating": 4.49,
-    "letterboxdVotes": 37831,
+    "letterboxdVotes": 37860,
     "imdbId": "tt0053115",
     "letterboxdUrl": "https://letterboxd.com/tmdb/34528/",
     "providers": {
@@ -4452,7 +4452,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-28T13:49:16.020Z",
     "updatedAt": "2026-09-28T13:49:16.020Z",
-    "lastChecked": "2026-11-30T17:59:52.246Z"
+    "lastChecked": "2026-12-01T17:29:38.762Z"
   },
   {
     "tmdbId": 389,
@@ -4472,16 +4472,18 @@
       "Jack Klugman"
     ],
     "tmdbRating": 8.578,
-    "tmdbVotes": 10651,
+    "tmdbVotes": 10654,
     "letterboxdRating": 4.63,
-    "letterboxdVotes": 1837841,
+    "letterboxdVotes": 1839266,
     "imdbId": "tt0050083",
     "letterboxdUrl": "https://letterboxd.com/tmdb/389/",
     "providers": {
-      "abonnement": [],
+      "abonnement": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
+      ],
       "vod": [
         "MUBI",
-        "MGM Amazon Channel",
         "MUBI Amazon Channel",
         "Apple TV Store",
         "Orange VOD",
@@ -4491,11 +4493,22 @@
         "Pathé Home"
       ]
     },
-    "availableSince": null,
+    "availableSince": "2026-12-01T17:29:39.027Z",
     "wantedBy": null,
     "addedAt": "2026-09-28T13:49:31.476Z",
     "updatedAt": "2026-09-28T13:49:31.476Z",
-    "lastChecked": "2026-11-30T17:59:52.715Z"
+    "lastChecked": "2026-12-01T17:29:39.191Z",
+    "wm": {
+      "status": "mismatch",
+      "families": [
+        "prime"
+      ],
+      "missing": [
+        "prime"
+      ],
+      "id": 11272,
+      "checkedAt": "2026-12-01T17:30:23.815Z"
+    }
   },
   {
     "tmdbId": 25237,
@@ -4518,9 +4531,9 @@
       "Jüri Lumiste"
     ],
     "tmdbRating": 8.193,
-    "tmdbVotes": 2045,
+    "tmdbVotes": 2046,
     "letterboxdRating": 4.61,
-    "letterboxdVotes": 527567,
+    "letterboxdVotes": 527881,
     "imdbId": "tt0091251",
     "letterboxdUrl": "https://letterboxd.com/tmdb/25237/",
     "providers": {
@@ -4533,7 +4546,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-28T13:50:06.177Z",
     "updatedAt": "2026-09-28T13:50:06.177Z",
-    "lastChecked": "2026-11-30T17:59:53.084Z"
+    "lastChecked": "2026-12-01T17:29:39.573Z"
   },
   {
     "tmdbId": 346,
@@ -4554,9 +4567,9 @@
       "Minoru Chiaki"
     ],
     "tmdbRating": 8.451,
-    "tmdbVotes": 4491,
+    "tmdbVotes": 4493,
     "letterboxdRating": 4.6,
-    "letterboxdVotes": 489675,
+    "letterboxdVotes": 489896,
     "imdbId": "tt0047478",
     "letterboxdUrl": "https://letterboxd.com/tmdb/346/",
     "providers": {
@@ -4578,13 +4591,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/les-sept-samourais",
-      "checkedAt": "2026-11-30T17:59:53.366Z"
+      "checkedAt": "2026-12-01T17:29:39.878Z"
     },
     "availableSince": "2026-11-23T08:38:44.755Z",
     "wantedBy": null,
     "addedAt": "2026-09-28T13:52:42.429Z",
     "updatedAt": "2026-09-28T13:52:42.429Z",
-    "lastChecked": "2026-11-30T17:59:53.535Z"
+    "lastChecked": "2026-12-01T17:29:40.033Z"
   },
   {
     "tmdbId": 25538,
@@ -4604,9 +4617,9 @@
       "Jonathan Chang"
     ],
     "tmdbRating": 8,
-    "tmdbVotes": 736,
+    "tmdbVotes": 737,
     "letterboxdRating": 4.53,
-    "letterboxdVotes": 211800,
+    "letterboxdVotes": 211927,
     "imdbId": "tt0244316",
     "letterboxdUrl": "https://letterboxd.com/tmdb/25538/",
     "providers": {
@@ -4619,7 +4632,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-28T13:53:42.550Z",
     "updatedAt": "2026-09-28T13:53:42.550Z",
-    "lastChecked": "2026-11-30T17:59:54.078Z"
+    "lastChecked": "2026-12-01T17:29:40.454Z"
   },
   {
     "tmdbId": 3782,
@@ -4638,10 +4651,10 @@
       "Bokuzen Hidari",
       "Miki Odagiri"
     ],
-    "tmdbRating": 8.309,
-    "tmdbVotes": 1441,
+    "tmdbRating": 8.308,
+    "tmdbVotes": 1442,
     "letterboxdRating": 4.52,
-    "letterboxdVotes": 221261,
+    "letterboxdVotes": 221395,
     "imdbId": "tt0044741",
     "letterboxdUrl": "https://letterboxd.com/tmdb/3782/",
     "providers": {
@@ -4656,7 +4669,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-28T13:54:15.016Z",
     "updatedAt": "2026-09-28T13:54:15.016Z",
-    "lastChecked": "2026-11-30T17:59:54.516Z"
+    "lastChecked": "2026-12-01T17:29:40.906Z"
   },
   {
     "tmdbId": 11645,
@@ -4677,10 +4690,10 @@
       "Daisuke Ryū",
       "Mieko Harada"
     ],
-    "tmdbRating": 8.029,
-    "tmdbVotes": 1988,
+    "tmdbRating": 8.03,
+    "tmdbVotes": 1989,
     "letterboxdRating": 4.51,
-    "letterboxdVotes": 306203,
+    "letterboxdVotes": 306396,
     "imdbId": "tt0089881",
     "letterboxdUrl": "https://letterboxd.com/tmdb/11645/",
     "providers": {
@@ -4704,7 +4717,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-28T13:54:36.168Z",
     "updatedAt": "2026-09-28T13:54:36.168Z",
-    "lastChecked": "2026-11-30T17:59:54.921Z"
+    "lastChecked": "2026-12-01T17:29:41.343Z"
   },
   {
     "tmdbId": 15804,
@@ -4726,9 +4739,9 @@
       "王琄"
     ],
     "tmdbRating": 8.2,
-    "tmdbVotes": 422,
+    "tmdbVotes": 423,
     "letterboxdRating": 4.49,
-    "letterboxdVotes": 84971,
+    "letterboxdVotes": 85019,
     "imdbId": "tt0101985",
     "letterboxdUrl": "https://letterboxd.com/tmdb/15804/",
     "providers": {
@@ -4742,13 +4755,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/a-brighter-summer-day",
-      "checkedAt": "2026-11-30T17:59:55.185Z"
+      "checkedAt": "2026-12-01T17:29:41.582Z"
     },
     "availableSince": "2026-11-23T08:38:46.584Z",
     "wantedBy": null,
     "addedAt": "2026-09-28T13:55:14.626Z",
     "updatedAt": "2026-09-28T13:55:14.626Z",
-    "lastChecked": "2026-11-30T17:59:55.325Z"
+    "lastChecked": "2026-12-01T17:29:41.744Z"
   },
   {
     "tmdbId": 17295,
@@ -4772,7 +4785,7 @@
     "tmdbRating": 7.905,
     "tmdbVotes": 960,
     "letterboxdRating": 4.48,
-    "letterboxdVotes": 160841,
+    "letterboxdVotes": 160977,
     "imdbId": "tt0058946",
     "letterboxdUrl": "https://letterboxd.com/tmdb/17295/",
     "providers": {
@@ -4794,13 +4807,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/la-bataille-dalger",
-      "checkedAt": "2026-11-30T17:59:55.596Z"
+      "checkedAt": "2026-12-01T17:29:41.976Z"
     },
     "availableSince": "2026-11-23T08:38:47.098Z",
     "wantedBy": null,
     "addedAt": "2026-09-28T13:55:35.083Z",
     "updatedAt": "2026-09-28T13:55:35.083Z",
-    "lastChecked": "2026-11-30T17:59:55.741Z"
+    "lastChecked": "2026-12-01T17:29:42.128Z"
   },
   {
     "tmdbId": 32015,
@@ -4822,7 +4835,7 @@
     "tmdbRating": 7.9,
     "tmdbVotes": 270,
     "letterboxdRating": 4.48,
-    "letterboxdVotes": 60119,
+    "letterboxdVotes": 60171,
     "imdbId": "tt0058604",
     "letterboxdUrl": "https://letterboxd.com/tmdb/32015/",
     "providers": {
@@ -4833,7 +4846,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-28T13:55:51.807Z",
     "updatedAt": "2026-09-28T13:55:51.807Z",
-    "lastChecked": "2026-11-30T17:59:56.196Z"
+    "lastChecked": "2026-12-01T17:29:42.525Z"
   },
   {
     "tmdbId": 16672,
@@ -4856,7 +4869,7 @@
     "tmdbRating": 8.218,
     "tmdbVotes": 563,
     "letterboxdRating": 4.45,
-    "letterboxdVotes": 76363,
+    "letterboxdVotes": 76411,
     "imdbId": "tt0058625",
     "letterboxdUrl": "https://letterboxd.com/tmdb/16672/",
     "providers": {
@@ -4867,7 +4880,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-28T13:56:21.873Z",
     "updatedAt": "2026-09-28T13:56:21.873Z",
-    "lastChecked": "2026-11-30T17:59:56.599Z"
+    "lastChecked": "2026-12-01T17:29:42.982Z"
   },
   {
     "tmdbId": 11020,
@@ -4890,7 +4903,7 @@
     "tmdbRating": 7.212,
     "tmdbVotes": 937,
     "letterboxdRating": 3.82,
-    "letterboxdVotes": 143015,
+    "letterboxdVotes": 143078,
     "imdbId": "tt0073540",
     "letterboxdUrl": "https://letterboxd.com/tmdb/11020/",
     "providers": {
@@ -4906,7 +4919,7 @@
     "wantedBy": null,
     "addedAt": "2026-09-29T21:25:39.885Z",
     "updatedAt": "2026-09-29T21:25:39.885Z",
-    "lastChecked": "2026-11-30T17:59:57.166Z"
+    "lastChecked": "2026-12-01T17:29:43.388Z"
   },
   {
     "tmdbId": 1248832,
@@ -4917,7 +4930,8 @@
     "synopsis": "L’homme le plus puissant du monde se lance dans une mission frénétique pour prouver qu’il est le sauveur de l’humanité avant que le désastre qu’il a déclenché ne détruise tout.",
     "genres": [
       "Comédie",
-      "Drame"
+      "Drame",
+      "Science-Fiction"
     ],
     "cast": [
       "Tom Cruise",
@@ -4926,10 +4940,10 @@
       "Sandra Hüller",
       "Michael Stuhlbarg"
     ],
-    "tmdbRating": 7.502,
-    "tmdbVotes": 543,
+    "tmdbRating": 7.501,
+    "tmdbVotes": 544,
     "letterboxdRating": 3.91,
-    "letterboxdVotes": 653248,
+    "letterboxdVotes": 653735,
     "imdbId": "tt31450459",
     "letterboxdUrl": "https://letterboxd.com/film/digger-2026/",
     "providers": {
@@ -4940,7 +4954,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-10-01T11:18:23.177Z",
     "updatedAt": "2026-10-01T11:18:23.177Z",
-    "lastChecked": "2026-11-30T17:59:57.486Z"
+    "lastChecked": "2026-12-01T17:29:43.797Z"
   },
   {
     "tmdbId": 1811,
@@ -4964,7 +4978,7 @@
     "tmdbRating": 6.8,
     "tmdbVotes": 244,
     "letterboxdRating": 3.98,
-    "letterboxdVotes": 162232,
+    "letterboxdVotes": 162350,
     "imdbId": "tt0119809",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1811/",
     "providers": {
@@ -4978,7 +4992,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-02T06:06:21.667Z",
     "updatedAt": "2026-10-02T06:06:21.667Z",
-    "lastChecked": "2026-11-30T17:59:58.131Z"
+    "lastChecked": "2026-12-01T17:29:44.234Z"
   },
   {
     "tmdbId": 4911,
@@ -5002,7 +5016,7 @@
     "tmdbRating": 6.249,
     "tmdbVotes": 410,
     "letterboxdRating": 3.22,
-    "letterboxdVotes": 11015,
+    "letterboxdVotes": 11016,
     "imdbId": "tt0279331",
     "letterboxdUrl": "https://letterboxd.com/tmdb/4911/",
     "providers": {
@@ -5015,7 +5029,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-04T13:29:10.328Z",
     "updatedAt": "2026-10-04T13:29:10.328Z",
-    "lastChecked": "2026-11-30T17:59:58.660Z"
+    "lastChecked": "2026-12-01T17:29:44.621Z"
   },
   {
     "tmdbId": 9593,
@@ -5036,10 +5050,10 @@
       "F. Murray Abraham",
       "Art Carney"
     ],
-    "tmdbRating": 6.493,
-    "tmdbVotes": 3190,
+    "tmdbRating": 6.494,
+    "tmdbVotes": 3191,
     "letterboxdRating": 3.44,
-    "letterboxdVotes": 134839,
+    "letterboxdVotes": 134907,
     "imdbId": "tt0107362",
     "letterboxdUrl": "https://letterboxd.com/film/last-action-hero/",
     "providers": {
@@ -5061,7 +5075,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-10-05T13:14:41.543Z",
     "updatedAt": "2026-10-05T13:14:41.543Z",
-    "lastChecked": "2026-11-30T17:59:59.073Z"
+    "lastChecked": "2026-12-01T17:29:44.958Z"
   },
   {
     "tmdbId": 5919,
@@ -5085,7 +5099,7 @@
     "tmdbRating": 7.004,
     "tmdbVotes": 1120,
     "letterboxdRating": 3.52,
-    "letterboxdVotes": 37123,
+    "letterboxdVotes": 37133,
     "imdbId": "tt0072308",
     "letterboxdUrl": "https://letterboxd.com/tmdb/5919/",
     "providers": {
@@ -5108,7 +5122,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-09T07:40:50.027Z",
     "updatedAt": "2026-10-09T07:40:50.027Z",
-    "lastChecked": "2026-11-30T17:59:59.568Z"
+    "lastChecked": "2026-12-01T17:29:45.468Z"
   },
   {
     "tmdbId": 535581,
@@ -5128,10 +5142,10 @@
       "Tilda Swinton",
       "Caleb Landry Jones"
     ],
-    "tmdbRating": 5.44,
-    "tmdbVotes": 2992,
+    "tmdbRating": 5.439,
+    "tmdbVotes": 2993,
     "letterboxdRating": 2.61,
-    "letterboxdVotes": 250440,
+    "letterboxdVotes": 250506,
     "imdbId": "tt8695030",
     "letterboxdUrl": "https://letterboxd.com/tmdb/535581/",
     "providers": {
@@ -5154,7 +5168,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-09T07:49:48.248Z",
     "updatedAt": "2026-10-09T07:49:48.248Z",
-    "lastChecked": "2026-11-30T17:59:59.997Z"
+    "lastChecked": "2026-12-01T17:29:45.929Z"
   },
   {
     "tmdbId": 830,
@@ -5174,10 +5188,10 @@
       "Warren Stevens",
       "Jack Kelly"
     ],
-    "tmdbRating": 7.268,
-    "tmdbVotes": 1127,
+    "tmdbRating": 7.267,
+    "tmdbVotes": 1128,
     "letterboxdRating": 3.61,
-    "letterboxdVotes": 49357,
+    "letterboxdVotes": 49376,
     "imdbId": "tt0049223",
     "letterboxdUrl": "https://letterboxd.com/tmdb/830/",
     "providers": {
@@ -5192,7 +5206,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-09T09:07:39.871Z",
     "updatedAt": "2026-10-09T09:07:39.871Z",
-    "lastChecked": "2026-11-30T18:00:00.549Z"
+    "lastChecked": "2026-12-01T17:29:46.406Z"
   },
   {
     "tmdbId": 264660,
@@ -5213,9 +5227,9 @@
       "Corey Johnson"
     ],
     "tmdbRating": 7.569,
-    "tmdbVotes": 14863,
+    "tmdbVotes": 14868,
     "letterboxdRating": 3.95,
-    "letterboxdVotes": 1402023,
+    "letterboxdVotes": 1402439,
     "imdbId": "tt0470752",
     "letterboxdUrl": "https://letterboxd.com/tmdb/264660/",
     "providers": {
@@ -5238,7 +5252,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-09T09:08:44.725Z",
     "updatedAt": "2026-10-09T09:08:44.725Z",
-    "lastChecked": "2026-11-30T18:00:01.005Z"
+    "lastChecked": "2026-12-01T17:29:46.886Z"
   },
   {
     "tmdbId": 440021,
@@ -5262,7 +5276,7 @@
     "tmdbRating": 6.657,
     "tmdbVotes": 6807,
     "letterboxdRating": 3.01,
-    "letterboxdVotes": 710232,
+    "letterboxdVotes": 710481,
     "imdbId": "tt5308322",
     "letterboxdUrl": "https://letterboxd.com/tmdb/440021/",
     "providers": {
@@ -5284,7 +5298,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-09T09:10:27.842Z",
     "updatedAt": "2026-10-09T09:10:27.842Z",
-    "lastChecked": "2026-11-30T18:00:02.624Z"
+    "lastChecked": "2026-12-01T17:29:47.467Z"
   },
   {
     "tmdbId": 19185,
@@ -5306,7 +5320,7 @@
     "tmdbRating": 6.882,
     "tmdbVotes": 1051,
     "letterboxdRating": 3.44,
-    "letterboxdVotes": 50839,
+    "letterboxdVotes": 50871,
     "imdbId": "tt0100258",
     "letterboxdUrl": "https://letterboxd.com/tmdb/19185/",
     "providers": {
@@ -5322,7 +5336,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-09T09:11:42.864Z",
     "updatedAt": "2026-10-09T09:11:42.864Z",
-    "lastChecked": "2026-11-30T18:00:03.330Z"
+    "lastChecked": "2026-12-01T17:29:47.901Z"
   },
   {
     "tmdbId": 29425,
@@ -5343,10 +5357,10 @@
       "Lynn Lowry",
       "Lloyd Hollar"
     ],
-    "tmdbRating": 6.059,
+    "tmdbRating": 6.1,
     "tmdbVotes": 439,
     "letterboxdRating": 3.18,
-    "letterboxdVotes": 33276,
+    "letterboxdVotes": 33284,
     "imdbId": "tt0069895",
     "letterboxdUrl": "https://letterboxd.com/tmdb/29425/",
     "providers": {
@@ -5364,7 +5378,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-09T09:12:35.135Z",
     "updatedAt": "2026-10-09T09:12:35.135Z",
-    "lastChecked": "2026-11-30T18:00:03.902Z"
+    "lastChecked": "2026-12-01T17:29:48.352Z"
   },
   {
     "tmdbId": 10576,
@@ -5385,10 +5399,10 @@
       "Robert Loggia",
       "Dennis Franz"
     ],
-    "tmdbRating": 6.513,
+    "tmdbRating": 6.5,
     "tmdbVotes": 790,
     "letterboxdRating": 3.45,
-    "letterboxdVotes": 65895,
+    "letterboxdVotes": 65918,
     "imdbId": "tt0086154",
     "letterboxdUrl": "https://letterboxd.com/tmdb/10576/",
     "providers": {
@@ -5406,7 +5420,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-09T09:13:13.272Z",
     "updatedAt": "2026-10-09T09:13:13.272Z",
-    "lastChecked": "2026-11-30T18:00:04.509Z"
+    "lastChecked": "2026-12-01T17:29:48.723Z"
   },
   {
     "tmdbId": 380623,
@@ -5429,7 +5443,7 @@
     "tmdbRating": 6.4,
     "tmdbVotes": 255,
     "letterboxdRating": 3.61,
-    "letterboxdVotes": 20293,
+    "letterboxdVotes": 20297,
     "imdbId": "tt4795546",
     "letterboxdUrl": "https://letterboxd.com/tmdb/380623/",
     "providers": {
@@ -5450,13 +5464,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/nocturama",
-      "checkedAt": "2026-11-30T18:00:04.779Z"
+      "checkedAt": "2026-12-01T17:29:49.056Z"
     },
     "availableSince": "2026-11-23T08:38:55.439Z",
     "wantedBy": null,
     "addedAt": "2026-10-09T09:13:43.347Z",
     "updatedAt": "2026-10-09T09:13:43.347Z",
-    "lastChecked": "2026-11-30T18:00:05.047Z"
+    "lastChecked": "2026-12-01T17:29:49.213Z"
   },
   {
     "tmdbId": 1809,
@@ -5480,7 +5494,7 @@
     "tmdbRating": 6.2,
     "tmdbVotes": 646,
     "letterboxdRating": 3.3,
-    "letterboxdVotes": 49480,
+    "letterboxdVotes": 49509,
     "imdbId": "tt0292644",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1809/",
     "providers": {
@@ -5497,7 +5511,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-09T09:14:22.589Z",
     "updatedAt": "2026-10-09T09:14:22.589Z",
-    "lastChecked": "2026-11-30T18:00:05.613Z"
+    "lastChecked": "2026-12-01T17:29:49.719Z"
   },
   {
     "tmdbId": 1580,
@@ -5518,10 +5532,10 @@
       "Cedric Hardwicke",
       "Constance Collier"
     ],
-    "tmdbRating": 7.928,
-    "tmdbVotes": 3164,
+    "tmdbRating": 7.927,
+    "tmdbVotes": 3166,
     "letterboxdRating": 4.14,
-    "letterboxdVotes": 362985,
+    "letterboxdVotes": 363173,
     "imdbId": "tt0040746",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1580/",
     "providers": {
@@ -5542,7 +5556,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-09T09:15:29.494Z",
     "updatedAt": "2026-10-09T09:15:29.494Z",
-    "lastChecked": "2026-11-30T18:00:06.069Z"
+    "lastChecked": "2026-12-01T17:29:50.344Z"
   },
   {
     "tmdbId": 948549,
@@ -5566,7 +5580,7 @@
     "tmdbRating": 6.585,
     "tmdbVotes": 1080,
     "letterboxdRating": 3.53,
-    "letterboxdVotes": 667542,
+    "letterboxdVotes": 667650,
     "imdbId": "tt19637052",
     "letterboxdUrl": "https://letterboxd.com/tmdb/948549/",
     "providers": {
@@ -5586,7 +5600,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-09T09:18:26.109Z",
     "updatedAt": "2026-10-09T09:18:26.109Z",
-    "lastChecked": "2026-11-30T18:00:06.662Z"
+    "lastChecked": "2026-12-01T17:29:50.810Z"
   },
   {
     "tmdbId": 8208,
@@ -5611,7 +5625,7 @@
     "tmdbRating": 6.503,
     "tmdbVotes": 479,
     "letterboxdRating": 3.36,
-    "letterboxdVotes": 47023,
+    "letterboxdVotes": 47045,
     "imdbId": "tt0025452",
     "letterboxdUrl": "https://letterboxd.com/tmdb/8208/",
     "providers": {
@@ -5622,7 +5636,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-09T09:19:21.467Z",
     "updatedAt": "2026-10-09T09:19:21.467Z",
-    "lastChecked": "2026-11-30T18:00:07.860Z"
+    "lastChecked": "2026-12-01T17:29:51.601Z"
   },
   {
     "tmdbId": 10489,
@@ -5645,7 +5659,7 @@
     "tmdbRating": 6.193,
     "tmdbVotes": 1196,
     "letterboxdRating": 3,
-    "letterboxdVotes": 81301,
+    "letterboxdVotes": 81324,
     "imdbId": "tt0085382",
     "letterboxdUrl": "https://letterboxd.com/tmdb/10489/",
     "providers": {
@@ -5661,7 +5675,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-09T09:20:02.284Z",
     "updatedAt": "2026-10-09T09:20:02.284Z",
-    "lastChecked": "2026-11-30T18:00:09.084Z"
+    "lastChecked": "2026-12-01T17:29:51.964Z"
   },
   {
     "tmdbId": 377,
@@ -5680,10 +5694,10 @@
       "Amanda Wyss",
       "Jsu Garcia"
     ],
-    "tmdbRating": 7.4,
-    "tmdbVotes": 6098,
+    "tmdbRating": 7.358,
+    "tmdbVotes": 6102,
     "letterboxdRating": 3.71,
-    "letterboxdVotes": 908413,
+    "letterboxdVotes": 908705,
     "imdbId": "tt0087800",
     "letterboxdUrl": "https://letterboxd.com/tmdb/377/",
     "providers": {
@@ -5704,7 +5718,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-09T09:20:21.870Z",
     "updatedAt": "2026-10-09T09:20:21.870Z",
-    "lastChecked": "2026-11-30T18:00:10.180Z"
+    "lastChecked": "2026-12-01T17:29:52.365Z"
   },
   {
     "tmdbId": 1714,
@@ -5727,7 +5741,7 @@
     "tmdbRating": 7.11,
     "tmdbVotes": 1130,
     "letterboxdRating": 3.51,
-    "letterboxdVotes": 45654,
+    "letterboxdVotes": 45668,
     "imdbId": "tt0060390",
     "letterboxdUrl": "https://letterboxd.com/film/fahrenheit-451/",
     "providers": {
@@ -5750,13 +5764,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/fahrenheit-451",
-      "checkedAt": "2026-11-30T18:00:10.428Z"
+      "checkedAt": "2026-12-01T17:29:52.628Z"
     },
     "availableSince": "2026-11-23T08:38:59.337Z",
     "wantedBy": "benoit",
     "addedAt": "2026-10-15T10:39:43.099Z",
     "updatedAt": "2026-10-15T10:39:43.099Z",
-    "lastChecked": "2026-11-30T18:00:11.169Z"
+    "lastChecked": "2026-12-01T17:29:52.707Z"
   },
   {
     "tmdbId": 9606,
@@ -5779,7 +5793,7 @@
     "tmdbRating": 7.174,
     "tmdbVotes": 599,
     "letterboxdRating": 3.82,
-    "letterboxdVotes": 38001,
+    "letterboxdVotes": 38016,
     "imdbId": "tt0293416",
     "letterboxdUrl": "https://letterboxd.com/film/metropolis-2001/",
     "providers": {
@@ -5792,7 +5806,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-10-15T10:39:43.344Z",
     "updatedAt": "2026-10-15T10:39:43.344Z",
-    "lastChecked": "2026-11-30T18:00:11.762Z"
+    "lastChecked": "2026-12-01T17:29:53.191Z"
   },
   {
     "tmdbId": 34647,
@@ -5812,10 +5826,10 @@
       "Olly Alexander",
       "丹野雅仁"
     ],
-    "tmdbRating": 7.268,
-    "tmdbVotes": 2085,
+    "tmdbRating": 7.269,
+    "tmdbVotes": 2086,
     "letterboxdRating": 3.76,
-    "letterboxdVotes": 278650,
+    "letterboxdVotes": 278774,
     "imdbId": "tt1191111",
     "letterboxdUrl": "https://letterboxd.com/tmdb/34647/",
     "providers": {
@@ -5834,7 +5848,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-16T13:03:08.161Z",
     "updatedAt": "2026-10-16T13:03:08.161Z",
-    "lastChecked": "2026-11-30T18:00:12.432Z"
+    "lastChecked": "2026-12-01T17:29:53.647Z"
   },
   {
     "tmdbId": 507076,
@@ -5858,7 +5872,7 @@
     "tmdbRating": 7.021,
     "tmdbVotes": 2453,
     "letterboxdRating": 3.76,
-    "letterboxdVotes": 519538,
+    "letterboxdVotes": 519742,
     "imdbId": "tt8359848",
     "letterboxdUrl": "https://letterboxd.com/tmdb/507076/",
     "providers": {
@@ -5880,13 +5894,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/climax",
-      "checkedAt": "2026-11-30T18:00:12.709Z"
+      "checkedAt": "2026-12-01T17:29:53.915Z"
     },
     "availableSince": "2026-11-23T08:39:00.716Z",
     "wantedBy": null,
     "addedAt": "2026-10-16T13:03:25.759Z",
     "updatedAt": "2026-10-16T13:03:25.759Z",
-    "lastChecked": "2026-11-30T18:00:12.867Z"
+    "lastChecked": "2026-12-01T17:29:54.066Z"
   },
   {
     "tmdbId": 12149,
@@ -5910,7 +5924,7 @@
     "tmdbRating": 6.952,
     "tmdbVotes": 1451,
     "letterboxdRating": 3.51,
-    "letterboxdVotes": 84907,
+    "letterboxdVotes": 84948,
     "imdbId": "tt0264616",
     "letterboxdUrl": "https://letterboxd.com/tmdb/12149/",
     "providers": {
@@ -5921,7 +5935,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-18T15:29:10.772Z",
     "updatedAt": "2026-10-18T15:29:10.772Z",
-    "lastChecked": "2026-11-30T18:00:13.502Z"
+    "lastChecked": "2026-12-01T17:29:54.503Z"
   },
   {
     "tmdbId": 27818,
@@ -5955,7 +5969,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-18T15:29:33.691Z",
     "updatedAt": "2026-10-18T15:29:33.691Z",
-    "lastChecked": "2026-11-30T18:00:13.927Z"
+    "lastChecked": "2026-12-01T17:29:54.957Z"
   },
   {
     "tmdbId": 502422,
@@ -5978,7 +5992,7 @@
     "tmdbRating": 6.8,
     "tmdbVotes": 476,
     "letterboxdRating": 3.85,
-    "letterboxdVotes": 56106,
+    "letterboxdVotes": 56113,
     "imdbId": "tt7738450",
     "letterboxdUrl": "https://letterboxd.com/film/thunder-road-2018/",
     "providers": {
@@ -6000,13 +6014,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/thunder-road",
-      "checkedAt": "2026-11-30T18:00:14.164Z"
+      "checkedAt": "2026-12-01T17:29:55.190Z"
     },
     "availableSince": "2026-11-23T08:39:02.081Z",
     "wantedBy": "benoit",
     "addedAt": "2026-10-18T15:30:15.590Z",
     "updatedAt": "2026-10-18T15:30:15.590Z",
-    "lastChecked": "2026-11-30T18:00:14.349Z"
+    "lastChecked": "2026-12-01T17:29:55.384Z"
   },
   {
     "tmdbId": 14756,
@@ -6028,9 +6042,9 @@
       "Gordon Lam"
     ],
     "tmdbRating": 7.766,
-    "tmdbVotes": 4345,
+    "tmdbVotes": 4349,
     "letterboxdRating": 3.98,
-    "letterboxdVotes": 145224,
+    "letterboxdVotes": 145285,
     "imdbId": "tt1220719",
     "letterboxdUrl": "https://letterboxd.com/tmdb/14756/",
     "providers": {
@@ -6051,7 +6065,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-21T04:25:08.428Z",
     "updatedAt": "2026-10-21T04:25:08.428Z",
-    "lastChecked": "2026-11-30T18:00:14.697Z"
+    "lastChecked": "2026-12-01T17:29:55.803Z"
   },
   {
     "tmdbId": 1437396,
@@ -6073,10 +6087,10 @@
       "Abubakr Ali",
       "Laith Nakli"
     ],
-    "tmdbRating": 6.572,
-    "tmdbVotes": 105,
+    "tmdbRating": 6.5,
+    "tmdbVotes": 106,
     "letterboxdRating": 3.83,
-    "letterboxdVotes": 112736,
+    "letterboxdVotes": 113786,
     "imdbId": "tt35856037",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1437396/",
     "providers": {
@@ -6087,7 +6101,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-23T13:30:00.867Z",
     "updatedAt": "2026-10-23T13:30:00.867Z",
-    "lastChecked": "2026-11-30T18:00:15.219Z"
+    "lastChecked": "2026-12-01T17:29:56.220Z"
   },
   {
     "tmdbId": 9874,
@@ -6111,7 +6125,7 @@
     "tmdbRating": 6.176,
     "tmdbVotes": 2105,
     "letterboxdRating": 3.02,
-    "letterboxdVotes": 73177,
+    "letterboxdVotes": 73217,
     "imdbId": "tt0090859",
     "letterboxdUrl": "https://letterboxd.com/tmdb/9874/",
     "providers": {
@@ -6132,7 +6146,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-23T18:09:18.955Z",
     "updatedAt": "2026-10-23T18:09:18.955Z",
-    "lastChecked": "2026-11-30T18:00:15.746Z"
+    "lastChecked": "2026-12-01T17:29:56.802Z"
   },
   {
     "tmdbId": 14284,
@@ -6155,7 +6169,7 @@
     "tmdbRating": 7.583,
     "tmdbVotes": 120,
     "letterboxdRating": 3.91,
-    "letterboxdVotes": 1978,
+    "letterboxdVotes": 2008,
     "imdbId": "tt0925248",
     "letterboxdUrl": "https://letterboxd.com/film/in-the-shadow-of-the-moon/",
     "providers": {
@@ -6168,7 +6182,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-23T18:24:05.658Z",
     "updatedAt": "2026-10-23T18:29:54.714Z",
-    "lastChecked": "2026-11-30T18:00:16.170Z"
+    "lastChecked": "2026-12-01T17:29:57.283Z"
   },
   {
     "tmdbId": 17609,
@@ -6187,10 +6201,10 @@
       "Charlotte Gainsbourg",
       "Storm Acheche Sahlstrøm"
     ],
-    "tmdbRating": 6.607,
-    "tmdbVotes": 2978,
+    "tmdbRating": 6.606,
+    "tmdbVotes": 2979,
     "letterboxdRating": 3.36,
-    "letterboxdVotes": 274614,
+    "letterboxdVotes": 274730,
     "imdbId": "tt0870984",
     "letterboxdUrl": "https://letterboxd.com/film/antichrist/",
     "providers": {
@@ -6208,7 +6222,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-25T16:18:36.006Z",
     "updatedAt": "2026-10-25T16:18:36.006Z",
-    "lastChecked": "2026-11-30T18:00:16.821Z"
+    "lastChecked": "2026-12-01T17:29:57.718Z"
   },
   {
     "tmdbId": 1579,
@@ -6230,9 +6244,9 @@
       "Antonio Monroy"
     ],
     "tmdbRating": 7.676,
-    "tmdbVotes": 6837,
+    "tmdbVotes": 6839,
     "letterboxdRating": 3.88,
-    "letterboxdVotes": 324709,
+    "letterboxdVotes": 324909,
     "imdbId": "tt0472043",
     "letterboxdUrl": "https://letterboxd.com/film/apocalypto/",
     "providers": {
@@ -6253,7 +6267,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-26T22:44:52.530Z",
     "updatedAt": "2026-10-26T22:44:52.530Z",
-    "lastChecked": "2026-11-30T18:00:17.650Z"
+    "lastChecked": "2026-12-01T17:29:58.246Z"
   },
   {
     "tmdbId": 2757,
@@ -6277,7 +6291,7 @@
     "tmdbRating": 7.325,
     "tmdbVotes": 2972,
     "letterboxdRating": 4.1,
-    "letterboxdVotes": 352053,
+    "letterboxdVotes": 352279,
     "imdbId": "tt0268126",
     "letterboxdUrl": "https://letterboxd.com/film/adaptation/",
     "providers": {
@@ -6288,7 +6302,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-10-28T11:55:23.067Z",
     "updatedAt": "2026-10-28T11:55:23.067Z",
-    "lastChecked": "2026-11-30T18:00:18.185Z"
+    "lastChecked": "2026-12-01T17:29:58.612Z"
   },
   {
     "tmdbId": 1400940,
@@ -6310,9 +6324,9 @@
       "David Dencik"
     ],
     "tmdbRating": 7.4,
-    "tmdbVotes": 508,
+    "tmdbVotes": 517,
     "letterboxdRating": 3.71,
-    "letterboxdVotes": 902136,
+    "letterboxdVotes": 906415,
     "imdbId": "tt34890576",
     "letterboxdUrl": "https://letterboxd.com/film/clayface/",
     "providers": {
@@ -6323,7 +6337,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-28T16:03:11.837Z",
     "updatedAt": "2026-10-28T16:03:11.837Z",
-    "lastChecked": "2026-11-30T18:00:18.556Z"
+    "lastChecked": "2026-12-01T17:29:58.957Z"
   },
   {
     "tmdbId": 924,
@@ -6344,9 +6358,9 @@
       "Mekhi Phifer"
     ],
     "tmdbRating": 7.091,
-    "tmdbVotes": 4837,
+    "tmdbVotes": 4839,
     "letterboxdRating": 3.44,
-    "letterboxdVotes": 272694,
+    "letterboxdVotes": 272788,
     "imdbId": "tt0363547",
     "letterboxdUrl": "https://letterboxd.com/film/dawn-of-the-dead-2004/",
     "providers": {
@@ -6366,7 +6380,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-29T17:44:24.225Z",
     "updatedAt": "2026-10-29T17:44:24.225Z",
-    "lastChecked": "2026-11-30T18:00:19.088Z"
+    "lastChecked": "2026-12-01T17:29:59.320Z"
   },
   {
     "tmdbId": 335,
@@ -6387,9 +6401,9 @@
       "Gabriele Ferzetti"
     ],
     "tmdbRating": 8.258,
-    "tmdbVotes": 5157,
+    "tmdbVotes": 5159,
     "letterboxdRating": 4.39,
-    "letterboxdVotes": 319260,
+    "letterboxdVotes": 319394,
     "imdbId": "tt0064116",
     "letterboxdUrl": "https://letterboxd.com/tmdb/335/",
     "providers": {
@@ -6412,7 +6426,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-29T23:13:41.414Z",
     "updatedAt": "2026-10-29T23:13:41.414Z",
-    "lastChecked": "2026-11-30T18:00:20.519Z"
+    "lastChecked": "2026-12-01T17:29:59.755Z"
   },
   {
     "tmdbId": 1066313,
@@ -6446,7 +6460,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-30T20:50:48.528Z",
     "updatedAt": "2026-10-30T20:50:48.528Z",
-    "lastChecked": "2026-11-30T18:00:20.956Z"
+    "lastChecked": "2026-12-01T17:30:00.042Z"
   },
   {
     "tmdbId": 4995,
@@ -6467,9 +6481,9 @@
       "Heather Graham"
     ],
     "tmdbRating": 7.633,
-    "tmdbVotes": 3802,
+    "tmdbVotes": 3804,
     "letterboxdRating": 4.2,
-    "letterboxdVotes": 756986,
+    "letterboxdVotes": 757328,
     "imdbId": "tt0118749",
     "letterboxdUrl": "https://letterboxd.com/film/boogie-nights/",
     "providers": {
@@ -6491,7 +6505,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-30T20:52:02.436Z",
     "updatedAt": "2026-10-30T20:52:02.436Z",
-    "lastChecked": "2026-11-30T18:00:21.365Z"
+    "lastChecked": "2026-12-01T17:30:00.344Z"
   },
   {
     "tmdbId": 2666,
@@ -6512,9 +6526,9 @@
       "Richard O'Brien"
     ],
     "tmdbRating": 7.341,
-    "tmdbVotes": 3464,
+    "tmdbVotes": 3465,
     "letterboxdRating": 3.69,
-    "letterboxdVotes": 158129,
+    "letterboxdVotes": 158185,
     "imdbId": "tt0118929",
     "letterboxdUrl": "https://letterboxd.com/film/dark-city-1998/",
     "providers": {
@@ -6532,7 +6546,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-30T20:52:31.340Z",
     "updatedAt": "2026-10-30T20:52:31.340Z",
-    "lastChecked": "2026-11-30T18:00:21.718Z"
+    "lastChecked": "2026-12-01T17:30:00.782Z"
   },
   {
     "tmdbId": 329865,
@@ -6553,10 +6567,10 @@
       "Michael Stuhlbarg",
       "Mark O'Brien"
     ],
-    "tmdbRating": 7.638,
-    "tmdbVotes": 20271,
+    "tmdbRating": 7.6,
+    "tmdbVotes": 20279,
     "letterboxdRating": 4.14,
-    "letterboxdVotes": 2840499,
+    "letterboxdVotes": 2842085,
     "imdbId": "tt2543164",
     "letterboxdUrl": "https://letterboxd.com/film/arrival-2016/",
     "providers": {
@@ -6580,7 +6594,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-30T20:53:10.604Z",
     "updatedAt": "2026-10-30T20:53:10.604Z",
-    "lastChecked": "2026-11-30T18:00:22.200Z"
+    "lastChecked": "2026-12-01T17:30:01.210Z"
   },
   {
     "tmdbId": 423,
@@ -6601,9 +6615,9 @@
       "Emilia Fox"
     ],
     "tmdbRating": 8.368,
-    "tmdbVotes": 10687,
+    "tmdbVotes": 10692,
     "letterboxdRating": 4.41,
-    "letterboxdVotes": 1431745,
+    "letterboxdVotes": 1432483,
     "imdbId": "tt0253474",
     "letterboxdUrl": "https://letterboxd.com/film/the-pianist/",
     "providers": {
@@ -6627,13 +6641,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/le-pianiste",
-      "checkedAt": "2026-11-30T18:00:22.516Z"
+      "checkedAt": "2026-12-01T17:30:01.514Z"
     },
     "availableSince": "2026-11-23T08:39:09.090Z",
     "wantedBy": null,
     "addedAt": "2026-10-30T20:53:44.041Z",
     "updatedAt": "2026-10-30T20:53:44.041Z",
-    "lastChecked": "2026-11-30T18:00:22.594Z"
+    "lastChecked": "2026-12-01T17:30:01.601Z"
   },
   {
     "tmdbId": 621151,
@@ -6657,7 +6671,7 @@
     "tmdbRating": 6.356,
     "tmdbVotes": 478,
     "letterboxdRating": 2.68,
-    "letterboxdVotes": 13198,
+    "letterboxdVotes": 13201,
     "imdbId": "tt10736580",
     "letterboxdUrl": "https://letterboxd.com/film/spell-2020/",
     "providers": {
@@ -6675,7 +6689,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-30T20:54:54.504Z",
     "updatedAt": "2026-10-30T20:54:54.504Z",
-    "lastChecked": "2026-11-30T18:00:23.115Z"
+    "lastChecked": "2026-12-01T17:30:01.916Z"
   },
   {
     "tmdbId": 87492,
@@ -6696,9 +6710,9 @@
       "Vanessa Redgrave"
     ],
     "tmdbRating": 6.659,
-    "tmdbVotes": 2582,
+    "tmdbVotes": 2583,
     "letterboxdRating": 3.6,
-    "letterboxdVotes": 140298,
+    "letterboxdVotes": 140335,
     "imdbId": "tt1100089",
     "letterboxdUrl": "https://letterboxd.com/film/foxcatcher/",
     "providers": {
@@ -6720,7 +6734,7 @@
     "wantedBy": null,
     "addedAt": "2026-10-30T20:55:36.163Z",
     "updatedAt": "2026-10-30T20:55:36.163Z",
-    "lastChecked": "2026-11-30T18:00:23.479Z"
+    "lastChecked": "2026-12-01T17:30:02.269Z"
   },
   {
     "tmdbId": 1110358,
@@ -6741,10 +6755,10 @@
       "Sébastien Chassagne",
       "Agnès Hurstel"
     ],
-    "tmdbRating": 7.044,
+    "tmdbRating": 7.042,
     "tmdbVotes": 765,
     "letterboxdRating": 3.75,
-    "letterboxdVotes": 159064,
+    "letterboxdVotes": 159123,
     "imdbId": "tt28236368",
     "letterboxdUrl": "https://letterboxd.com/film/yannick-2023/",
     "providers": {
@@ -6767,13 +6781,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/yannick",
-      "checkedAt": "2026-11-30T18:00:23.810Z"
+      "checkedAt": "2026-12-01T17:30:02.559Z"
     },
     "availableSince": "2026-11-23T08:39:10.407Z",
     "wantedBy": null,
     "addedAt": "2026-10-30T20:56:50.903Z",
     "updatedAt": "2026-10-30T20:56:50.903Z",
-    "lastChecked": "2026-11-30T18:00:24.126Z"
+    "lastChecked": "2026-12-01T17:30:02.656Z"
   },
   {
     "tmdbId": 10072,
@@ -6794,10 +6808,10 @@
       "Craig Wasson",
       "Ken Sagoes"
     ],
-    "tmdbRating": 6.736,
-    "tmdbVotes": 2180,
+    "tmdbRating": 6.735,
+    "tmdbVotes": 2181,
     "letterboxdRating": 3.54,
-    "letterboxdVotes": 214784,
+    "letterboxdVotes": 214843,
     "imdbId": "tt0093629",
     "letterboxdUrl": "https://letterboxd.com/film/a-nightmare-on-elm-street-3-dream-warriors/",
     "providers": {
@@ -6815,7 +6829,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-01T20:21:12.908Z",
     "updatedAt": "2026-11-01T20:21:12.908Z",
-    "lastChecked": "2026-11-30T18:00:24.510Z"
+    "lastChecked": "2026-12-01T17:30:03.048Z"
   },
   {
     "tmdbId": 455236,
@@ -6841,7 +6855,7 @@
     "tmdbRating": 6.33,
     "tmdbVotes": 640,
     "letterboxdRating": 3.06,
-    "letterboxdVotes": 9972,
+    "letterboxdVotes": 9976,
     "imdbId": "tt6237612",
     "letterboxdUrl": "https://letterboxd.com/film/accident-man/",
     "providers": {
@@ -6861,7 +6875,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-02T17:35:49.814Z",
     "updatedAt": "2026-11-02T17:35:49.814Z",
-    "lastChecked": "2026-11-30T18:00:24.977Z"
+    "lastChecked": "2026-12-01T17:30:03.412Z"
   },
   {
     "tmdbId": 1290418,
@@ -6882,10 +6896,10 @@
       "Jack Doolan",
       "Will Hochman"
     ],
-    "tmdbRating": 6.807,
+    "tmdbRating": 6.8,
     "tmdbVotes": 184,
     "letterboxdRating": 3.24,
-    "letterboxdVotes": 44807,
+    "letterboxdVotes": 45148,
     "imdbId": "tt32358390",
     "letterboxdUrl": "https://letterboxd.com/film/the-cycle-2026-2/",
     "providers": {
@@ -6896,7 +6910,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-02T17:44:52.577Z",
     "updatedAt": "2026-11-02T17:44:52.577Z",
-    "lastChecked": "2026-11-30T18:00:25.499Z"
+    "lastChecked": "2026-12-01T17:30:03.807Z"
   },
   {
     "tmdbId": 1058424,
@@ -6918,9 +6932,9 @@
       "Michael Fassbender"
     ],
     "tmdbRating": 6.9,
-    "tmdbVotes": 815,
+    "tmdbVotes": 820,
     "letterboxdRating": 3.14,
-    "letterboxdVotes": 290284,
+    "letterboxdVotes": 291094,
     "imdbId": "tt27369017",
     "letterboxdUrl": "https://letterboxd.com/film/hope-2026/",
     "providers": {
@@ -6931,7 +6945,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-02T17:50:13.272Z",
     "updatedAt": "2026-11-02T17:50:13.272Z",
-    "lastChecked": "2026-11-30T18:00:25.973Z"
+    "lastChecked": "2026-12-01T17:30:04.235Z"
   },
   {
     "tmdbId": 4977,
@@ -6953,9 +6967,9 @@
       "Akio Ōtsuka"
     ],
     "tmdbRating": 7.809,
-    "tmdbVotes": 3088,
+    "tmdbVotes": 3089,
     "letterboxdRating": 4.11,
-    "letterboxdVotes": 696910,
+    "letterboxdVotes": 697361,
     "imdbId": "tt0851578",
     "letterboxdUrl": "https://letterboxd.com/film/paprika-2006/",
     "providers": {
@@ -6973,7 +6987,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-03T11:12:40.474Z",
     "updatedAt": "2026-11-03T11:12:40.474Z",
-    "lastChecked": "2026-11-30T18:00:26.343Z"
+    "lastChecked": "2026-12-01T17:30:04.587Z"
   },
   {
     "tmdbId": 2163,
@@ -6997,9 +7011,9 @@
       "Jack Noseworthy"
     ],
     "tmdbRating": 6.956,
-    "tmdbVotes": 1207,
+    "tmdbVotes": 1208,
     "letterboxdRating": 3.62,
-    "letterboxdVotes": 62442,
+    "letterboxdVotes": 62470,
     "imdbId": "tt0118771",
     "letterboxdUrl": "https://letterboxd.com/film/breakdown/",
     "providers": {
@@ -7015,7 +7029,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-03T11:56:05.358Z",
     "updatedAt": "2026-11-03T11:56:05.358Z",
-    "lastChecked": "2026-11-30T18:00:26.788Z",
+    "lastChecked": "2026-12-01T17:30:04.887Z",
     "wm": {
       "status": "ok",
       "families": [
@@ -7046,9 +7060,9 @@
       "Ashley Judd"
     ],
     "tmdbRating": 7.39,
-    "tmdbVotes": 3191,
+    "tmdbVotes": 3193,
     "letterboxdRating": 3.86,
-    "letterboxdVotes": 289254,
+    "letterboxdVotes": 289378,
     "imdbId": "tt0117913",
     "letterboxdUrl": "https://letterboxd.com/film/a-time-to-kill-1996/",
     "providers": {
@@ -7064,7 +7078,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-03T17:14:19.266Z",
     "updatedAt": "2026-11-03T17:14:19.266Z",
-    "lastChecked": "2026-11-30T18:00:27.615Z",
+    "lastChecked": "2026-12-01T17:30:05.244Z",
     "reported": {
       "platforms": [
         "Netflix",
@@ -7098,7 +7112,7 @@
     "tmdbRating": 6.4,
     "tmdbVotes": 447,
     "letterboxdRating": 3.47,
-    "letterboxdVotes": 41839,
+    "letterboxdVotes": 41854,
     "imdbId": "tt0067741",
     "letterboxdUrl": "https://letterboxd.com/film/shaft/",
     "providers": {
@@ -7116,7 +7130,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-04T10:07:17.825Z",
     "updatedAt": "2026-11-04T10:07:17.825Z",
-    "lastChecked": "2026-11-30T18:00:27.980Z"
+    "lastChecked": "2026-12-01T17:30:05.587Z"
   },
   {
     "tmdbId": 111,
@@ -7137,10 +7151,10 @@
       "Mary Elizabeth Mastrantonio",
       "Robert Loggia"
     ],
-    "tmdbRating": 8.2,
-    "tmdbVotes": 13747,
+    "tmdbRating": 8.154,
+    "tmdbVotes": 13750,
     "letterboxdRating": 4.16,
-    "letterboxdVotes": 1927779,
+    "letterboxdVotes": 1929262,
     "imdbId": "tt0086250",
     "letterboxdUrl": "https://letterboxd.com/film/scarface-1983/",
     "providers": {
@@ -7163,7 +7177,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-05T10:04:02.202Z",
     "updatedAt": "2026-11-05T10:04:02.202Z",
-    "lastChecked": "2026-11-30T18:00:28.520Z",
+    "lastChecked": "2026-12-01T17:30:05.953Z",
     "reported": {
       "platforms": [
         "Netflix",
@@ -7194,7 +7208,7 @@
     "tmdbRating": 8.2,
     "tmdbVotes": 832,
     "letterboxdRating": 4.18,
-    "letterboxdVotes": 99908,
+    "letterboxdVotes": 99949,
     "imdbId": "tt2070649",
     "letterboxdUrl": "https://letterboxd.com/film/silenced/",
     "providers": {
@@ -7205,7 +7219,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-05T10:04:49.793Z",
     "updatedAt": "2026-11-05T10:05:40.020Z",
-    "lastChecked": "2026-11-30T18:00:29.152Z",
+    "lastChecked": "2026-12-01T17:30:06.474Z",
     "reported": {
       "platforms": [
         "Netflix",
@@ -7236,14 +7250,15 @@
       "Frederick Vroom"
     ],
     "tmdbRating": 7.918,
-    "tmdbVotes": 1503,
+    "tmdbVotes": 1504,
     "letterboxdRating": 4.18,
-    "letterboxdVotes": 121943,
+    "letterboxdVotes": 122008,
     "imdbId": "tt0017925",
     "letterboxdUrl": "https://letterboxd.com/film/the-general/",
     "providers": {
       "abonnement": [],
       "vod": [
+        "JustWatch TV Plus",
         "Artiflix",
         "Apple TV Store",
         "Orange VOD",
@@ -7260,7 +7275,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-05T13:21:37.798Z",
     "updatedAt": "2026-11-05T13:21:37.798Z",
-    "lastChecked": "2026-11-30T18:00:29.634Z"
+    "lastChecked": "2026-12-01T17:30:06.958Z"
   },
   {
     "tmdbId": 1158416,
@@ -7307,13 +7322,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/en-attendant-la-nuit",
-      "checkedAt": "2026-11-30T18:00:29.964Z"
+      "checkedAt": "2026-12-01T17:30:07.262Z"
     },
     "availableSince": "2026-11-23T08:39:16.310Z",
     "wantedBy": null,
     "addedAt": "2026-11-07T17:49:56.516Z",
     "updatedAt": "2026-11-07T17:49:56.516Z",
-    "lastChecked": "2026-11-30T18:00:30.266Z",
+    "lastChecked": "2026-12-01T17:30:07.497Z",
     "wm": {
       "status": "mismatch",
       "families": [
@@ -7344,9 +7359,9 @@
       "Michael Dorman"
     ],
     "tmdbRating": 6.919,
-    "tmdbVotes": 3225,
+    "tmdbVotes": 3227,
     "letterboxdRating": 3.34,
-    "letterboxdVotes": 213828,
+    "letterboxdVotes": 213944,
     "imdbId": "tt1187064",
     "letterboxdUrl": "https://letterboxd.com/tmdb/26466/",
     "providers": {
@@ -7360,7 +7375,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-08T17:35:14.357Z",
     "updatedAt": "2026-11-08T17:35:14.357Z",
-    "lastChecked": "2026-11-30T18:00:30.845Z"
+    "lastChecked": "2026-12-01T17:30:08.118Z"
   },
   {
     "tmdbId": 46420,
@@ -7382,7 +7397,7 @@
     "tmdbRating": 6.734,
     "tmdbVotes": 899,
     "letterboxdRating": 3.34,
-    "letterboxdVotes": 73353,
+    "letterboxdVotes": 73385,
     "imdbId": "tt1316536",
     "letterboxdUrl": "https://letterboxd.com/tmdb/46420/",
     "providers": {
@@ -7396,7 +7411,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-08T17:36:19.712Z",
     "updatedAt": "2026-11-08T17:36:19.712Z",
-    "lastChecked": "2026-11-30T18:00:31.317Z"
+    "lastChecked": "2026-12-01T17:30:08.538Z"
   },
   {
     "tmdbId": 1567605,
@@ -7416,10 +7431,10 @@
       "Ian McKellen",
       "Andrea Riseborough"
     ],
-    "tmdbRating": 7.532,
-    "tmdbVotes": 234,
+    "tmdbRating": 7.5,
+    "tmdbVotes": 238,
     "letterboxdRating": 3.21,
-    "letterboxdVotes": 127345,
+    "letterboxdVotes": 130382,
     "imdbId": "tt38773219",
     "letterboxdUrl": "https://letterboxd.com/film/ebenezer-2026/",
     "providers": {
@@ -7430,7 +7445,7 @@
     "wantedBy": "benoit",
     "addedAt": "2026-11-09T14:51:43.340Z",
     "updatedAt": "2026-11-09T14:51:43.340Z",
-    "lastChecked": "2026-11-30T18:00:31.748Z"
+    "lastChecked": "2026-12-01T17:30:08.957Z"
   },
   {
     "tmdbId": 1118403,
@@ -7452,7 +7467,7 @@
     "tmdbRating": 6.8,
     "tmdbVotes": 62,
     "letterboxdRating": 3.28,
-    "letterboxdVotes": 46051,
+    "letterboxdVotes": 46088,
     "imdbId": "tt15408560",
     "letterboxdUrl": "https://letterboxd.com/film/the-chair-2022-1/",
     "providers": {
@@ -7463,7 +7478,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-09T17:56:03.544Z",
     "updatedAt": "2026-11-09T17:56:03.544Z",
-    "lastChecked": "2026-11-30T18:00:32.144Z"
+    "lastChecked": "2026-12-01T17:30:09.253Z"
   },
   {
     "tmdbId": 15384,
@@ -7484,10 +7499,10 @@
       "張震",
       "Zhao Wei"
     ],
-    "tmdbRating": 7.3,
-    "tmdbVotes": 520,
+    "tmdbRating": 7.273,
+    "tmdbVotes": 521,
     "letterboxdRating": 3.83,
-    "letterboxdVotes": 10872,
+    "letterboxdVotes": 10874,
     "imdbId": "tt1326972",
     "letterboxdUrl": "https://letterboxd.com/film/red-cliff-ii/",
     "providers": {
@@ -7498,7 +7513,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-14T11:09:37.100Z",
     "updatedAt": "2026-11-14T11:09:37.100Z",
-    "lastChecked": "2026-11-30T18:00:32.736Z"
+    "lastChecked": "2026-12-01T17:30:09.773Z"
   },
   {
     "tmdbId": 1417,
@@ -7520,9 +7535,9 @@
       "Ariadna Gil"
     ],
     "tmdbRating": 7.77,
-    "tmdbVotes": 11961,
+    "tmdbVotes": 11964,
     "letterboxdRating": 4.16,
-    "letterboxdVotes": 1142358,
+    "letterboxdVotes": 1142868,
     "imdbId": "tt0457430",
     "letterboxdUrl": "https://letterboxd.com/film/pans-labyrinth/",
     "providers": {
@@ -7533,13 +7548,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/le-labyrinthe-de-pan",
-      "checkedAt": "2026-11-30T18:00:33.005Z"
+      "checkedAt": "2026-12-01T17:30:10.046Z"
     },
     "availableSince": "2026-11-23T08:39:19.601Z",
     "wantedBy": null,
     "addedAt": "2026-11-15T19:48:55.505Z",
     "updatedAt": "2026-11-15T19:48:55.505Z",
-    "lastChecked": "2026-11-30T18:00:33.296Z"
+    "lastChecked": "2026-12-01T17:30:10.275Z"
   },
   {
     "tmdbId": 123377,
@@ -7561,7 +7576,7 @@
     "tmdbRating": 7,
     "tmdbVotes": 443,
     "letterboxdRating": 3.6,
-    "letterboxdVotes": 18380,
+    "letterboxdVotes": 18390,
     "imdbId": "tt2299842",
     "letterboxdUrl": "https://letterboxd.com/film/pieta/",
     "providers": {
@@ -7576,7 +7591,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-16T20:47:04.672Z",
     "updatedAt": "2026-11-16T20:47:04.672Z",
-    "lastChecked": "2026-11-30T18:00:33.751Z"
+    "lastChecked": "2026-12-01T17:30:10.708Z"
   },
   {
     "tmdbId": 22171,
@@ -7600,7 +7615,7 @@
     "tmdbRating": 6.7,
     "tmdbVotes": 427,
     "letterboxdRating": 3.77,
-    "letterboxdVotes": 76538,
+    "letterboxdVotes": 76571,
     "imdbId": "tt0082776",
     "letterboxdUrl": "https://letterboxd.com/film/ms-45/",
     "providers": {
@@ -7614,7 +7629,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-16T20:51:00.061Z",
     "updatedAt": "2026-11-16T20:51:00.061Z",
-    "lastChecked": "2026-11-30T18:00:34.185Z"
+    "lastChecked": "2026-12-01T17:30:11.195Z"
   },
   {
     "tmdbId": 54186,
@@ -7638,7 +7653,7 @@
     "tmdbRating": 7.584,
     "tmdbVotes": 1055,
     "letterboxdRating": 4,
-    "letterboxdVotes": 79945,
+    "letterboxdVotes": 79983,
     "imdbId": "tt1590089",
     "letterboxdUrl": "https://letterboxd.com/film/confessions/",
     "providers": {
@@ -7649,7 +7664,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-16T20:51:26.678Z",
     "updatedAt": "2026-11-16T20:51:26.678Z",
-    "lastChecked": "2026-11-30T18:00:34.676Z"
+    "lastChecked": "2026-12-01T17:30:12.223Z"
   },
   {
     "tmdbId": 18947,
@@ -7672,7 +7687,7 @@
     "tmdbRating": 7.227,
     "tmdbVotes": 2387,
     "letterboxdRating": 3.65,
-    "letterboxdVotes": 80518,
+    "letterboxdVotes": 80561,
     "imdbId": "tt1131729",
     "letterboxdUrl": "https://letterboxd.com/film/the-boat-that-rocked/",
     "providers": {
@@ -7697,13 +7712,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/good-morning-england",
-      "checkedAt": "2026-11-30T18:00:34.955Z"
+      "checkedAt": "2026-12-01T17:30:12.495Z"
     },
     "availableSince": "2026-11-23T08:39:21.505Z",
     "wantedBy": null,
     "addedAt": "2026-11-17T08:53:43.016Z",
     "updatedAt": "2026-11-17T08:53:43.016Z",
-    "lastChecked": "2026-11-30T18:00:35.201Z",
+    "lastChecked": "2026-12-01T17:30:12.584Z",
     "wm": {
       "status": "ok",
       "families": [
@@ -7736,7 +7751,7 @@
     "tmdbRating": 6.4,
     "tmdbVotes": 21,
     "letterboxdRating": 3.47,
-    "letterboxdVotes": 649,
+    "letterboxdVotes": 650,
     "imdbId": "tt0082508",
     "letterboxdUrl": "https://letterboxd.com/film/heartland/",
     "providers": {
@@ -7747,7 +7762,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-17T14:17:06.563Z",
     "updatedAt": "2026-11-17T14:17:06.563Z",
-    "lastChecked": "2026-11-30T18:00:35.612Z"
+    "lastChecked": "2026-12-01T17:30:13.045Z"
   },
   {
     "tmdbId": 4916,
@@ -7770,7 +7785,7 @@
     "tmdbRating": 5.7,
     "tmdbVotes": 156,
     "letterboxdRating": 2.99,
-    "letterboxdVotes": 3725,
+    "letterboxdVotes": 3726,
     "imdbId": "tt0107057",
     "letterboxdUrl": "https://letterboxd.com/tmdb/4916/",
     "providers": {
@@ -7784,7 +7799,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-17T19:18:45.400Z",
     "updatedAt": "2026-11-17T19:18:45.400Z",
-    "lastChecked": "2026-11-30T18:00:36.152Z"
+    "lastChecked": "2026-12-01T17:30:13.527Z"
   },
   {
     "tmdbId": 1813,
@@ -7806,9 +7821,9 @@
       "Judith Ivey"
     ],
     "tmdbRating": 7.483,
-    "tmdbVotes": 7231,
+    "tmdbVotes": 7234,
     "letterboxdRating": 3.67,
-    "letterboxdVotes": 591415,
+    "letterboxdVotes": 591750,
     "imdbId": "tt0118971",
     "letterboxdUrl": "https://letterboxd.com/film/the-devils-advocate/",
     "providers": {
@@ -7829,7 +7844,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-17T19:19:59.084Z",
     "updatedAt": "2026-11-17T19:19:59.084Z",
-    "lastChecked": "2026-11-30T18:00:36.508Z"
+    "lastChecked": "2026-12-01T17:30:13.886Z"
   },
   {
     "tmdbId": 7299,
@@ -7851,9 +7866,9 @@
       "Sean Bean"
     ],
     "tmdbRating": 7.06,
-    "tmdbVotes": 5358,
+    "tmdbVotes": 5359,
     "letterboxdRating": 3.36,
-    "letterboxdVotes": 175325,
+    "letterboxdVotes": 175422,
     "imdbId": "tt0238380",
     "letterboxdUrl": "https://letterboxd.com/film/equilibrium/",
     "providers": {
@@ -7869,7 +7884,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-17T19:34:36.645Z",
     "updatedAt": "2026-11-17T19:34:36.645Z",
-    "lastChecked": "2026-11-30T18:00:36.914Z"
+    "lastChecked": "2026-12-01T17:30:14.295Z"
   },
   {
     "tmdbId": 9696,
@@ -7893,11 +7908,12 @@
     "tmdbRating": 6.994,
     "tmdbVotes": 1172,
     "letterboxdRating": 3.62,
-    "letterboxdVotes": 159716,
+    "letterboxdVotes": 159789,
     "imdbId": "tt0296042",
     "letterboxdUrl": "https://letterboxd.com/tmdb/9696/",
     "providers": {
       "abonnement": [
+        "Shadowz",
         "Médiathèque numérique"
       ],
       "vod": [
@@ -7911,13 +7927,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/ichi-the-killer",
-      "checkedAt": "2026-11-30T18:00:37.117Z"
+      "checkedAt": "2026-12-01T17:30:14.576Z"
     },
-    "availableSince": "2026-11-23T08:39:23.628Z",
+    "availableSince": "2026-12-01T17:30:14.576Z",
     "wantedBy": null,
     "addedAt": "2026-11-21T07:09:02.086Z",
     "updatedAt": "2026-11-21T07:09:02.086Z",
-    "lastChecked": "2026-11-30T18:00:37.472Z"
+    "lastChecked": "2026-12-01T17:30:14.733Z"
   },
   {
     "tmdbId": 776797,
@@ -7940,7 +7956,7 @@
     "tmdbRating": 6.845,
     "tmdbVotes": 1291,
     "letterboxdRating": 3.09,
-    "letterboxdVotes": 139943,
+    "letterboxdVotes": 139997,
     "imdbId": "tt13872248",
     "letterboxdUrl": "https://letterboxd.com/tmdb/776797/",
     "providers": {
@@ -7964,13 +7980,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/the-sadness",
-      "checkedAt": "2026-11-30T18:00:37.776Z"
+      "checkedAt": "2026-12-01T17:30:14.960Z"
     },
     "availableSince": "2026-11-23T08:39:24.089Z",
     "wantedBy": null,
     "addedAt": "2026-11-21T07:10:19.253Z",
     "updatedAt": "2026-11-21T07:10:19.253Z",
-    "lastChecked": "2026-11-30T18:00:38.003Z",
+    "lastChecked": "2026-12-01T17:30:15.121Z",
     "wm": {
       "status": "ok",
       "families": [
@@ -7999,10 +8015,10 @@
       "Gene Hackman",
       "Richard Dreyfuss"
     ],
-    "tmdbRating": 6.631,
-    "tmdbVotes": 320,
+    "tmdbRating": 6.629,
+    "tmdbVotes": 321,
     "letterboxdRating": 3.56,
-    "letterboxdVotes": 43306,
+    "letterboxdVotes": 43324,
     "imdbId": "tt0100395",
     "letterboxdUrl": "https://letterboxd.com/film/postcards-from-the-edge/",
     "providers": {
@@ -8017,7 +8033,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-23T07:01:50.836Z",
     "updatedAt": "2026-11-23T07:01:50.836Z",
-    "lastChecked": "2026-11-30T18:00:38.503Z"
+    "lastChecked": "2026-12-01T17:30:15.677Z"
   },
   {
     "tmdbId": 14139,
@@ -8040,7 +8056,7 @@
     "tmdbRating": 7,
     "tmdbVotes": 1583,
     "letterboxdRating": 3.65,
-    "letterboxdVotes": 75684,
+    "letterboxdVotes": 75708,
     "imdbId": "tt0480669",
     "letterboxdUrl": "https://letterboxd.com/film/timecrimes/",
     "providers": {
@@ -8051,7 +8067,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-23T13:40:14.055Z",
     "updatedAt": "2026-11-23T13:40:14.055Z",
-    "lastChecked": "2026-11-30T18:00:38.825Z"
+    "lastChecked": "2026-12-01T17:30:16.089Z"
   },
   {
     "tmdbId": 14337,
@@ -8073,9 +8089,9 @@
       "Carrie Crawford"
     ],
     "tmdbRating": 6.745,
-    "tmdbVotes": 2614,
+    "tmdbVotes": 2615,
     "letterboxdRating": 3.55,
-    "letterboxdVotes": 192661,
+    "letterboxdVotes": 192739,
     "imdbId": "tt0390384",
     "letterboxdUrl": "https://letterboxd.com/film/primer/",
     "providers": {
@@ -8086,7 +8102,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-23T14:43:14.664Z",
     "updatedAt": "2026-11-23T14:43:14.664Z",
-    "lastChecked": "2026-11-30T18:00:39.329Z"
+    "lastChecked": "2026-12-01T17:30:16.446Z"
   },
   {
     "tmdbId": 242090,
@@ -8107,10 +8123,10 @@
       "Kiana Cason",
       "Kaitlyn Dodson"
     ],
-    "tmdbRating": 6.855,
-    "tmdbVotes": 836,
+    "tmdbRating": 6.854,
+    "tmdbVotes": 837,
     "letterboxdRating": 3.57,
-    "letterboxdVotes": 74371,
+    "letterboxdVotes": 74405,
     "imdbId": "tt2756032",
     "letterboxdUrl": "https://letterboxd.com/film/the-one-i-love-2014/",
     "providers": {
@@ -8121,7 +8137,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-23T14:44:59.477Z",
     "updatedAt": "2026-11-23T14:44:59.477Z",
-    "lastChecked": "2026-11-30T18:00:39.684Z"
+    "lastChecked": "2026-12-01T17:30:16.811Z"
   },
   {
     "tmdbId": 189071,
@@ -8146,7 +8162,7 @@
     "tmdbRating": 6.847,
     "tmdbVotes": 36,
     "letterboxdRating": 3.29,
-    "letterboxdVotes": 914,
+    "letterboxdVotes": 915,
     "imdbId": "tt0159362",
     "letterboxdUrl": "https://letterboxd.com/film/city-hunter-million-dollar-conspiracy/",
     "providers": {
@@ -8160,7 +8176,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-25T06:46:47.005Z",
     "updatedAt": "2026-11-25T06:46:47.005Z",
-    "lastChecked": "2026-11-30T18:00:40.678Z",
+    "lastChecked": "2026-12-01T17:30:17.516Z",
     "wm": {
       "status": "mismatch",
       "families": [
@@ -8197,7 +8213,7 @@
     "tmdbRating": 6.244,
     "tmdbVotes": 41,
     "letterboxdRating": 3.37,
-    "letterboxdVotes": 881,
+    "letterboxdVotes": 882,
     "imdbId": "tt0099272",
     "letterboxdUrl": "https://letterboxd.com/film/city-hunter-bay-city-wars/",
     "providers": {
@@ -8211,7 +8227,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-25T06:47:01.752Z",
     "updatedAt": "2026-11-25T06:47:01.752Z",
-    "lastChecked": "2026-11-30T18:00:41.135Z",
+    "lastChecked": "2026-12-01T17:30:17.923Z",
     "wm": {
       "status": "mismatch",
       "families": [
@@ -8244,7 +8260,7 @@
     "tmdbRating": 7.007,
     "tmdbVotes": 835,
     "letterboxdRating": 3.87,
-    "letterboxdVotes": 74591,
+    "letterboxdVotes": 74614,
     "imdbId": "tt1226774",
     "letterboxdUrl": "https://letterboxd.com/film/in-the-loop/",
     "providers": {
@@ -8262,13 +8278,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/in-the-loop",
-      "checkedAt": "2026-11-30T18:00:41.352Z"
+      "checkedAt": "2026-12-01T17:30:18.176Z"
     },
     "availableSince": "2026-11-25T06:54:42.783Z",
     "wantedBy": null,
     "addedAt": "2026-11-25T06:51:58.328Z",
     "updatedAt": "2026-11-25T06:51:58.328Z",
-    "lastChecked": "2026-11-30T18:00:41.524Z"
+    "lastChecked": "2026-12-01T17:30:18.256Z"
   },
   {
     "tmdbId": 586,
@@ -8291,7 +8307,7 @@
     "tmdbRating": 6.928,
     "tmdbVotes": 1125,
     "letterboxdRating": 3.55,
-    "letterboxdVotes": 58138,
+    "letterboxdVotes": 58183,
     "imdbId": "tt0120885",
     "letterboxdUrl": "https://letterboxd.com/film/wag-the-dog/",
     "providers": {
@@ -8304,7 +8320,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-25T06:52:46.828Z",
     "updatedAt": "2026-11-25T06:52:46.828Z",
-    "lastChecked": "2026-11-30T18:00:42.311Z"
+    "lastChecked": "2026-12-01T17:30:18.883Z"
   },
   {
     "tmdbId": 989662,
@@ -8327,7 +8343,7 @@
     "tmdbRating": 6.9,
     "tmdbVotes": 546,
     "letterboxdRating": 3.81,
-    "letterboxdVotes": 320854,
+    "letterboxdVotes": 320932,
     "imdbId": "tt21097228",
     "letterboxdUrl": "https://letterboxd.com/film/a-different-man/",
     "providers": {
@@ -8338,7 +8354,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-26T07:33:06.852Z",
     "updatedAt": "2026-11-26T07:33:06.852Z",
-    "lastChecked": "2026-11-30T18:00:42.772Z"
+    "lastChecked": "2026-12-01T17:30:19.314Z"
   },
   {
     "tmdbId": 18311,
@@ -8359,10 +8375,10 @@
       "Carina Lau",
       "Jacky Cheung"
     ],
-    "tmdbRating": 7.269,
+    "tmdbRating": 7.3,
     "tmdbVotes": 640,
     "letterboxdRating": 3.82,
-    "letterboxdVotes": 112011,
+    "letterboxdVotes": 112071,
     "imdbId": "tt0101258",
     "letterboxdUrl": "https://letterboxd.com/film/ah-fei-jing-juen/",
     "providers": {
@@ -8378,13 +8394,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/nos-annees-sauvages",
-      "checkedAt": "2026-11-30T18:00:43.111Z"
+      "checkedAt": "2026-12-01T17:30:19.586Z"
     },
     "availableSince": "2026-11-26T07:49:19.220Z",
     "wantedBy": null,
     "addedAt": "2026-11-26T07:44:51.780Z",
     "updatedAt": "2026-11-26T07:44:51.780Z",
-    "lastChecked": "2026-11-30T18:00:43.238Z"
+    "lastChecked": "2026-12-01T17:30:19.663Z"
   },
   {
     "tmdbId": 361292,
@@ -8407,8 +8423,8 @@
     ],
     "tmdbRating": 6.882,
     "tmdbVotes": 2893,
-    "letterboxdRating": 3.72,
-    "letterboxdVotes": 584480,
+    "letterboxdRating": 3.73,
+    "letterboxdVotes": 584617,
     "imdbId": "tt1034415",
     "letterboxdUrl": "https://letterboxd.com/film/suspiria-2018/",
     "providers": {
@@ -8429,7 +8445,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-26T17:40:50.271Z",
     "updatedAt": "2026-11-26T17:40:50.271Z",
-    "lastChecked": "2026-11-30T18:00:43.652Z"
+    "lastChecked": "2026-12-01T17:30:20.229Z"
   },
   {
     "tmdbId": 1917,
@@ -8450,13 +8466,12 @@
     ],
     "tmdbRating": 6,
     "tmdbVotes": 41,
-    "letterboxdRating": 3.25,
+    "letterboxdRating": 3.24,
     "letterboxdVotes": 492,
     "imdbId": "tt0326036",
     "letterboxdUrl": "https://letterboxd.com/tmdb/1917/",
     "providers": {
       "abonnement": [
-        "Cine+ OCS Amazon Channel ",
         "Médiathèque numérique"
       ],
       "vod": [
@@ -8473,13 +8488,13 @@
     },
     "mn": {
       "url": "https://vod.mediatheque-numerique.com/films/qui-a-tue-bambi",
-      "checkedAt": "2026-11-30T18:00:43.962Z"
+      "checkedAt": "2026-12-01T17:30:20.509Z"
     },
     "availableSince": "2026-11-29T19:59:03.970Z",
     "wantedBy": null,
     "addedAt": "2026-11-29T19:54:56.138Z",
     "updatedAt": "2026-11-29T19:54:56.138Z",
-    "lastChecked": "2026-11-30T18:00:44.247Z"
+    "lastChecked": "2026-12-01T17:30:20.780Z"
   },
   {
     "tmdbId": 1275779,
@@ -8500,9 +8515,9 @@
       "Colman Domingo"
     ],
     "tmdbRating": 7.398,
-    "tmdbVotes": 4108,
+    "tmdbVotes": 4114,
     "letterboxdRating": 3,
-    "letterboxdVotes": 1155323,
+    "letterboxdVotes": 1156320,
     "imdbId": "tt15047880",
     "letterboxdUrl": "https://letterboxd.com/film/disclosure-day/",
     "providers": {
@@ -8524,7 +8539,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-29T22:17:20.478Z",
     "updatedAt": "2026-11-29T22:17:20.478Z",
-    "lastChecked": "2026-11-30T18:00:44.710Z"
+    "lastChecked": "2026-12-01T17:30:21.176Z"
   },
   {
     "tmdbId": 1325734,
@@ -8545,10 +8560,10 @@
       "Mamoudou Athie",
       "Hailey Benton Gates"
     ],
-    "tmdbRating": 6.912,
-    "tmdbVotes": 2138,
+    "tmdbRating": 6.913,
+    "tmdbVotes": 2143,
     "letterboxdRating": 3.62,
-    "letterboxdVotes": 3150080,
+    "letterboxdVotes": 3153944,
     "imdbId": "tt33071426",
     "letterboxdUrl": "https://letterboxd.com/film/the-drama/",
     "providers": {
@@ -8568,7 +8583,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-29T22:17:52.467Z",
     "updatedAt": "2026-11-29T22:17:52.467Z",
-    "lastChecked": "2026-11-30T18:00:45.128Z"
+    "lastChecked": "2026-12-01T17:30:21.526Z"
   },
   {
     "tmdbId": 16642,
@@ -8591,7 +8606,7 @@
     "tmdbRating": 7.475,
     "tmdbVotes": 1243,
     "letterboxdRating": 4.09,
-    "letterboxdVotes": 188722,
+    "letterboxdVotes": 188821,
     "imdbId": "tt0077405",
     "letterboxdUrl": "https://letterboxd.com/film/days-of-heaven/",
     "providers": {
@@ -8613,7 +8628,7 @@
     "wantedBy": null,
     "addedAt": "2026-11-30T16:35:08.744Z",
     "updatedAt": "2026-11-30T16:35:08.744Z",
-    "lastChecked": "2026-11-30T18:00:45.660Z"
+    "lastChecked": "2026-12-01T17:30:21.828Z"
   },
   {
     "tmdbId": 18784,
@@ -8635,8 +8650,8 @@
     ],
     "tmdbRating": 6.953,
     "tmdbVotes": 204,
-    "letterboxdRating": null,
-    "letterboxdVotes": null,
+    "letterboxdRating": 3.61,
+    "letterboxdVotes": 7977,
     "imdbId": "tt0052151",
     "letterboxdUrl": "https://letterboxd.com/film/run-silent-run-deep/",
     "providers": {
@@ -8653,7 +8668,16 @@
     "wantedBy": null,
     "addedAt": "2026-12-01T17:20:39.972Z",
     "updatedAt": "2026-12-01T17:20:39.972Z",
-    "lastChecked": "2026-12-01T17:20:42.421Z"
+    "lastChecked": "2026-12-01T17:30:22.191Z",
+    "wm": {
+      "status": "ok",
+      "families": [
+        "prime"
+      ],
+      "missing": [],
+      "id": 1327683,
+      "checkedAt": "2026-12-01T17:30:23.815Z"
+    }
   },
   {
     "tmdbId": 254320,
@@ -8676,13 +8700,14 @@
     ],
     "tmdbRating": 7.019,
     "tmdbVotes": 7244,
-    "letterboxdRating": null,
-    "letterboxdVotes": null,
+    "letterboxdRating": 3.73,
+    "letterboxdVotes": 1246030,
     "imdbId": "tt3464902",
     "letterboxdUrl": "https://letterboxd.com/film/the-lobster/",
     "providers": {
       "abonnement": [
-        "Canal+"
+        "Canal+",
+        "Médiathèque numérique"
       ],
       "vod": [
         "Molotov TV",
@@ -8698,11 +8723,15 @@
         "ARTE VOD"
       ]
     },
-    "availableSince": "2026-12-01T17:22:30.848Z",
+    "mn": {
+      "url": "https://vod.mediatheque-numerique.com/films/the-lobster",
+      "checkedAt": "2026-12-01T17:30:22.476Z"
+    },
+    "availableSince": "2026-12-01T17:30:22.476Z",
     "wantedBy": null,
     "addedAt": "2026-12-01T17:22:28.832Z",
     "updatedAt": "2026-12-01T17:22:28.832Z",
-    "lastChecked": "2026-12-01T17:22:30.848Z"
+    "lastChecked": "2026-12-01T17:30:22.556Z"
   },
   {
     "tmdbId": 670,
@@ -8724,12 +8753,14 @@
     ],
     "tmdbRating": 8.232,
     "tmdbVotes": 10473,
-    "letterboxdRating": null,
-    "letterboxdVotes": null,
+    "letterboxdRating": 4.36,
+    "letterboxdVotes": 1802320,
     "imdbId": "tt0364569",
     "letterboxdUrl": "https://letterboxd.com/film/oldboy/",
     "providers": {
-      "abonnement": [],
+      "abonnement": [
+        "Médiathèque numérique"
+      ],
       "vod": [
         "Molotov TV",
         "SFR Play",
@@ -8744,11 +8775,15 @@
         "YouTube"
       ]
     },
-    "availableSince": null,
+    "mn": {
+      "url": "https://vod.mediatheque-numerique.com/films/old-boy",
+      "checkedAt": "2026-12-01T17:30:22.832Z"
+    },
+    "availableSince": "2026-12-01T17:30:22.832Z",
     "wantedBy": null,
     "addedAt": "2026-12-01T17:25:24.433Z",
     "updatedAt": "2026-12-01T17:25:24.433Z",
-    "lastChecked": "2026-12-01T17:25:26.441Z"
+    "lastChecked": "2026-12-01T17:30:22.916Z"
   },
   {
     "tmdbId": 6075,
@@ -8771,8 +8806,8 @@
     ],
     "tmdbRating": 7.826,
     "tmdbVotes": 3676,
-    "letterboxdRating": null,
-    "letterboxdVotes": null,
+    "letterboxdRating": 4.12,
+    "letterboxdVotes": 247227,
     "imdbId": "tt0106519",
     "letterboxdUrl": "https://letterboxd.com/film/carlitos-way/",
     "providers": {
@@ -8798,7 +8833,7 @@
     "wantedBy": null,
     "addedAt": "2026-12-01T17:26:08.264Z",
     "updatedAt": "2026-12-01T17:26:08.264Z",
-    "lastChecked": "2026-12-01T17:26:10.680Z"
+    "lastChecked": "2026-12-01T17:30:23.445Z"
   },
   {
     "tmdbId": 39142,
@@ -8820,8 +8855,8 @@
     ],
     "tmdbRating": 6.853,
     "tmdbVotes": 51,
-    "letterboxdRating": null,
-    "letterboxdVotes": null,
+    "letterboxdRating": 3.5,
+    "letterboxdVotes": 1504,
     "imdbId": "tt0038334",
     "letterboxdUrl": "https://letterboxd.com/film/the-battle-of-the-rails/",
     "providers": {
@@ -8845,6 +8880,6 @@
     "wantedBy": null,
     "addedAt": "2026-12-01T17:26:44.034Z",
     "updatedAt": "2026-12-01T17:26:44.034Z",
-    "lastChecked": "2026-12-01T17:26:46.212Z"
+    "lastChecked": "2026-12-01T17:30:23.810Z"
   }
 ]
