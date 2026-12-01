@@ -8705,56 +8705,6 @@
     "lastChecked": "2026-12-01T17:22:30.848Z"
   },
   {
-    "tmdbId": 115,
-    "title": "The Big Lebowski",
-    "year": "1998",
-    "director": "Joel Coen",
-    "poster": "https://image.tmdb.org/t/p/w500/6YrHMQwjaeLIa4kAMxgOGI76ao4.jpg",
-    "synopsis": "Un jour, deux malfrats viennent tabasser et rançonner Lebowski, dit « le Duc », un glandeur fini qui fume de l'herbe illicite, boit de la vodka-lait et passe son temps au bowling. Agacé par ces intrus, qui ont uriné sur son tapis, il part en chasse, accompagné par son pote Walter…",
-    "genres": [
-      "Comédie",
-      "Crime"
-    ],
-    "cast": [
-      "Jeff Bridges",
-      "John Goodman",
-      "Julianne Moore",
-      "Steve Buscemi",
-      "David Huddleston"
-    ],
-    "tmdbRating": 7.858,
-    "tmdbVotes": 12900,
-    "letterboxdRating": null,
-    "letterboxdVotes": null,
-    "imdbId": "tt0118715",
-    "letterboxdUrl": "https://letterboxd.com/film/the-big-lebowski/",
-    "providers": {
-      "abonnement": [
-        "Canal+",
-        "Cine+ OCS Amazon Channel "
-      ],
-      "vod": [
-        "Apple TV Store",
-        "Orange VOD",
-        "YouTube",
-        "Rakuten TV",
-        "Canal VOD",
-        "Sooner",
-        "Amazon Video",
-        "Pathé Home",
-        "VIVA by videofutur",
-        "Premiere Max",
-        "LaCinetek",
-        "ARTE VOD"
-      ]
-    },
-    "availableSince": "2026-12-01T17:23:43.634Z",
-    "wantedBy": null,
-    "addedAt": "2026-12-01T17:23:41.833Z",
-    "updatedAt": "2026-12-01T17:23:41.833Z",
-    "lastChecked": "2026-12-01T17:23:43.634Z"
-  },
-  {
     "tmdbId": 670,
     "title": "Old Boy",
     "year": "2003",
