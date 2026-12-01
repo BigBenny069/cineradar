@@ -1810,5 +1810,14 @@
     "addedAt": "2026-12-01T17:22:28.832Z",
     "updatedAt": "2026-12-01T17:22:28.832Z",
     "tmdbId": 254320
+  },
+  {
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "director": "Joel Coen",
+    "letterboxdUrl": "https://letterboxd.com/film/the-big-lebowski/",
+    "addedAt": "2026-12-01T17:23:41.833Z",
+    "updatedAt": "2026-12-01T17:23:41.833Z",
+    "tmdbId": 115
   }
 ]
