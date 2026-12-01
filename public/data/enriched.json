@@ -8799,5 +8799,55 @@
     "addedAt": "2026-12-01T17:25:24.433Z",
     "updatedAt": "2026-12-01T17:25:24.433Z",
     "lastChecked": "2026-12-01T17:25:26.441Z"
+  },
+  {
+    "tmdbId": 6075,
+    "title": "L'Impasse",
+    "year": "1993",
+    "director": "Brian De Palma",
+    "poster": "https://image.tmdb.org/t/p/w500/cjki1jkGhrDhs9ir1dV7qsCqeXz.jpg",
+    "synopsis": "En 1975, à New York, Carlito Brigante, un ancien trafiquant de drogue, est libéré de prison grâce à David Kleinfeld, son avocat, qui a découvert plusieurs vices de forme dans la manière dont le procureur Bill Norwalk avait instruit le procès. Carlito est bien décidé à rentrer dans le droit chemin et, dès qu'il aura économisé assez d'argent, il compte se retirer aux Bahamas pour s'assurer une retraite paisible avec Gail, sa compagne danseuse dans une boîte de strip-tease. Mais le destin en décidera autrement.",
+    "genres": [
+      "Crime",
+      "Drame",
+      "Thriller"
+    ],
+    "cast": [
+      "Al Pacino",
+      "Sean Penn",
+      "Penelope Ann Miller",
+      "John Leguizamo",
+      "Ingrid Rogers"
+    ],
+    "tmdbRating": 7.826,
+    "tmdbVotes": 3676,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0106519",
+    "letterboxdUrl": "https://letterboxd.com/film/carlitos-way/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "MUBI",
+        "MUBI Amazon Channel",
+        "Apple TV Store",
+        "Orange VOD",
+        "YouTube",
+        "Rakuten TV",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max",
+        "LaCinetek",
+        "ARTE VOD"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-01T17:26:08.264Z",
+    "updatedAt": "2026-12-01T17:26:08.264Z",
+    "lastChecked": "2026-12-01T17:26:10.680Z"
   }
 ]
