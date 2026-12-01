@@ -621,5 +621,12 @@
     "tmdbId": 776797,
     "reason": "manuel",
     "deletedAt": "2026-12-01T17:31:56.064Z"
+  },
+  {
+    "title": "Douze hommes en colère",
+    "year": 1957,
+    "tmdbId": 389,
+    "reason": "cinemaison",
+    "deletedAt": "2026-12-01T17:35:35.948Z"
   }
 ]
