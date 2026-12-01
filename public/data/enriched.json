@@ -8654,5 +8654,54 @@
     "addedAt": "2026-12-01T17:20:39.972Z",
     "updatedAt": "2026-12-01T17:20:39.972Z",
     "lastChecked": "2026-12-01T17:20:42.421Z"
+  },
+  {
+    "tmdbId": 254320,
+    "title": "The Lobster",
+    "year": "2015",
+    "director": "Yórgos Lánthimos",
+    "poster": "https://image.tmdb.org/t/p/w500/nSE3MHSJktdxUjWPUKaKREkPAzm.jpg",
+    "synopsis": "Dans un futur proche, la société ne tolère plus les célibataires. Ceux-ci sont arrêtés et sommés de passer 45 jours maximum dans un hôtel. Là, entre différentes activités, ils doivent rencontrer un ou une élue qu'ils épouseront par la suite. S'ils n'y parviennent pas avant le délai imposé, ils seront transformés en l'animal qu'ils ont choisi à leur arrivée. David, qui vient d'intégrer l'établissement, a choisi le homard comme animal de réincarnation. Il apprend difficilement les règles de l'établissement. Puis, il fait la connaissance d'un homme qui a un défaut d'élocution et d'un autre qui boite. Pour échapper à son destin, il s'enfuit et rejoint dans les bois un groupe de résistants : les Solitaires...",
+    "genres": [
+      "Comédie",
+      "Drame",
+      "Romance"
+    ],
+    "cast": [
+      "Colin Farrell",
+      "Rachel Weisz",
+      "Olivia Colman",
+      "Léa Seydoux",
+      "Michael Smiley"
+    ],
+    "tmdbRating": 7.019,
+    "tmdbVotes": 7244,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt3464902",
+    "letterboxdUrl": "https://letterboxd.com/film/the-lobster/",
+    "providers": {
+      "abonnement": [
+        "Canal+"
+      ],
+      "vod": [
+        "Molotov TV",
+        "SFR Play",
+        "Apple TV Store",
+        "Orange VOD",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "VIVA by videofutur",
+        "Premiere Max",
+        "LaCinetek",
+        "ARTE VOD"
+      ]
+    },
+    "availableSince": "2026-12-01T17:22:30.848Z",
+    "wantedBy": null,
+    "addedAt": "2026-12-01T17:22:28.832Z",
+    "updatedAt": "2026-12-01T17:22:28.832Z",
+    "lastChecked": "2026-12-01T17:22:30.848Z"
   }
 ]
