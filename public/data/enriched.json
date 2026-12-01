@@ -8753,5 +8753,51 @@
     "addedAt": "2026-12-01T17:23:41.833Z",
     "updatedAt": "2026-12-01T17:23:41.833Z",
     "lastChecked": "2026-12-01T17:23:43.634Z"
+  },
+  {
+    "tmdbId": 670,
+    "title": "Old Boy",
+    "year": "2003",
+    "director": "Park Chan-Wook",
+    "poster": "https://image.tmdb.org/t/p/w500/u0Ct3708zXaoJCkF65bLfenQmhM.jpg",
+    "synopsis": "À la fin des années 80, Oh Dae-Soo, père de famille sans histoire, est enlevé un jour devant chez lui. Séquestré pendant plusieurs années dans une cellule privée, son seul lien avec l'extérieur est une télévision. Par le biais de cette télévision, il apprend le meurtre de sa femme, meurtre dont il est le principal suspect. Au désespoir d'être séquestré sans raison apparente succède alors chez le héros une rage intérieure vengeresse qui lui permet de survivre. Il est relâché 15 ans plus tard, toujours sans explication. Oh Dae-Soo est alors contacté par celui qui semble être le responsable de ses malheurs, qui lui propose de découvrir qui l'a enlevé et pourquoi. Le cauchemar continue pour le héros.",
+    "genres": [
+      "Thriller",
+      "Mystère"
+    ],
+    "cast": [
+      "Choi Min-sik",
+      "Yoo Ji-tae",
+      "Kang Hye-jung",
+      "Kim Byeong-ok",
+      "지대한"
+    ],
+    "tmdbRating": 8.232,
+    "tmdbVotes": 10473,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0364569",
+    "letterboxdUrl": "https://letterboxd.com/film/oldboy/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Molotov TV",
+        "SFR Play",
+        "Apple TV Store",
+        "Orange VOD",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max",
+        "YouTube"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-01T17:25:24.433Z",
+    "updatedAt": "2026-12-01T17:25:24.433Z",
+    "lastChecked": "2026-12-01T17:25:26.441Z"
   }
 ]
