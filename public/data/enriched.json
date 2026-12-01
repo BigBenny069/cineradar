@@ -4455,62 +4455,6 @@
     "lastChecked": "2026-12-01T17:29:38.762Z"
   },
   {
-    "tmdbId": 389,
-    "title": "Douze hommes en colère",
-    "year": "1957",
-    "director": "Sidney Lumet",
-    "poster": "https://image.tmdb.org/t/p/w500/fFXrCl7nBFFaQU3IgTlinvk6vTi.jpg",
-    "synopsis": "Un jeune homme d'origine modeste est accusé du meurtre de son père et risque la peine de mort. Le jury composé de douze hommes se retire pour délibérer et procède immédiatement à un vote : onze votent coupable, or la décision doit être prise à l'unanimité. Le juré qui a voté non-coupable, sommé de se justifier, explique qu'il a un doute et que la vie d'un homme mérite quelques heures de discussion. Il s'emploie alors à les convaincre un par un.",
-    "genres": [
-      "Drame"
-    ],
-    "cast": [
-      "Martin Balsam",
-      "John Fiedler",
-      "Lee J. Cobb",
-      "E.G. Marshall",
-      "Jack Klugman"
-    ],
-    "tmdbRating": 8.578,
-    "tmdbVotes": 10654,
-    "letterboxdRating": 4.63,
-    "letterboxdVotes": 1839266,
-    "imdbId": "tt0050083",
-    "letterboxdUrl": "https://letterboxd.com/tmdb/389/",
-    "providers": {
-      "abonnement": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads"
-      ],
-      "vod": [
-        "MUBI",
-        "MUBI Amazon Channel",
-        "Apple TV Store",
-        "Orange VOD",
-        "Rakuten TV",
-        "Canal VOD",
-        "Amazon Video",
-        "Pathé Home"
-      ]
-    },
-    "availableSince": "2026-12-01T17:29:39.027Z",
-    "wantedBy": null,
-    "addedAt": "2026-09-28T13:49:31.476Z",
-    "updatedAt": "2026-09-28T13:49:31.476Z",
-    "lastChecked": "2026-12-01T17:29:39.191Z",
-    "wm": {
-      "status": "mismatch",
-      "families": [
-        "prime"
-      ],
-      "missing": [
-        "prime"
-      ],
-      "id": 11272,
-      "checkedAt": "2026-12-01T17:30:23.815Z"
-    }
-  },
-  {
     "tmdbId": 25237,
     "title": "Requiem pour un massacre",
     "year": "1985",
