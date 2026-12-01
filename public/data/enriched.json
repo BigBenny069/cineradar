@@ -8614,5 +8614,45 @@
     "addedAt": "2026-11-30T16:35:08.744Z",
     "updatedAt": "2026-11-30T16:35:08.744Z",
     "lastChecked": "2026-11-30T18:00:45.660Z"
+  },
+  {
+    "tmdbId": 18784,
+    "title": "L'Odyssée du sous-marin Nerka",
+    "year": "1958",
+    "director": "Robert Wise",
+    "poster": "https://image.tmdb.org/t/p/w500/sMdr9xq9JdJOpV7R3yGD0vnECY4.jpg",
+    "synopsis": "1942 : Détroit de Bungo. Le sous-marin du commandant Richardson est détruit par l'Akikaze, un destroyer japonais. Seul, Richardson et quelques membres de son équipage survivent. L'année suivante, à Pearl Harbor, le commandant reçoit la charge d'un autre submersible baptisé le Nerka. Mais il se heurte à l'hostilité du lieutenant Jim Bledsoe, le second, qui espérait obtenir le poste de commandant du bateau. Richardson veut affronter l'Akikaze et entraîne ses hommes dans sa vengeance.",
+    "genres": [
+      "Drame",
+      "Guerre"
+    ],
+    "cast": [
+      "Clark Gable",
+      "Burt Lancaster",
+      "Jack Warden",
+      "Brad Dexter",
+      "Don Rickles"
+    ],
+    "tmdbRating": 6.953,
+    "tmdbVotes": 204,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0052151",
+    "letterboxdUrl": "https://letterboxd.com/film/run-silent-run-deep/",
+    "providers": {
+      "abonnement": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
+      ],
+      "vod": [
+        "Molotov TV",
+        "SFR Play"
+      ]
+    },
+    "availableSince": "2026-12-01T17:20:42.421Z",
+    "wantedBy": null,
+    "addedAt": "2026-12-01T17:20:39.972Z",
+    "updatedAt": "2026-12-01T17:20:39.972Z",
+    "lastChecked": "2026-12-01T17:20:42.421Z"
   }
 ]
