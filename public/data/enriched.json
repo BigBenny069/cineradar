@@ -8849,5 +8849,52 @@
     "addedAt": "2026-12-01T17:26:08.264Z",
     "updatedAt": "2026-12-01T17:26:08.264Z",
     "lastChecked": "2026-12-01T17:26:10.680Z"
+  },
+  {
+    "tmdbId": 39142,
+    "title": "La Bataille du rail",
+    "year": "1946",
+    "director": "René Clément",
+    "poster": "https://image.tmdb.org/t/p/w500/vfGgV6CjKNdHFhXfTcyT5v51rM3.jpg",
+    "synopsis": "Pendant la Seconde Guerre Mondiale, Camargue, un chef de gare, aide autant qu'il le peut les juifs à fuir les zones occupées par les nazis. Ces résistants leur font traverser la frontière entre les deux France afin qu'ils ne se fassent pas déporter. Ils organisent également des sabotages d'opérations prévues par les Allemands et transmettent des informations précieuses au QG londonien. Ce groupe de héros s'appelle la « Résistance Fer ».",
+    "genres": [
+      "Drame",
+      "Guerre"
+    ],
+    "cast": [
+      "Charles Boyer",
+      "Jean Clarieux",
+      "Jean Daurand",
+      "François Joux",
+      "Tony Laurent"
+    ],
+    "tmdbRating": 6.853,
+    "tmdbVotes": 51,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0038334",
+    "letterboxdUrl": "https://letterboxd.com/film/the-battle-of-the-rails/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "INA madelen",
+        "M6+",
+        "Molotov TV",
+        "INA  madelen Amazon Channel",
+        "Apple TV Store",
+        "Orange VOD",
+        "YouTube",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "VIVA by videofutur",
+        "Premiere Max"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-01T17:26:44.034Z",
+    "updatedAt": "2026-12-01T17:26:44.034Z",
+    "lastChecked": "2026-12-01T17:26:46.212Z"
   }
 ]
