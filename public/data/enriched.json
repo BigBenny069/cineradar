@@ -8727,5 +8727,50 @@
     "addedAt": "2026-12-01T17:26:44.034Z",
     "updatedAt": "2026-12-01T17:26:44.034Z",
     "lastChecked": "2026-12-02T00:53:03.634Z"
+  },
+  {
+    "tmdbId": 100,
+    "title": "Arnaques, crimes et botanique",
+    "year": "1998",
+    "director": "Guy Ritchie",
+    "poster": "https://image.tmdb.org/t/p/w500/yCWGMcU0rI0dGq0snlKlCf9RZXR.jpg",
+    "synopsis": "Eddy, un joueur invétéré, s'apprête à participer à la plus grosse partie de cartes de sa vie avec un enjeu de cent mille Livres, somme qu'il a durement amassée avec ses trois acolytes, Tom, Baco et Soap. Eddy est considéré comme l'un des meilleurs joueurs du circuit, mais la partie s'avère être un coup monté à l'issue duquel il doit cinq cent mille Livres à son adversaire Hatchet Harry. Ce dernier lui donne une semaine pour réunir cette somme, sinon il aura les doigts coupés. Seul JD, le père d'Eddy, pourrait annuler la dette en cédant son bar à son vieux rival, Harry.",
+    "genres": [
+      "Comédie",
+      "Crime"
+    ],
+    "cast": [
+      "Vinnie Jones",
+      "Jason Flemyng",
+      "Dexter Fletcher",
+      "Nick Moran",
+      "Jason Statham"
+    ],
+    "tmdbRating": 8.091,
+    "tmdbVotes": 7584,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0120735",
+    "letterboxdUrl": "https://letterboxd.com/film/lock-stock-and-two-smoking-barrels/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Lionsgate+ Amazon Channel",
+        "Apple TV Store",
+        "Orange VOD",
+        "YouTube",
+        "Rakuten TV",
+        "Canal VOD",
+        "Amazon Video",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-02T16:43:40.805Z",
+    "updatedAt": "2026-12-02T16:43:40.805Z",
+    "lastChecked": "2026-12-02T16:43:42.991Z"
   }
 ]
