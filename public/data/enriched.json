@@ -8781,5 +8781,39 @@
     "addedAt": "2026-12-02T16:43:40.805Z",
     "updatedAt": "2026-12-02T16:43:40.805Z",
     "lastChecked": "2026-12-03T06:01:45.276Z"
+  },
+  {
+    "tmdbId": 67317,
+    "title": "Ma prof est une extraterrestre",
+    "year": "1989",
+    "director": "David DeCoteau",
+    "poster": "https://image.tmdb.org/t/p/w500/mttQhWkeZgLeLff6YixkvSVmRjt.jpg",
+    "synopsis": "Wesley Littlejohn est un lycéen timide et un élève modèle, qui n'ose déclarer sa flamme à la jolie Leeane. Le jour où son professeur de sciences naturelles disparaît mystérieusement, il est remplacé par la séduisante Miss Xenobia, qui ne passe pas inaperçue. La séduisante remplaçante est en fait une extraterrestre, qui va utiliser Wesley pour un programme de recherches. Du jour au lendemain, ce dernier va devenir un véritable tombeur, alors qu'une antenne se met à lui sortir de la tête à la moindre excitation. Si toutes les filles tombent désormais à ses pieds, cela va en revanche compliquer ses rapports avec la jolie Leeane.",
+    "genres": [
+      "Comédie",
+      "Science-Fiction"
+    ],
+    "cast": [
+      "Judy Landers",
+      "Billy Jayne",
+      "Olivia Barash",
+      "Stuart Fratkin",
+      "Raymond O'Connor"
+    ],
+    "tmdbRating": 5.088,
+    "tmdbVotes": 34,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0095060",
+    "letterboxdUrl": "https://letterboxd.com/film/dr-alien/",
+    "providers": {
+      "abonnement": [],
+      "vod": []
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-03T07:51:16.984Z",
+    "updatedAt": "2026-12-03T07:51:16.984Z",
+    "lastChecked": "2026-12-03T07:51:19.006Z"
   }
 ]
