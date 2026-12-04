@@ -628,5 +628,12 @@
     "tmdbId": 389,
     "reason": "cinemaison",
     "deletedAt": "2026-12-01T17:35:35.948Z"
+  },
+  {
+    "title": "Moonrise Kingdom",
+    "year": 2012,
+    "tmdbId": 83666,
+    "reason": "manuel",
+    "deletedAt": "2026-12-04T05:54:48.622Z"
   }
 ]
