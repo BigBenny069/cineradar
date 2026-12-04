@@ -979,64 +979,6 @@
     "lastChecked": "2026-12-03T07:54:15.369Z"
   },
   {
-    "tmdbId": 83666,
-    "title": "Moonrise Kingdom",
-    "year": "2012",
-    "director": "Wes Anderson",
-    "poster": "https://image.tmdb.org/t/p/w500/iDfjUWJ0w8XmEgaL4n1m7GI86BE.jpg",
-    "synopsis": "Sur une île au large de la Nouvelle-Angleterre, au cœur de l’été 1965, Suzy et Sam, douze ans, tombent amoureux, concluent un pacte secret et s’enfuient ensemble. Alors que chacun se mobilise pour les retrouver, une violente tempête s’approche des côtes et va bouleverser davantage encore la vie de la communauté.",
-    "genres": [
-      "Comédie",
-      "Drame",
-      "Romance"
-    ],
-    "cast": [
-      "Jared Gilman",
-      "Kara Hayward",
-      "Bruce Willis",
-      "Edward Norton",
-      "Bill Murray"
-    ],
-    "tmdbRating": 7.7,
-    "tmdbVotes": 6604,
-    "letterboxdRating": 4.03,
-    "letterboxdVotes": 1146952,
-    "imdbId": "tt1748122",
-    "letterboxdUrl": "https://letterboxd.com/film/moonrise-kingdom/",
-    "providers": {
-      "abonnement": [
-        "Cine+ OCS Amazon Channel ",
-        "Médiathèque numérique"
-      ],
-      "vod": [
-        "MUBI",
-        "Molotov TV",
-        "MUBI Amazon Channel",
-        "SFR Play",
-        "Apple TV Store",
-        "Orange VOD",
-        "YouTube",
-        "Rakuten TV",
-        "Canal VOD",
-        "Sooner",
-        "Amazon Video",
-        "Pathé Home",
-        "VIVA by videofutur",
-        "Premiere Max",
-        "ARTE VOD"
-      ]
-    },
-    "mn": {
-      "url": "https://vod.mediatheque-numerique.com/films/moonrise-kingdom",
-      "checkedAt": "2026-12-03T07:54:15.705Z"
-    },
-    "availableSince": "2026-12-02T16:46:38.529Z",
-    "wantedBy": "benoit",
-    "addedAt": "2026-08-21T20:11:46.244Z",
-    "updatedAt": "2026-08-21T20:11:46.244Z",
-    "lastChecked": "2026-12-03T07:54:15.764Z"
-  },
-  {
     "tmdbId": 12101,
     "title": "Soleil vert",
     "year": "1973",
