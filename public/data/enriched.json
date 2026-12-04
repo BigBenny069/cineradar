@@ -7781,55 +7781,6 @@
     "lastChecked": "2026-12-03T07:55:30.423Z"
   },
   {
-    "tmdbId": 9696,
-    "title": "Ichi the Killer",
-    "year": "2001",
-    "director": "Takashi Miike",
-    "poster": "https://image.tmdb.org/t/p/w500/x6M7uB7DFxsBaNRr2bJFHQi9yLZ.jpg",
-    "synopsis": "Un chef de gang a disparu, ainsi qu'une énorme somme d'argent qu'il avait en sa possession. Ses hommes se mettent à sa recherche, pensant d'abord à un coup d'une bande rivale. Mais ils découvrent rapidement que c'est un tueur professionnel qui se cache derrière toute cette affaire.",
-    "genres": [
-      "Action",
-      "Crime",
-      "Horreur"
-    ],
-    "cast": [
-      "Tadanobu Asano",
-      "Nao Omori",
-      "Shinya Tsukamoto",
-      "SABU",
-      "孫佳君"
-    ],
-    "tmdbRating": 6.994,
-    "tmdbVotes": 1172,
-    "letterboxdRating": 3.62,
-    "letterboxdVotes": 159889,
-    "imdbId": "tt0296042",
-    "letterboxdUrl": "https://letterboxd.com/tmdb/9696/",
-    "providers": {
-      "abonnement": [
-        "Shadowz",
-        "Médiathèque numérique"
-      ],
-      "vod": [
-        "Apple TV Store",
-        "Canal VOD",
-        "Sooner",
-        "VIVA by videofutur",
-        "Premiere Max",
-        "ARTE VOD"
-      ]
-    },
-    "mn": {
-      "url": "https://vod.mediatheque-numerique.com/films/ichi-the-killer",
-      "checkedAt": "2026-12-03T07:55:30.695Z"
-    },
-    "availableSince": "2026-12-01T17:30:14.576Z",
-    "wantedBy": null,
-    "addedAt": "2026-11-21T07:09:02.086Z",
-    "updatedAt": "2026-11-21T07:09:02.086Z",
-    "lastChecked": "2026-12-03T07:55:30.796Z"
-  },
-  {
     "tmdbId": 22414,
     "title": "Bons baisers d'Hollywood",
     "year": "1990",
