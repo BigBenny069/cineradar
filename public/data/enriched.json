@@ -8789,5 +8789,47 @@
     "addedAt": "2026-12-06T13:29:15.743Z",
     "updatedAt": "2026-12-06T13:29:15.743Z",
     "lastChecked": "2026-12-06T13:29:17.867Z"
+  },
+  {
+    "tmdbId": 11974,
+    "title": "Les Banlieusards",
+    "year": "1989",
+    "director": "Joe Dante",
+    "poster": "https://image.tmdb.org/t/p/w500/msiI22GfpMeRoXzBibEj7a7vMll.jpg",
+    "synopsis": "Les voisins d'une communauté tranquille de la banlieue américaine voient débarquer de nouveaux arrivants particulièrement mystérieux. Les résidents du quartier assouvissent leurs curiosité en espionnant leurs nouveaux voisins qui sont rapidement perçus comme de dangereux individus.",
+    "genres": [
+      "Comédie",
+      "Horreur",
+      "Thriller"
+    ],
+    "cast": [
+      "Tom Hanks",
+      "Bruce Dern",
+      "Carrie Fisher",
+      "Rick Ducommun",
+      "Wendy Schaal"
+    ],
+    "tmdbRating": 6.762,
+    "tmdbVotes": 1466,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0096734",
+    "letterboxdUrl": "https://letterboxd.com/film/the-burbs/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Apple TV Store",
+        "YouTube",
+        "Sooner",
+        "Amazon Video",
+        "VIVA by videofutur",
+        "Premiere Max"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-06T13:30:59.575Z",
+    "updatedAt": "2026-12-06T13:30:59.575Z",
+    "lastChecked": "2026-12-06T13:31:01.708Z"
   }
 ]
