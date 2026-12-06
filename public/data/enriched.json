@@ -8705,5 +8705,42 @@
     "addedAt": "2026-12-03T07:51:16.984Z",
     "updatedAt": "2026-12-03T07:51:16.984Z",
     "lastChecked": "2026-12-05T15:01:44.382Z"
+  },
+  {
+    "tmdbId": 9431,
+    "title": "Les Contes de la crypte - La Reine des vampires",
+    "year": "1996",
+    "director": "Gilbert Adler",
+    "poster": "https://image.tmdb.org/t/p/w500/9CE3kii9rDvftCwjU4lZm7yz906.jpg",
+    "synopsis": "La vampire séductrice Lilith a été ressuscitée afin d'officier en qualité de tenancière de la maison close Bordello of Blood. Opérant avec son armée d'insatiables consœurs, elle fait vivre à d'insouciants clients une terrifiante expérience. Mais la disparition d'un client et les recherches qu'elle engendre menacent soudain leurs activités...",
+    "genres": [
+      "Horreur",
+      "Comédie"
+    ],
+    "cast": [
+      "Dennis Miller",
+      "Erika Eleniak",
+      "Angie Everhart",
+      "Chris Sarandon",
+      "Corey Feldman"
+    ],
+    "tmdbRating": 5.953,
+    "tmdbVotes": 440,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0117826",
+    "letterboxdUrl": "https://letterboxd.com/film/bordello-of-blood/",
+    "providers": {
+      "abonnement": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
+      ],
+      "vod": []
+    },
+    "availableSince": "2026-12-06T13:25:09.914Z",
+    "wantedBy": null,
+    "addedAt": "2026-12-06T13:25:07.532Z",
+    "updatedAt": "2026-12-06T13:25:07.532Z",
+    "lastChecked": "2026-12-06T13:25:09.914Z"
   }
 ]
