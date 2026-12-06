@@ -8754,5 +8754,40 @@
       "id": 157774,
       "checkedAt": "2026-12-06T13:28:44.168Z"
     }
+  },
+  {
+    "tmdbId": 5680,
+    "title": "Elvira, maîtresse des ténèbres",
+    "year": "1988",
+    "director": "James Signorelli",
+    "poster": "https://image.tmdb.org/t/p/w500/t7HkpkGQOcCarpzXvQueK3Wg94O.jpg",
+    "synopsis": "Devenue une star de la série Z horrifique, Elvira voudrait monter un grand spectacle à Las Vegas, mais il lui manque cinquante mille dollars. C'est à ce moment qu'elle apprend la mort de sa riche grand-tante, Morgana. Avec ce décès renaît l'espoir. Elvira débarque alors dans la petite ville ultra conservatrice de Fallwell dans le Massachusetts. La grand-tante décédée ne lègue à Elvira que sa maison et un mystérieux livre de cuisine pour lequel un vieil oncle, Vincent, paraît prêt à toutes les folies. Elvira se heurte aussi à Chastity Pariah, une mégère représentant un club de défense de la moralité.",
+    "genres": [
+      "Comédie",
+      "Fantastique",
+      "Horreur"
+    ],
+    "cast": [
+      "Cassandra Peterson",
+      "William Morgan Sheppard",
+      "Daniel Greene",
+      "Edie McClurg",
+      "Susan Kellermann"
+    ],
+    "tmdbRating": 6.717,
+    "tmdbVotes": 661,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0095088",
+    "letterboxdUrl": "https://letterboxd.com/film/elvira-mistress-of-the-dark/",
+    "providers": {
+      "abonnement": [],
+      "vod": []
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-06T13:29:15.743Z",
+    "updatedAt": "2026-12-06T13:29:15.743Z",
+    "lastChecked": "2026-12-06T13:29:17.867Z"
   }
 ]
