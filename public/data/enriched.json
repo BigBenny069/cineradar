@@ -8867,5 +8867,46 @@
     "addedAt": "2026-12-06T13:31:53.532Z",
     "updatedAt": "2026-12-06T13:31:53.532Z",
     "lastChecked": "2026-12-06T13:31:55.691Z"
+  },
+  {
+    "tmdbId": 10843,
+    "title": "After Hours",
+    "year": "1985",
+    "director": "Martin Scorsese",
+    "poster": "https://image.tmdb.org/t/p/w500/xbnXHTgyliktMV9lLF9EASaYxG.jpg",
+    "synopsis": "Un soir, dans un café de New York, Paul Hackett un modeste informaticien, fait la connaissance de la séduisante Marcy avec qui il sympathise. La jeune femme l'invite chez elle, mais tout ne va pas se passer comme prévu.",
+    "genres": [
+      "Comédie",
+      "Thriller",
+      "Drame"
+    ],
+    "cast": [
+      "Griffin Dunne",
+      "Rosanna Arquette",
+      "Verna Bloom",
+      "Tommy Chong",
+      "Linda Fiorentino"
+    ],
+    "tmdbRating": 7.492,
+    "tmdbVotes": 1898,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0088680",
+    "letterboxdUrl": "https://letterboxd.com/film/after-hours/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Apple TV Store",
+        "YouTube",
+        "Canal VOD",
+        "Amazon Video",
+        "LaCinetek"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-06T13:32:20.124Z",
+    "updatedAt": "2026-12-06T13:32:20.124Z",
+    "lastChecked": "2026-12-06T13:32:22.300Z"
   }
 ]
