@@ -8831,5 +8831,41 @@
     "addedAt": "2026-12-06T13:30:59.575Z",
     "updatedAt": "2026-12-06T13:30:59.575Z",
     "lastChecked": "2026-12-06T13:31:01.708Z"
+  },
+  {
+    "tmdbId": 19383,
+    "title": "La Cible",
+    "year": "1968",
+    "director": "Peter Bogdanovich",
+    "poster": "https://image.tmdb.org/t/p/w500/i6RsycdOJqmCuxeTL6BvRiAwxlu.jpg",
+    "synopsis": "Une ancienne vedette du cinéma d'horreur, Byron Orlok, annonce son intention d'abandonner les écrans parce qu'à côté de la violence aveugle qui fait la une des journeaux, ses films ont l'air de Grand-Guignol suranné. Mais, cédant aux pressions de ses producteurs, il accepte d'apparaître une dernière fois en public pour présenter l'un de ses film dans un \"drive-in\". Pendant ce temps-là, un jeune homme bien comme il faut, Bobby Thompson, est pris soudain de folie furieuse, cet amateur d'armes à feu tire sur sa femme, sa mère et un jeune commis de l'épicerie voisine. Après ce triple meurtre, Thompson s'enfuit en voiture, avec tout son arsenal...",
+    "genres": [
+      "Thriller",
+      "Crime"
+    ],
+    "cast": [
+      "Tim O'Kelly",
+      "Boris Karloff",
+      "Arthur Peterson",
+      "Monte Landis",
+      "Nancy Hsueh"
+    ],
+    "tmdbRating": 7.079,
+    "tmdbVotes": 261,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0063671",
+    "letterboxdUrl": "https://letterboxd.com/film/targets/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Sooner"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-06T13:31:53.532Z",
+    "updatedAt": "2026-12-06T13:31:53.532Z",
+    "lastChecked": "2026-12-06T13:31:55.691Z"
   }
 ]
