@@ -8908,5 +8908,46 @@
     "addedAt": "2026-12-06T13:32:20.124Z",
     "updatedAt": "2026-12-06T13:32:20.124Z",
     "lastChecked": "2026-12-06T15:01:04.467Z"
+  },
+  {
+    "tmdbId": 30197,
+    "title": "Les Producteurs",
+    "year": "1968",
+    "director": "Mel Brooks",
+    "poster": "https://image.tmdb.org/t/p/w500/q8a6Sa06Pxli1zCzGRecEJC00b0.jpg",
+    "synopsis": "Afin de se mettre en faillite frauduleuse, un ancien producteur et un comptable joignent leurs efforts pour monter le spectacle théâtral le plus raté de tous les temps : « Le printemps d’Hitler ». Mais prise au second degré par les spectateurs, la pièce remporte un vif succès…",
+    "genres": [
+      "Comédie"
+    ],
+    "cast": [
+      "Zero Mostel",
+      "Gene Wilder",
+      "Dick Shawn",
+      "Kenneth Mars",
+      "Estelle Winwood"
+    ],
+    "tmdbRating": 7.062,
+    "tmdbVotes": 966,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0063462",
+    "letterboxdUrl": "https://letterboxd.com/film/the-producers/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Apple TV Store",
+        "Orange VOD",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "LaCinetek",
+        "ARTE VOD"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-07T06:38:30.028Z",
+    "updatedAt": "2026-12-07T06:38:30.028Z",
+    "lastChecked": "2026-12-07T06:38:32.312Z"
   }
 ]
