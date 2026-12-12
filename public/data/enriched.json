@@ -8901,5 +8901,43 @@
     "addedAt": "2026-12-07T06:38:30.028Z",
     "updatedAt": "2026-12-07T06:38:30.028Z",
     "lastChecked": "2026-12-11T22:45:39.564Z"
+  },
+  {
+    "tmdbId": 964,
+    "title": "Le Fantôme de l'Opéra",
+    "year": "1925",
+    "director": "Rupert Julian",
+    "poster": "https://image.tmdb.org/t/p/w500/2FX5TaLZewdpWvpX3ESAabTwYxI.jpg",
+    "synopsis": "Un fantôme au visage masqué hante les coulisses de l'Opéra de Paris. Amoureux d'une jeune cantatrice, il la séquestre dans l'espoir de susciter son amour.",
+    "genres": [
+      "Drame",
+      "Horreur"
+    ],
+    "cast": [
+      "Lon Chaney",
+      "Norman Kerry",
+      "Mary Philbin",
+      "Arthur Edmund Carewe",
+      "Gibson Gowland"
+    ],
+    "tmdbRating": 7.1,
+    "tmdbVotes": 433,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0016220",
+    "letterboxdUrl": "https://letterboxd.com/film/the-phantom-of-the-opera/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "TF1+",
+        "Bloodstream",
+        "Artiflix"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-12T11:18:33.387Z",
+    "updatedAt": "2026-12-12T11:18:33.387Z",
+    "lastChecked": "2026-12-12T11:18:35.435Z"
   }
 ]
