@@ -8989,5 +8989,49 @@
     "addedAt": "2026-12-12T15:04:24.150Z",
     "updatedAt": "2026-12-12T15:04:24.150Z",
     "lastChecked": "2026-12-12T15:04:26.664Z"
+  },
+  {
+    "tmdbId": 2013,
+    "title": "Le Scaphandre et le Papillon",
+    "year": "2007",
+    "director": "Julian Schnabel",
+    "poster": "https://image.tmdb.org/t/p/w500/res4M4iWhMl15fD4lxaeUh7obh9.jpg",
+    "synopsis": "Le 8 décembre 1995, un accident vasculaire brutal a plongé Jean-Dominique Bauby, journaliste et père de deux enfants, dans un coma profond. Quand il en sortit, toutes ses fonctions motrices étaient détériorées. Atteint de ce que la médecine appelle le \"locked-in syndrome\", il ne pouvait plus bouger, parler ni même respirer sans assistance. Dans ce corps inerte, seul un œil bouge. Cet œil, devient son lien avec le monde, avec les autres, avec la vie. Il cligne une fois pour dire \"oui\", deux fois pour dire \"non\". Avec son œil, il arrête l'attention de son visiteur sur les lettres de l'alphabet qu'on lui dicte et forme des mots, des phrases, des pages entières... Avec son œil, il écrit ce livre, \"Le Scaphandre et le Papillon\", dont chaque matin pendant des semaines, il a mémorisé les phrases avant de les dicter...",
+    "genres": [
+      "Drame",
+      "Histoire"
+    ],
+    "cast": [
+      "Mathieu Amalric",
+      "Emmanuelle Seigner",
+      "Marie-Josée Croze",
+      "Anne Consigny",
+      "Patrick Chesnais"
+    ],
+    "tmdbRating": 7.574,
+    "tmdbVotes": 1351,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0401383",
+    "letterboxdUrl": "https://letterboxd.com/film/the-diving-bell-and-the-butterfly/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Apple TV Store",
+        "Orange VOD",
+        "Rakuten TV",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "VIVA by videofutur",
+        "Premiere Max",
+        "LaCinetek"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-12T15:07:16.663Z",
+    "updatedAt": "2026-12-12T15:07:16.663Z",
+    "lastChecked": "2026-12-12T15:07:19.031Z"
   }
 ]
