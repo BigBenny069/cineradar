@@ -8947,5 +8947,47 @@
     "addedAt": "2026-12-12T11:18:33.387Z",
     "updatedAt": "2026-12-12T11:18:33.387Z",
     "lastChecked": "2026-12-12T11:22:52.278Z"
+  },
+  {
+    "tmdbId": 983,
+    "title": "L'homme qui voulut être roi",
+    "year": "1975",
+    "director": "John Huston",
+    "poster": "https://image.tmdb.org/t/p/w500/ob2eV5XBD5UtcrOHU0ndCf9r17P.jpg",
+    "synopsis": "À la fin du XIXème siècle, Rudyard Kipling, un jeune journaliste installé en Inde, fait la connaissance de Daniel Dravot et de Peachy Carnehan, deux anciens sergents de l'armée britannique à la recherche de la fortune et de la gloire. Après un long et périlleux voyage via l'Afghanistan, ces derniers pénètrent dans une contrée sauvage, le Kafristan, où des villageois sont en guerre contre une ville rivale. Tous deux s'engagent dans la bataille. Au cours des combats, Dravot reçoit une flèche en pleine poitrine, mais continue à lutter. En réalité, la flèche s'est plantée dans la cartouchière. Mais aux yeux du peuple, il passe pour un être surnaturel, le dieu Sikander, fils d'Alexandre le Grand. Après ce miracle supposé, Dravot est proclamé roi du Kafristan et bénéficie de la puissance absolue. Mais le pouvoir peut corrompre même le meilleur des hommes.",
+    "genres": [
+      "Aventure",
+      "Drame"
+    ],
+    "cast": [
+      "Sean Connery",
+      "Michael Caine",
+      "Christopher Plummer",
+      "Saeed Jaffrey",
+      "Doghmi Larbi"
+    ],
+    "tmdbRating": 7.47,
+    "tmdbVotes": 766,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0073341",
+    "letterboxdUrl": "https://letterboxd.com/film/the-man-who-would-be-king/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Apple TV Store",
+        "Orange VOD",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "VIVA by videofutur",
+        "Premiere Max"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-12T15:04:24.150Z",
+    "updatedAt": "2026-12-12T15:04:24.150Z",
+    "lastChecked": "2026-12-12T15:04:26.664Z"
   }
 ]
