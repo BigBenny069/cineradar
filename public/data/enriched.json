@@ -9079,5 +9079,49 @@
     "addedAt": "2026-12-13T15:51:13.279Z",
     "updatedAt": "2026-12-13T15:51:13.279Z",
     "lastChecked": "2026-12-13T15:55:05.487Z"
+  },
+  {
+    "tmdbId": 8363,
+    "title": "SuperGrave",
+    "year": "2007",
+    "director": "Greg Mottola",
+    "poster": "https://image.tmdb.org/t/p/w500/cmj66chVs6nWziOnCUeQPITGSlL.jpg",
+    "synopsis": "Evan et Seth sont deux amis pas très futés qui ne peuvent pas se passer l'un de l'autre. Pourtant, il va bien falloir qu'ils apprennent, parce que cette année, ils sont inscrits dans deux universités différentes ! Evan est craquant, plutôt intelligent et constamment terrifié par la vie - et les filles en particulier. De son côté, Seth parle trop, ne tient pas en place et s'intéresse vraiment beaucoup à tous les aspects de la reproduction humaine... Pour ces deux-là, il est temps d'affronter l'existence, les filles et leur destin, mais pour cela, ils doivent d'abord survivre à cette nuit fatidique, leur première nuit, celle qui vous excite, vous terrifie et dont vous vous souviendrez toute votre vie !",
+    "genres": [
+      "Comédie"
+    ],
+    "cast": [
+      "Jonah Hill",
+      "Michael Cera",
+      "Christopher Mintz-Plasse",
+      "Bill Hader",
+      "Seth Rogen"
+    ],
+    "tmdbRating": 7.279,
+    "tmdbVotes": 8576,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0829482",
+    "letterboxdUrl": "https://letterboxd.com/film/superbad/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Sony Pictures Core Amazon Channel",
+        "Apple TV Store",
+        "Orange VOD",
+        "YouTube",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-13T20:06:34.198Z",
+    "updatedAt": "2026-12-13T20:06:34.198Z",
+    "lastChecked": "2026-12-13T20:06:36.402Z"
   }
 ]
