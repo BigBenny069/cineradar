@@ -649,5 +649,12 @@
     "tmdbId": 11324,
     "reason": "cinemaison",
     "deletedAt": "2026-12-08T19:02:00.462Z"
+  },
+  {
+    "title": "Silenced",
+    "year": 2011,
+    "tmdbId": 81481,
+    "reason": "manuel",
+    "deletedAt": "2026-12-16T16:39:34.685Z"
   }
 ]
