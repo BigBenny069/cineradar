@@ -677,5 +677,12 @@
     "tmdbId": 660000,
     "reason": "cinemaison",
     "deletedAt": "2026-12-18T20:37:13.296Z"
+  },
+  {
+    "title": "Coyote vs. Acme",
+    "year": 2026,
+    "tmdbId": 1204680,
+    "reason": "manuel",
+    "deletedAt": "2026-12-18T21:14:24.887Z"
   }
 ]
