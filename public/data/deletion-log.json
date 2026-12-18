@@ -663,5 +663,12 @@
     "tmdbId": 1325734,
     "reason": "manuel",
     "deletedAt": "2026-12-17T12:14:27.157Z"
+  },
+  {
+    "title": "The Substance",
+    "year": 2024,
+    "tmdbId": 933260,
+    "reason": "cinemaison",
+    "deletedAt": "2026-12-18T20:32:34.508Z"
   }
 ]
