@@ -670,5 +670,12 @@
     "tmdbId": 933260,
     "reason": "cinemaison",
     "deletedAt": "2026-12-18T20:32:34.508Z"
+  },
+  {
+    "title": "Illusions perdues",
+    "year": 2021,
+    "tmdbId": 660000,
+    "reason": "cinemaison",
+    "deletedAt": "2026-12-18T20:37:13.296Z"
   }
 ]
