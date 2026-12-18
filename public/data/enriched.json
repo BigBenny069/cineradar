@@ -9083,5 +9083,52 @@
       "id": 1595824,
       "checkedAt": "2026-12-18T11:57:30.998Z"
     }
+  },
+  {
+    "tmdbId": 933260,
+    "title": "The Substance",
+    "year": "2024",
+    "director": "Coralie Fargeat",
+    "poster": "https://image.tmdb.org/t/p/w500/5Jfj6LqxOludXg454Vxef8dCJln.jpg",
+    "synopsis": "Elisabeth Sparkle, vedette d’une émission d’aérobic, est licenciée le jour de ses 50 ans à cause de son âge. Le moral au plus bas, elle reçoit une proposition inattendue, celle d'un mystérieux laboratoire lui proposant une « substance » miraculeuse : si elle se l’injecte, elle deviendra la meilleure version d’elle-même, plus jeune, plus belle, plus parfaite grâce à une modification de son ADN…",
+    "genres": [
+      "Horreur",
+      "Science-Fiction"
+    ],
+    "cast": [
+      "Demi Moore",
+      "Margaret Qualley",
+      "Dennis Quaid",
+      "Edward Hamilton-Clark",
+      "Gore Abrams"
+    ],
+    "tmdbRating": 7.133,
+    "tmdbVotes": 6956,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt17526714",
+    "letterboxdUrl": "https://letterboxd.com/film/the-substance/",
+    "providers": {
+      "abonnement": [
+        "Cine+ OCS Amazon Channel "
+      ],
+      "vod": [
+        "Apple TV Store",
+        "Orange VOD",
+        "Rakuten TV",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max",
+        "YouTube"
+      ]
+    },
+    "availableSince": "2026-12-18T20:31:17.466Z",
+    "wantedBy": null,
+    "addedAt": "2026-12-18T20:31:14.698Z",
+    "updatedAt": "2026-12-18T20:31:14.699Z",
+    "lastChecked": "2026-12-18T20:31:17.466Z"
   }
 ]
