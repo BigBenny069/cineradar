@@ -2015,64 +2015,6 @@
     "lastChecked": "2026-12-18T20:41:22.631Z"
   },
   {
-    "tmdbId": 1204680,
-    "title": "Coyote vs. Acme",
-    "year": "2026",
-    "director": "Dave Green",
-    "poster": "https://image.tmdb.org/t/p/w500/dFwseuSlDUNiwMuElDb3OAOQ8En.jpg",
-    "synopsis": "L'avocat Kevin Avery est engagé par Vil Coyote, un personnage des Looney Tunes qui veut attaquer en justice le conglomérat ACME. D'après lui, l'entreprise fabriquerait des produits défectueux. Kevin va découvrir que son ancien patron, Buddy Crane, est désormais le représentant légal de ladite société...",
-    "genres": [
-      "Comédie",
-      "Aventure",
-      "Familial",
-      "Animation"
-    ],
-    "cast": [
-      "Will Forte",
-      "Lana Condor",
-      "John Cena",
-      "Tone Bell",
-      "Martha Kelly"
-    ],
-    "tmdbRating": 8.105,
-    "tmdbVotes": 1713,
-    "letterboxdRating": null,
-    "letterboxdVotes": null,
-    "imdbId": "tt1756855",
-    "letterboxdUrl": "https://letterboxd.com/tmdb/1204680/",
-    "providers": {
-      "abonnement": [
-        "Paramount+ Amazon Channel"
-      ],
-      "vod": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Canal VOD",
-        "Sooner",
-        "Amazon Video",
-        "Pathé Home",
-        "VIVA by videofutur",
-        "Premiere Max"
-      ]
-    },
-    "availableSince": "2026-12-18T20:34:35.808Z",
-    "wantedBy": null,
-    "addedAt": "2026-09-05T17:13:07.348Z",
-    "updatedAt": "2026-09-05T17:13:07.348Z",
-    "lastChecked": "2026-12-18T20:41:22.841Z",
-    "wm": {
-      "status": "mismatch",
-      "families": [
-        "paramount"
-      ],
-      "missing": [
-        "paramount"
-      ],
-      "id": 1624092,
-      "checkedAt": "2026-12-18T20:35:43.886Z"
-    }
-  },
-  {
     "tmdbId": 1514026,
     "title": "Buddy",
     "year": "2026",
