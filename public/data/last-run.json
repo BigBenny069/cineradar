@@ -1,11 +1,11 @@
 {
-  "startedAt": "2026-12-18T20:33:57.235Z",
-  "finishedAt": "2026-12-18T20:35:44.818Z",
+  "startedAt": "2026-12-18T20:37:43.378Z",
+  "finishedAt": "2026-12-18T20:39:12.535Z",
   "trigger": "push sur movies.json",
   "status": "error",
-  "moviesChecked": 214,
+  "moviesChecked": 213,
   "unmatchedCount": 1,
-  "newlyAvailableCount": 1,
+  "newlyAvailableCount": 0,
   "errors": [
     {
       "title": "Milk & Serial",
