@@ -9009,5 +9009,46 @@
     "addedAt": "2026-12-19T09:52:46.519Z",
     "updatedAt": "2026-12-19T09:52:46.519Z",
     "lastChecked": "2026-12-19T11:21:31.610Z"
+  },
+  {
+    "tmdbId": 10776,
+    "title": "La Petite Boutique des horreurs",
+    "year": "1986",
+    "director": "Frank Oz",
+    "poster": "https://image.tmdb.org/t/p/w500/A1Rid7O0ucoT4g5yeFBF3ydiuSj.jpg",
+    "synopsis": "Dans le quartier le plus miteux de New York, Skid Row, se trouve une modeste boutique de fleurs. Les affaires vont mal et Mr. Mushnik, la mort dans l'âme, décide de fermer son magasin. C'est alors que Seymour, son employé, met en vitrine une fleur exotique achetée à un fleuriste chinois.",
+    "genres": [
+      "Horreur",
+      "Comédie"
+    ],
+    "cast": [
+      "Rick Moranis",
+      "Ellen Greene",
+      "Vincent Gardenia",
+      "Levi Stubbs",
+      "Steve Martin"
+    ],
+    "tmdbRating": 6.99,
+    "tmdbVotes": 1768,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0091419",
+    "letterboxdUrl": "https://letterboxd.com/film/little-shop-of-horrors/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Apple TV Store",
+        "YouTube",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "LaCinetek"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-19T20:23:33.637Z",
+    "updatedAt": "2026-12-19T20:23:33.637Z",
+    "lastChecked": "2026-12-19T20:23:35.836Z"
   }
 ]
