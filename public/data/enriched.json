@@ -8971,5 +8971,43 @@
     "addedAt": "2026-12-13T20:06:34.198Z",
     "updatedAt": "2026-12-13T20:06:34.198Z",
     "lastChecked": "2026-12-18T21:18:06.968Z"
+  },
+  {
+    "tmdbId": 7304,
+    "title": "La Peur au ventre",
+    "year": "2006",
+    "director": "Wayne Kramer",
+    "poster": "https://image.tmdb.org/t/p/w500/fexrQ92XGC7kxV8ssR4LhkNQmV9.jpg",
+    "synopsis": "Jusqu'à présent, Joey avait toujours réussi à jongler entre son job secret au service de la mafia italienne et son rôle de père de famille. Mais cette fois, le pire est arrivé. Le meilleur ami de son jeune fils lui a dérobé une arme qu'il cachait dans sa cave. Au-delà du danger, ce revolver est aussi une pièce à conviction impliquant les patrons de Joey dans un assassinat explosif. Le gamin qui l'a pris semble décidé à s'en servir contre son beau-père, un névrotique appartenant à la mafia russe, qui aurait tout intérêt à ce que cette preuve tombe entre les mains de la police. L'inspecteur Rydell est d'ailleurs sur le coup, mais il est loin d'être net...",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drame",
+      "Thriller"
+    ],
+    "cast": [
+      "Paul Walker",
+      "Cameron Bright",
+      "Vera Farmiga",
+      "Chazz Palminteri",
+      "Karel Roden"
+    ],
+    "tmdbRating": 7.007,
+    "tmdbVotes": 1247,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0404390",
+    "letterboxdUrl": "https://letterboxd.com/tmdb/7304/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "YouTube"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-19T09:52:46.519Z",
+    "updatedAt": "2026-12-19T09:52:46.519Z",
+    "lastChecked": "2026-12-19T09:52:48.679Z"
   }
 ]
