@@ -9,6 +9,7 @@ const { applyWatchmodeChecks } = require("../api/_shared/watchmode.cjs");
 const { applyReportEvaluation } = require("../api/_shared/reports.cjs");
 const { savePending, loadPending, clearPending } = require("../api/_shared/pending-notification.cjs");
 const { checkMediatheque, PLATFORM_NAME: MN_PLATFORM } = require("../api/_shared/mediatheque.cjs");
+const { lookupLetterboxd, isUnresolvedLink } = require("../api/_shared/letterboxd-titles.cjs");
 const { collectProviderLogos, sortedLogoMap } = require("../api/_shared/provider-logos.cjs");
 
 function loadSettings() {
@@ -389,6 +390,25 @@ async function syncWatchlists(inputMovies, history) {
   return { newEntries, review, removedTmdbIds };
 }
 
+const LB_RETRY_DAYS = 7;
+
+// Titres connus du film, du plus fiable au moins fiable : Letterboxd nomme ses
+// pages d'après le titre international (souvent anglais).
+async function collectLetterboxdTitles(details, movie) {
+  const titles = [details.original_title, details.title, movie.title];
+  try {
+    const res = await fetch(`${BASE}/movie/${details.id}/translations?api_key=${API_KEY}`);
+    if (res.ok) {
+      const data = await res.json();
+      const en = (data.translations || []).find((t) => t.iso_639_1 === "en");
+      if (en?.data?.title) titles.splice(1, 0, en.data.title);
+    }
+  } catch {
+    // les titres connus suffisent
+  }
+  return [...new Set(titles.filter(Boolean))].slice(0, 4);
+}
+
 async function getDetails(id) {
   const url = `${BASE}/movie/${id}?api_key=${API_KEY}&language=fr-FR&append_to_response=credits,watch/providers`;
   const res = await fetch(url);
@@ -655,6 +675,7 @@ async function main() {
   const output = [];
   const MN_ENABLED = ENABLED_KEYS.includes("mediatheque");
   const previousMn = MN_ENABLED ? loadPreviousMn() : {};
+  let lbResolved = 0;
   let mnFound = 0;
   let mnKept = 0;
 
@@ -751,7 +772,35 @@ async function main() {
 
     let letterboxdRating = null;
     let letterboxdVotes = null;
-    if (movie.letterboxdUrl) {
+    if (movie.letterboxdUrl && isUnresolvedLink(movie.letterboxdUrl)) {
+      // Letterboxd bloque (403) les liens /tmdb/<id>/ et /imdb/<id>/ depuis les
+      // serveurs. On retrouve la vraie fiche /film/<nom>/ à partir des titres
+      // (via la fonction de production), puis on mémorise ce lien direct.
+      const lastTry = movie.lbTriedAt ? Date.parse(movie.lbTriedAt) : 0;
+      if (Date.now() - lastTry < LB_RETRY_DAYS * 86400000) {
+        console.log(`  Letterboxd : fiche introuvable récemment, nouvel essai plus tard.`);
+      } else {
+        console.log(`  Recherche de la fiche Letterboxd par titre...`);
+        const titles = await collectLetterboxdTitles(details, movie);
+        const res = await lookupLetterboxd(
+          { tmdbId: details.id, year: details.release_date?.slice(0, 4) || movie.year, titles },
+          { baseUrl: process.env.CINERADAR_BASE_URL || undefined }
+        );
+        if (res.status === "found") {
+          console.log(`  Fiche Letterboxd trouvée : ${res.url} (${res.rating ?? "sans note"})`);
+          movie.letterboxdUrl = res.url;
+          delete movie.lbTriedAt;
+          letterboxdRating = res.rating;
+          letterboxdVotes = res.votes;
+          lbResolved++;
+        } else if (res.status === "absent") {
+          console.log(`  Letterboxd : aucune fiche trouvée par titre.`);
+          movie.lbTriedAt = new Date().toISOString();
+        } else {
+          console.log(`  ⚠️ Letterboxd : recherche impossible (${res.why}), nouvel essai au prochain passage.`);
+        }
+      }
+    } else if (movie.letterboxdUrl) {
       console.log(`  Récupération de la note Letterboxd...`);
       const lb = await getLetterboxdRating(movie.letterboxdUrl);
       letterboxdRating = lb.rating;
@@ -804,6 +853,7 @@ async function main() {
     }
   }
 
+  if (lbResolved > 0) console.log(`Letterboxd : ${lbResolved} fiche(s) retrouvée(s) par titre (lien direct mémorisé).`);
   if (MN_ENABLED) {
     console.log(`Médiathèque numérique : ${mnFound} film(s) disponible(s)${mnKept ? `, ${mnKept} recherche(s) en échec (résultat précédent conservé)` : ""}.`);
   }
