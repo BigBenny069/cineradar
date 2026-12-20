@@ -3213,13 +3213,15 @@
       "Burt Young"
     ],
     "tmdbRating": 8.365,
-    "tmdbVotes": 6384,
+    "tmdbVotes": 6385,
     "letterboxdRating": null,
     "letterboxdVotes": null,
     "imdbId": "tt0087843",
     "letterboxdUrl": "https://letterboxd.com/tmdb/311/",
     "providers": {
-      "abonnement": [],
+      "abonnement": [
+        "Canal+"
+      ],
       "vod": [
         "Apple TV Store",
         "Orange VOD",
@@ -3230,11 +3232,11 @@
         "Premiere Max"
       ]
     },
-    "availableSince": null,
+    "availableSince": "2026-12-20T17:31:22.610Z",
     "wantedBy": null,
     "addedAt": "2026-09-20T12:41:45.175Z",
     "updatedAt": "2026-09-20T12:41:45.175Z",
-    "lastChecked": "2026-12-20T11:28:20.786Z",
+    "lastChecked": "2026-12-20T17:31:22.610Z",
     "reported": {
       "platforms": [
         "Disney Plus"
