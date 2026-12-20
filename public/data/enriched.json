@@ -8989,5 +8989,40 @@
       "id": 1184197,
       "checkedAt": "2026-12-20T20:19:06.454Z"
     }
+  },
+  {
+    "tmdbId": 17814,
+    "title": "Assaut",
+    "year": "1976",
+    "director": "John Carpenter",
+    "poster": "https://image.tmdb.org/t/p/w500/pnSkRqAJAw0naM8BqmzyuL18U1b.jpg",
+    "synopsis": "Une nuit, à Los Angeles, les membres d’un gang assiègent un poste de police dans lequel s’est réfugié un homme qui a tué l’un des leurs. Pour survivre aux assauts répétés, les policiers et les prisonniers unissent leurs forces.",
+    "genres": [
+      "Thriller",
+      "Action",
+      "Crime"
+    ],
+    "cast": [
+      "Austin Stoker",
+      "Darwin Joston",
+      "Laurie Zimmer",
+      "Martin West",
+      "Tony Burton"
+    ],
+    "tmdbRating": 7.261,
+    "tmdbVotes": 1301,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0074156",
+    "letterboxdUrl": "https://letterboxd.com/film/assault-on-precinct-13/",
+    "providers": {
+      "abonnement": [],
+      "vod": []
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-20T20:34:37.145Z",
+    "updatedAt": "2026-12-20T20:34:37.145Z",
+    "lastChecked": "2026-12-20T20:34:38.872Z"
   }
 ]
