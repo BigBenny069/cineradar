@@ -1,7 +1,7 @@
 {
-  "startedAt": "2026-12-20T11:27:39.010Z",
-  "finishedAt": "2026-12-20T11:29:13.119Z",
-  "trigger": "automatique (6h)",
+  "startedAt": "2026-12-20T17:52:53.584Z",
+  "finishedAt": "2026-12-20T17:55:57.058Z",
+  "trigger": "manuel (bouton dans l'app)",
   "status": "error",
   "moviesChecked": 215,
   "unmatchedCount": 1,
