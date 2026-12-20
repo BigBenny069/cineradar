@@ -7797,64 +7797,6 @@
     }
   },
   {
-    "tmdbId": 189068,
-    "title": "Nicky Larson, City Hunter : Bay City Wars",
-    "year": "1990",
-    "director": "こだま兼嗣",
-    "poster": "https://image.tmdb.org/t/p/w500/jZNNdnnWT2v7auoAtXJHuqpaLyz.jpg",
-    "synopsis": "Alors que Miki et Kaori assistent à l'inauguration du complexe de Bay City, Ryô, qui a perdu son carton d'invitation, erre dans les rues en quête de l'adresse de la réception. Il tombe alors sur une charmante jeune femme qui se révèle être poursuivie par Falcon. Profitant de l'intervention de Ryô, elle s'enfuit à bord d'une luxueuse Rolls Royce. Les deux amis se lancent alors à sa poursuite ce qui les mènent tout droit à l'hôtel de Bay City…",
-    "genres": [
-      "Action",
-      "Comédie",
-      "Animation",
-      "Thriller",
-      "Crime"
-    ],
-    "cast": [
-      "Akira Kamiya",
-      "伊倉一恵",
-      "Yoko Asagami",
-      "Tessyo Genda",
-      "Miki Itō"
-    ],
-    "tmdbRating": 6.244,
-    "tmdbVotes": 41,
-    "letterboxdRating": 3.36,
-    "letterboxdVotes": 889,
-    "imdbId": "tt0099272",
-    "letterboxdUrl": "https://letterboxd.com/film/city-hunter-bay-city-wars/",
-    "providers": {
-      "abonnement": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads"
-      ],
-      "vod": []
-    },
-    "availableSince": "2026-11-25T06:47:03.666Z",
-    "wantedBy": null,
-    "addedAt": "2026-11-25T06:47:01.752Z",
-    "updatedAt": "2026-11-25T06:47:01.752Z",
-    "lastChecked": "2026-12-20T17:55:41.305Z",
-    "reported": {
-      "platforms": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads"
-      ],
-      "at": "2026-12-01T17:32:53.475Z"
-    },
-    "wm": {
-      "status": "mismatch",
-      "families": [
-        "prime"
-      ],
-      "missing": [
-        "prime"
-      ],
-      "id": 1561256,
-      "checkedAt": "2026-12-18T20:35:43.886Z"
-    }
-  },
-  {
     "tmdbId": 19833,
     "title": "In the Loop",
     "year": "2009",
