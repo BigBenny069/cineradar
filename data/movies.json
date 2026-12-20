@@ -1876,5 +1876,14 @@
     "wantedBy": "benoit",
     "addedAt": "2026-12-20T11:27:39.693Z",
     "updatedAt": "2026-12-20T11:27:39.693Z"
+  },
+  {
+    "title": "Insomnia",
+    "year": 2002,
+    "director": "Christopher Nolan",
+    "letterboxdUrl": "https://letterboxd.com/film/insomnia-2002/",
+    "addedAt": "2026-12-20T20:15:18.418Z",
+    "updatedAt": "2026-12-20T20:15:18.418Z",
+    "tmdbId": 320
   }
 ]
