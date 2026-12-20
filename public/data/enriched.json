@@ -8930,5 +8930,55 @@
     "addedAt": "2026-12-20T11:27:39.693Z",
     "updatedAt": "2026-12-20T11:27:39.693Z",
     "lastChecked": "2026-12-20T18:27:57.074Z"
+  },
+  {
+    "tmdbId": 320,
+    "title": "Insomnia",
+    "year": "2002",
+    "director": "Christopher Nolan",
+    "poster": "https://image.tmdb.org/t/p/w500/eJ49J6QXrTJryC61p43NTAULms.jpg",
+    "synopsis": "Will Dormer, un policier expérimenté et désabusé, est envoyé en Alaska pour enquêter sur le meurtre sordide d'une adolescente. Lui et ses hommes montent une embuscade et repèrent le tueur, mais celui-ci parvient à s'enfuir. Will le prend en chasse mais le perd de vue dans l'opaque brouillard. Il voit une ombre qui pointe une arme à feu et tire. Lorsqu'il s'approche du corps, il découvre qu'il vient de tuer Hap, son partenaire. Instinctivement, il prend le pistolet qu'a auparavant laissé tomber le tueur dans sa fuite et le place près de Hap pour dissimuler sa culpabilité. Walter Finch, le meurtrier, a vu faire Will. Il le menace de le dénoncer s'il ne ferme pas rapidement le dossier en accusant l'ancien petit ami de la victime d'être responsable des deux meurtres. Will ne peut laisser Walter s'en tirer aussi facilement. Cependant, l'absence de sommeil l'empêche d'avoir les idées claires.",
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Drame"
+    ],
+    "cast": [
+      "Al Pacino",
+      "Robin Williams",
+      "Hilary Swank",
+      "Maura Tierney",
+      "Martin Donovan"
+    ],
+    "tmdbRating": 6.959,
+    "tmdbVotes": 5723,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0278504",
+    "letterboxdUrl": "https://letterboxd.com/film/insomnia-2002/",
+    "providers": {
+      "abonnement": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "vod": [
+        "Apple TV Store",
+        "Orange VOD",
+        "YouTube",
+        "Rakuten TV",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max",
+        "ARTE VOD"
+      ]
+    },
+    "availableSince": "2026-12-20T20:15:20.897Z",
+    "wantedBy": null,
+    "addedAt": "2026-12-20T20:15:18.418Z",
+    "updatedAt": "2026-12-20T20:15:18.418Z",
+    "lastChecked": "2026-12-20T20:15:20.897Z"
   }
 ]
