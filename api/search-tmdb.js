@@ -1,3 +1,4 @@
+import { lireLetterboxd } from "./_shared/lb-probe.js";
 import { searchMediatheque } from "./_shared/mediatheque.cjs";
 
 export default async function handler(req, res) {
@@ -8,6 +9,12 @@ export default async function handler(req, res) {
   // Mode "Médiathèque numérique" : recherche par titre dans son catalogue,
   // depuis la région Paris de Vercel (le catalogue complet n'est servi qu'aux
   // visiteurs situés en France). Pas besoin de la clé TMDB.
+  const lb = (req.query.lbprobe || "").trim();
+  if (lb) {
+    const t0 = Date.now();
+    const r = await lireLetterboxd(lb);
+    return res.status(200).json({ region: process.env.VERCEL_REGION || null, ms: Date.now() - t0, ...r });
+  }
   const mn = (req.query.mn || "").trim();
   if (mn) {
     try {
