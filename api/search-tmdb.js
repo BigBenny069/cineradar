@@ -1,4 +1,5 @@
 import { searchMediatheque } from "./_shared/mediatheque.cjs";
+import { findLetterboxdFilm } from "./_shared/letterboxd-titles.cjs";
 
 export default async function handler(req, res) {
   if (req.method !== "GET") {
@@ -8,6 +9,18 @@ export default async function handler(req, res) {
   // Mode "Médiathèque numérique" : recherche par titre dans son catalogue,
   // depuis la région Paris de Vercel (le catalogue complet n'est servi qu'aux
   // visiteurs situés en France). Pas besoin de la clé TMDB.
+  // Mode "Letterboxd" : retrouve la fiche d'un film à partir de ses titres
+  // (le lien /tmdb/<id>/ est bloqué par Letterboxd). Pas besoin de la clé TMDB.
+  const lbfind = String(req.query.lbfind || "").trim();
+  if (lbfind) {
+    const titles = String(req.query.titles || "").split("|").map((t) => t.trim()).filter(Boolean).slice(0, 4);
+    try {
+      const out = await findLetterboxdFilm({ tmdbId: lbfind, titles, year: req.query.year });
+      return res.status(200).json(out);
+    } catch (e) {
+      return res.status(502).json({ error: e.message });
+    }
+  }
   const mn = (req.query.mn || "").trim();
   if (mn) {
     try {
