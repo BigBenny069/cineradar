@@ -2774,46 +2774,6 @@
     "lastChecked": "2026-12-21T13:57:23.203Z"
   },
   {
-    "tmdbId": 220289,
-    "title": "Coherence",
-    "year": "2014",
-    "director": "James Ward Byrkit",
-    "poster": "https://image.tmdb.org/t/p/w500/ezUtb9m5DeLwL2gxi4gktzNCvQv.jpg",
-    "synopsis": "Des choses étranges commencent à arriver lorsqu'un groupe d'amis se réunit pour un repas et qu'une comète traverse le ciel au-dessus d'eux.",
-    "genres": [
-      "Thriller",
-      "Science-Fiction"
-    ],
-    "cast": [
-      "Emily Baldoni",
-      "Maury Sterling",
-      "Nicholas Brendon",
-      "Lauren Maher",
-      "Elizabeth Gracen"
-    ],
-    "tmdbRating": 7.209,
-    "tmdbVotes": 3792,
-    "letterboxdRating": 3.72,
-    "letterboxdVotes": 474118,
-    "imdbId": "tt2866360",
-    "letterboxdUrl": "https://letterboxd.com/film/coherence/",
-    "providers": {
-      "abonnement": [
-        "Shadowz Amazon Channel"
-      ],
-      "vod": [
-        "Outbuster Amazon Channel",
-        "Apple TV Store",
-        "YouTube"
-      ]
-    },
-    "availableSince": "2026-12-06T13:27:50.350Z",
-    "wantedBy": null,
-    "addedAt": "2026-09-13T08:02:39.578Z",
-    "updatedAt": "2026-09-13T08:02:39.578Z",
-    "lastChecked": "2026-12-21T13:57:23.579Z"
-  },
-  {
     "tmdbId": 293670,
     "title": "The Strangers",
     "year": "2016",
