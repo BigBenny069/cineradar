@@ -9030,5 +9030,49 @@
     "addedAt": "2026-12-21T09:41:18.136Z",
     "updatedAt": "2026-12-21T09:41:18.136Z",
     "lastChecked": "2026-12-23T12:59:36.037Z"
+  },
+  {
+    "tmdbId": 9696,
+    "title": "Ichi the Killer",
+    "year": "2001",
+    "director": "Takashi Miike",
+    "poster": "https://image.tmdb.org/t/p/w500/x6M7uB7DFxsBaNRr2bJFHQi9yLZ.jpg",
+    "synopsis": "Un chef de gang a disparu, ainsi qu'une énorme somme d'argent qu'il avait en sa possession. Ses hommes se mettent à sa recherche, pensant d'abord à un coup d'une bande rivale. Mais ils découvrent rapidement que c'est un tueur professionnel qui se cache derrière toute cette affaire.",
+    "genres": [
+      "Action",
+      "Crime",
+      "Horreur"
+    ],
+    "cast": [
+      "Tadanobu Asano",
+      "Nao Omori",
+      "Shinya Tsukamoto",
+      "SABU",
+      "孫佳君"
+    ],
+    "tmdbRating": 6.989,
+    "tmdbVotes": 1185,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0296042",
+    "letterboxdUrl": "https://letterboxd.com/film/ichi-the-killer/",
+    "providers": {
+      "abonnement": [
+        "Shadowz"
+      ],
+      "vod": [
+        "Apple TV Store",
+        "Canal VOD",
+        "Sooner",
+        "VIVA by videofutur",
+        "Premiere Max",
+        "ARTE VOD"
+      ]
+    },
+    "availableSince": "2026-12-23T20:02:01.093Z",
+    "wantedBy": null,
+    "addedAt": "2026-12-23T20:01:58.826Z",
+    "updatedAt": "2026-12-23T20:01:58.826Z",
+    "lastChecked": "2026-12-23T20:02:01.093Z"
   }
 ]
