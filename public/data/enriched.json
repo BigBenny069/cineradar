@@ -9089,5 +9089,49 @@
     "addedAt": "2026-12-24T15:04:07.152Z",
     "updatedAt": "2026-12-24T15:04:07.152Z",
     "lastChecked": "2026-12-24T15:07:57.690Z"
+  },
+  {
+    "tmdbId": 1654,
+    "title": "Les Douze Salopards",
+    "year": "1967",
+    "director": "Robert Aldrich",
+    "poster": "https://image.tmdb.org/t/p/w500/qyIkKYJuz7oHRJ8znCQSgJYVdsP.jpg",
+    "synopsis": "À la veille du débarquement en Normandie, le major John Reiman est chargé d'entraîner une douzaine de prisonniers militaires condamnés à des peines capitales. En échange de leur liberté, ces hommes devront accomplir une mission périlleuse : investir les quartiers généraux nazis en France et tout détruire. Après un entraînement digne d'un commando, les \"Douze Salopards\" sont fins prêts, au risque de perdre leur vie au combat.",
+    "genres": [
+      "Action",
+      "Aventure",
+      "Guerre"
+    ],
+    "cast": [
+      "Lee Marvin",
+      "Ernest Borgnine",
+      "Charles Bronson",
+      "Jim Brown",
+      "John Cassavetes"
+    ],
+    "tmdbRating": 7.588,
+    "tmdbVotes": 1418,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0061578",
+    "letterboxdUrl": "https://letterboxd.com/film/the-dirty-dozen/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Apple TV Store",
+        "Orange VOD",
+        "YouTube",
+        "Rakuten TV",
+        "Canal VOD",
+        "Amazon Video",
+        "VIVA by videofutur",
+        "Premiere Max"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-24T18:13:55.268Z",
+    "updatedAt": "2026-12-24T18:13:55.268Z",
+    "lastChecked": "2026-12-24T18:13:58.134Z"
   }
 ]
