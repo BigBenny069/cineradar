@@ -9040,5 +9040,54 @@
       ],
       "at": "2026-12-24T13:38:38.216Z"
     }
+  },
+  {
+    "tmdbId": 519182,
+    "title": "Moi, moche et méchant 4",
+    "year": "2024",
+    "director": "Chris Renaud",
+    "poster": "https://image.tmdb.org/t/p/w500/bYovCvLV1RxB0zAR5cXu699P9P7.jpg",
+    "synopsis": "Gru, Lucy et les filles, Margo, Édith et Agnès accueillent le petit dernier de la famille, Gru Junior, qui semble n’avoir qu’une passion : faire tourner son père en bourrique. Mais Gru est confronté à un nouvel ennemi, Maxime Le Mal, qui avec l’aide de sa petite amie, la fatale Valentina, va obliger toute la famille à fuir.",
+    "genres": [
+      "Animation",
+      "Comédie",
+      "Action",
+      "Science-Fiction",
+      "Familial"
+    ],
+    "cast": [
+      "Steve Carell",
+      "Kristen Wiig",
+      "Will Ferrell",
+      "Sofía Vergara",
+      "Miranda Cosgrove"
+    ],
+    "tmdbRating": 6.9,
+    "tmdbVotes": 3514,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt7510222",
+    "letterboxdUrl": "https://letterboxd.com/film/despicable-me-4/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Apple TV Store",
+        "Orange VOD",
+        "YouTube",
+        "Rakuten TV",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "TF1+",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-24T15:04:07.152Z",
+    "updatedAt": "2026-12-24T15:04:07.152Z",
+    "lastChecked": "2026-12-24T15:04:09.417Z"
   }
 ]
