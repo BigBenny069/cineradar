@@ -1,9 +1,9 @@
 {
-  "startedAt": "2026-12-24T13:39:57.112Z",
-  "finishedAt": "2026-12-24T13:41:29.873Z",
-  "trigger": "manuel (bouton dans l'app)",
+  "startedAt": "2026-12-24T15:06:19.771Z",
+  "finishedAt": "2026-12-24T15:07:57.699Z",
+  "trigger": "push sur movies.json",
   "status": "error",
-  "moviesChecked": 214,
+  "moviesChecked": 215,
   "unmatchedCount": 1,
   "newlyAvailableCount": 0,
   "errors": [
