@@ -9032,6 +9032,13 @@
     "wantedBy": null,
     "addedAt": "2026-12-23T20:01:58.826Z",
     "updatedAt": "2026-12-23T20:01:58.826Z",
-    "lastChecked": "2026-12-24T13:12:29.164Z"
+    "lastChecked": "2026-12-24T13:12:29.164Z",
+    "reported": {
+      "platforms": [
+        "Shadowz",
+        "Médiathèque numérique"
+      ],
+      "at": "2026-12-24T13:38:38.216Z"
+    }
   }
 ]
