@@ -1,9 +1,9 @@
 {
-  "startedAt": "2026-12-24T15:06:19.771Z",
-  "finishedAt": "2026-12-24T15:07:57.699Z",
+  "startedAt": "2026-12-24T18:16:32.286Z",
+  "finishedAt": "2026-12-24T18:18:12.725Z",
   "trigger": "push sur movies.json",
   "status": "error",
-  "moviesChecked": 215,
+  "moviesChecked": 216,
   "unmatchedCount": 1,
   "newlyAvailableCount": 0,
   "errors": [
