@@ -3881,7 +3881,7 @@ function SettingsView({ theme, onChangeTheme }) {
               <SectionTitle>Maintenance</SectionTitle>
               <p style={{ fontFamily: F.serif, fontSize: 13, color: T.muted, marginBottom: 10 }}>
                 Relance immédiatement le robot pour recontrôler toutes les fiches (affiche, plateformes,
-                notes...) sans attendre le passage automatique de 6h. Le robot tourne en arrière-plan sur
+                notes...) sans attendre le passage automatique de la nuit. Le robot tourne en arrière-plan sur
                 GitHub Actions — ça prend en général quelques minutes selon le nombre de films, pas
                 instantané.
               </p>
