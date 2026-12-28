@@ -1,12 +1,5 @@
 [
   {
-    "title": "L'affaire de la mutinerie du Caine",
-    "year": 2023,
-    "tmdbId": 1018332,
-    "reason": "manuel",
-    "deletedAt": "2026-08-31T11:56:39.593Z"
-  },
-  {
     "title": "Une Bataille après l'autre",
     "year": 2025,
     "tmdbId": 1054867,
@@ -703,5 +696,12 @@
     "tmdbId": 8197,
     "reason": "cinemaison",
     "deletedAt": "2026-12-26T15:21:27.367Z"
+  },
+  {
+    "title": "La Valse des pantins",
+    "year": 1982,
+    "tmdbId": 262,
+    "reason": "manuel",
+    "deletedAt": "2026-12-28T16:16:36.737Z"
   }
 ]
