@@ -1903,5 +1903,25 @@
     "addedAt": "2026-12-24T18:13:55.268Z",
     "updatedAt": "2026-12-24T18:13:55.268Z",
     "tmdbId": 1654
+  },
+  {
+    "title": "Tabloïd",
+    "year": 2026,
+    "director": "",
+    "letterboxdUrl": "https://letterboxd.com/film/ink-2026/",
+    "tmdbId": 1532610,
+    "wantedBy": "benoit",
+    "addedAt": "2026-12-28T11:37:33.480Z",
+    "updatedAt": "2026-12-28T11:37:33.480Z"
+  },
+  {
+    "title": "Werwulf : la bête maudite",
+    "year": 2026,
+    "director": "",
+    "letterboxdUrl": "https://letterboxd.com/film/werwulf/",
+    "tmdbId": 1421903,
+    "wantedBy": "benoit",
+    "addedAt": "2026-12-28T11:37:33.731Z",
+    "updatedAt": "2026-12-28T11:37:33.731Z"
   }
 ]

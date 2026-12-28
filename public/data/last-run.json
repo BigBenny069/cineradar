@@ -1,9 +1,9 @@
 {
-  "startedAt": "2026-12-27T12:28:08.262Z",
-  "finishedAt": "2026-12-27T12:30:05.373Z",
-  "trigger": "automatique (6h)",
+  "startedAt": "2026-12-28T11:37:32.806Z",
+  "finishedAt": "2026-12-28T11:39:31.242Z",
+  "trigger": "automatique (nuit)",
   "status": "error",
-  "moviesChecked": 215,
+  "moviesChecked": 217,
   "unmatchedCount": 1,
   "newlyAvailableCount": 0,
   "errors": [
