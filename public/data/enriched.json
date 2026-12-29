@@ -9094,5 +9094,49 @@
     "addedAt": "2026-12-28T11:37:33.731Z",
     "updatedAt": "2026-12-28T11:37:33.731Z",
     "lastChecked": "2026-12-28T16:20:47.538Z"
+  },
+  {
+    "tmdbId": 1083381,
+    "title": "Backrooms",
+    "year": "2026",
+    "director": "Kane Parsons",
+    "poster": "https://image.tmdb.org/t/p/w500/thQQ3BBBhGDtWm3UTtabhyDJd8U.jpg",
+    "synopsis": "Une étrange porte apparaît dans le sous-sol d'un magasin de meubles.",
+    "genres": [
+      "Horreur",
+      "Mystère",
+      "Science-Fiction"
+    ],
+    "cast": [
+      "Chiwetel Ejiofor",
+      "Renate Reinsve",
+      "Finn Bennett",
+      "Lukita Maxwell",
+      "Mark Duplass"
+    ],
+    "tmdbRating": 6.966,
+    "tmdbVotes": 4431,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt26657236",
+    "letterboxdUrl": "https://letterboxd.com/film/backrooms-2026/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-29T08:04:08.435Z",
+    "updatedAt": "2026-12-29T08:04:08.435Z",
+    "lastChecked": "2026-12-29T08:04:11.067Z"
   }
 ]
