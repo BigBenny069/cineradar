@@ -1,7 +1,7 @@
 import { checkRateLimit, recordFailedAttempt, recordSuccess, getClientIdentifier } from "./_shared/rateLimiter.cjs";
 
 // Déclenche à la demande le même robot GitHub Actions que celui qui tourne
-// chaque nuit vers 3h17 UTC (scripts/update.cjs) — plutôt que de refaire tout
+// trois fois par jour (3h17, 9h17, 15h17 UTC) (scripts/update.cjs) — plutôt que de refaire tout
 // l'enrichissement ici même, ce qui risquerait de dépasser la limite de
 // temps d'exécution d'une fonction Vercel sur une bibliothèque de plusieurs
 // dizaines de films. Le workflow accepte déjà le déclenchement manuel

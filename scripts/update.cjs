@@ -914,7 +914,7 @@ async function main() {
   // GitHub Actions ; absent en local (juste "local" dans ce cas).
   const triggerLabels = {
     workflow_dispatch: "manuel (bouton dans l'app)",
-    schedule: "automatique (nuit)",
+    schedule: "automatique",
     push: "push sur movies.json",
   };
   fs.writeFileSync(
@@ -989,7 +989,7 @@ entry.catch((e) => {
           startedAt: new Date().toISOString(),
           finishedAt: new Date().toISOString(),
           trigger:
-            { workflow_dispatch: "manuel (bouton dans l'app)", schedule: "automatique (nuit)", push: "push sur movies.json" }[
+            { workflow_dispatch: "manuel (bouton dans l'app)", schedule: "automatique", push: "push sur movies.json" }[
               process.env.GITHUB_EVENT_NAME
             ] || "local",
           status: "fatal",
