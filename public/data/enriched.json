@@ -9236,5 +9236,53 @@
     "addedAt": "2026-12-30T07:05:23.075Z",
     "updatedAt": "2026-12-30T07:05:23.075Z",
     "lastChecked": "2026-12-30T07:11:40.156Z"
+  },
+  {
+    "tmdbId": 9739,
+    "title": "Demolition Man",
+    "year": "1993",
+    "director": "Marco Brambilla",
+    "poster": "https://image.tmdb.org/t/p/w500/r01JaOjD8imIKPYHw97dsLmrc7A.jpg",
+    "synopsis": "En 2032, à San Angeles, une mégalopole californienne où toute violence a été éradiquée, Simon Phoenix, un tueur psychopathe condamné à une longue peine d'hibernation et de rééducation, profite d'une visite médicale pour s'évader. Seul recours pour le neutraliser  : réanimer son ennemi de toujours : John Spartan, un policier surnommé \"Demolition Man\", cryogénisé à titre de punition pour homicide par imprudence en 1996.",
+    "genres": [
+      "Crime",
+      "Action",
+      "Science-Fiction"
+    ],
+    "cast": [
+      "Sylvester Stallone",
+      "Wesley Snipes",
+      "Sandra Bullock",
+      "Nigel Hawthorne",
+      "Benjamin Bratt"
+    ],
+    "tmdbRating": 6.777,
+    "tmdbVotes": 4443,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0106697",
+    "letterboxdUrl": "https://letterboxd.com/film/demolition-man/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Sooner",
+        "Molotov TV",
+        "SFR Play",
+        "Apple TV Store",
+        "Orange VOD",
+        "YouTube",
+        "Rakuten TV",
+        "Canal VOD",
+        "Amazon Video",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-30T07:38:24.458Z",
+    "updatedAt": "2026-12-30T07:38:24.458Z",
+    "lastChecked": "2026-12-30T07:38:26.596Z"
   }
 ]
