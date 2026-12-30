@@ -9360,5 +9360,51 @@
     "addedAt": "2026-12-30T07:42:16.715Z",
     "updatedAt": "2026-12-30T07:42:16.715Z",
     "lastChecked": "2026-12-30T07:54:02.525Z"
+  },
+  {
+    "tmdbId": 31417,
+    "title": "Les Yeux sans visage",
+    "year": "1960",
+    "director": "Georges Franju",
+    "poster": "https://image.tmdb.org/t/p/w500/nCP4Smdcdi5aMFuKoUjkJuMccFn.jpg",
+    "synopsis": "Le professeur Génessier, célèbre chirurgien spécialisé dans les transplantations, est responsable d'un accident de voiture dont sa fille Christiane, qu'il adore, est sortie vivante mais le visage horriblement mutilé. À l'aide d'une assistante dévouée, il attire des jeunes filles dans son pavillon-laboratoire, pour prélever la peau de leur visage et l'appliquer sur les plaies de sa fille. Une opération si difficile que Génessier est obligé de la répéter régulièrement, après chaque échec des greffons. Christiane, un masque sur le visage, ne se doute encore de rien...",
+    "genres": [
+      "Drame",
+      "Horreur",
+      "Thriller"
+    ],
+    "cast": [
+      "Pierre Brasseur",
+      "Alida Valli",
+      "Édith Scob",
+      "Juliette Mayniel",
+      "Alexandre Rignault"
+    ],
+    "tmdbRating": 7.586,
+    "tmdbVotes": 863,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0053459",
+    "letterboxdUrl": "https://letterboxd.com/film/eyes-without-a-face/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Gaumont Amazon Channel",
+        "Apple TV Store",
+        "Orange VOD",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "VIVA by videofutur",
+        "Premiere Max",
+        "LaCinetek",
+        "ARTE VOD"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-30T08:12:33.547Z",
+    "updatedAt": "2026-12-30T08:12:33.547Z",
+    "lastChecked": "2026-12-30T08:12:35.669Z"
   }
 ]
