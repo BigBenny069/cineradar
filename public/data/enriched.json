@@ -9219,5 +9219,46 @@
     "addedAt": "2026-12-30T07:02:06.959Z",
     "updatedAt": "2026-12-30T07:02:06.959Z",
     "lastChecked": "2026-12-30T07:02:09.288Z"
+  },
+  {
+    "tmdbId": 24230,
+    "title": "Nemesis",
+    "year": "1992",
+    "director": "Albert Pyun",
+    "poster": "https://image.tmdb.org/t/p/w500/znPIbermRgSXgjArNxhO8mb0Ba6.jpg",
+    "synopsis": "Los Angeles en 2027, le Japon et les États-Unis ont fusionné politiquement et économiquement. Alex (joué par Olivier Gruner) est un policier assassin mi-homme mi-machine, dont les membres totalement carbonisés ont été remplacés par des organes robotisés. Il agit pour le compte d'une version futuriste de la LAPD (Police Municipale de Los Angeles) pour exécuter plusieurs résistants dont l'un des meneurs, Rosaria, jouée par Jennifer Gatti. Il tente de quitter le LAPD et devient un délinquant sans envergure...",
+    "genres": [
+      "Science-Fiction",
+      "Thriller",
+      "Action"
+    ],
+    "cast": [
+      "Olivier Gruner",
+      "Tim Thomerson",
+      "Deborah Shelton",
+      "Cary-Hiroyuki Tagawa",
+      "Merle Kennedy"
+    ],
+    "tmdbRating": 5.4,
+    "tmdbVotes": 188,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0107668",
+    "letterboxdUrl": "https://letterboxd.com/film/nemesis/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Apple TV Store",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "YouTube"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-30T07:05:23.075Z",
+    "updatedAt": "2026-12-30T07:05:23.075Z",
+    "lastChecked": "2026-12-30T07:05:25.177Z"
   }
 ]
