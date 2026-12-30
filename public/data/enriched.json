@@ -9284,5 +9284,44 @@
     "addedAt": "2026-12-30T07:38:24.458Z",
     "updatedAt": "2026-12-30T07:38:24.458Z",
     "lastChecked": "2026-12-30T07:38:26.596Z"
+  },
+  {
+    "tmdbId": 9482,
+    "title": "Judge Dredd",
+    "year": "1995",
+    "director": "Danny Cannon",
+    "poster": "https://image.tmdb.org/t/p/w500/w0kaFUxbIUPBepESG5valk758dp.jpg",
+    "synopsis": "Nous somme en 2139, la planète a été ravagée par de terribles guerres atomiques. La vie subsiste dans des cités tentaculaires dont la capitale est Mega City One, mégalopole construite sur plusieurs niveaux. Pour assurer l'ordre, des officiers froids et terriblement efficaces créés lors d'une expérience sur l'ADN. L'un d'entre eux, le juge Dredd a un double, Rico, clone né de la même chaîne d'ADN.",
+    "genres": [
+      "Science-Fiction",
+      "Action"
+    ],
+    "cast": [
+      "Sylvester Stallone",
+      "Diane Lane",
+      "Armand Assante",
+      "Rob Schneider",
+      "Jürgen Prochnow"
+    ],
+    "tmdbRating": 5.859,
+    "tmdbVotes": 2952,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0113492",
+    "letterboxdUrl": "https://letterboxd.com/film/judge-dredd/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Orange VOD",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-30T07:40:45.868Z",
+    "updatedAt": "2026-12-30T07:40:45.868Z",
+    "lastChecked": "2026-12-30T07:40:48.053Z"
   }
 ]
