@@ -9377,5 +9377,53 @@
     "addedAt": "2026-12-30T08:12:33.547Z",
     "updatedAt": "2026-12-30T08:12:33.547Z",
     "lastChecked": "2026-12-30T11:00:42.213Z"
+  },
+  {
+    "tmdbId": 398173,
+    "title": "The House That Jack Built",
+    "year": "2018",
+    "director": "Lars von Trier",
+    "poster": "https://image.tmdb.org/t/p/w500/phAw0knIPujeRP9TExz8aqMbigK.jpg",
+    "synopsis": "États-Unis, années 70. Nous suivons le très brillant Jack à travers cinq incidents et découvrons les meurtres qui vont marquer son parcours de tueur en série. L’histoire est vécue du point de vue de Jack. Il considère chaque meurtre comme une œuvre d’art en soi. Alors que l’ultime et inévitable intervention de la police ne cesse de se rapprocher (ce qui exaspère Jack et lui met la pression) il décide — contrairement à toute logique — de prendre de plus en plus de risques. Tout au long du film, nous découvrons les descriptions de Jack sur sa situation personnelle, ses problèmes et ses pensées à travers sa conversation avec un inconnu, Verge. Un mélange grotesque de sophismes, d’apitoiement presque enfantin sur soi et d'explications détaillées sur les manœuvres dangereuses et difficiles de Jack.",
+    "genres": [
+      "Drame",
+      "Horreur",
+      "Crime",
+      "Thriller"
+    ],
+    "cast": [
+      "Matt Dillon",
+      "Bruno Ganz",
+      "Uma Thurman",
+      "Siobhan Fallon Hogan",
+      "Sofie Gråbøl"
+    ],
+    "tmdbRating": 7.11,
+    "tmdbVotes": 3252,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt4003440",
+    "letterboxdUrl": "https://letterboxd.com/film/the-house-that-jack-built-2018/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Apple TV Store",
+        "Orange VOD",
+        "YouTube",
+        "Rakuten TV",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max",
+        "ARTE VOD"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-30T15:03:34.898Z",
+    "updatedAt": "2026-12-30T15:03:34.898Z",
+    "lastChecked": "2026-12-30T15:03:36.939Z"
   }
 ]
