@@ -2,7 +2,7 @@ name: Update movie data
 
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "17 3,9,15 * * *"
   workflow_dispatch: {}
   push:
     paths:
