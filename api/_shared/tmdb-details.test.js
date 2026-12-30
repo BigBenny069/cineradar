@@ -25,13 +25,13 @@ describe("normalizeDetails", () => {
   });
   it("série : forme d'un film, créateur en « réalisateur »", () => {
     const n = normalizeDetails(
-      { name: "Dinosaures", original_name: "Dinosaurs", first_air_date: "1991-04-26", created_by: [{ name: "Michael Jacobs" }], external_ids: { imdb_id: "tt0101081" }, number_of_seasons: 4, credits: { cast: [{ name: "A" }], crew: [] } },
+      { name: "Dinosaures", original_name: "Dinosaurs", first_air_date: "1991-04-26", created_by: [{ name: "Michael Jacobs" }, { name: "Bob Young" }], external_ids: { imdb_id: "tt0101081" }, number_of_seasons: 4, credits: { cast: [{ name: "A" }], crew: [] } },
       "tv"
     );
     expect(n.title).toBe("Dinosaures");
     expect(n.release_date).toBe("1991-04-26");
     expect(n.imdb_id).toBe("tt0101081");
-    expect(n.credits.crew.find((c) => c.job === "Director").name).toBe("Michael Jacobs");
+    expect(n.credits.crew.find((c) => c.job === "Director").name).toBe("Michael Jacobs, Bob Young");
     expect(n.number_of_seasons).toBe(4);
   });
   it("série sans créateur ni identifiants : pas de plantage", () => {

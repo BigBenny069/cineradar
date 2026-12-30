@@ -16,7 +16,7 @@ function detailsUrl(id, mediaType, apiKey) {
 
 function normalizeDetails(raw, mediaType) {
   if (mediaType !== "tv") return raw;
-  const creator = (raw.created_by || [])[0];
+  const creators = (raw.created_by || []).map((c) => c.name).filter(Boolean).slice(0, 2).join(", ");
   const crew = raw.credits?.crew || [];
   return {
     ...raw,
@@ -26,8 +26,8 @@ function normalizeDetails(raw, mediaType) {
     imdb_id: raw.external_ids?.imdb_id || null,
     credits: {
       ...(raw.credits || {}),
-      // Pas de « réalisateur » pour une série : on met le créateur à la place.
-      crew: creator ? [{ job: "Director", name: creator.name }, ...crew] : crew,
+      // Pas de « réalisateur » pour une série : on met le ou les créateurs à la place.
+      crew: creators ? [{ job: "Director", name: creators }, ...crew] : crew,
     },
   };
 }
