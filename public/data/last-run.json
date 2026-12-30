@@ -1,10 +1,15 @@
 {
-  "startedAt": "2026-12-29T11:03:48.482Z",
-  "finishedAt": "2026-12-29T11:05:31.257Z",
-  "trigger": "automatique (nuit)",
-  "status": "success",
-  "moviesChecked": 218,
-  "unmatchedCount": 0,
-  "newlyAvailableCount": 0,
-  "errors": []
+  "startedAt": "2026-12-30T07:06:17.598Z",
+  "finishedAt": "2026-12-30T07:07:52.494Z",
+  "trigger": "push sur movies.json",
+  "status": "error",
+  "moviesChecked": 219,
+  "unmatchedCount": 1,
+  "newlyAvailableCount": 1,
+  "errors": [
+    {
+      "title": "Milk & Serial",
+      "message": "TMDB a répondu 404 pour le film 1891311"
+    }
+  ]
 }
