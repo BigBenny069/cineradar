@@ -5707,55 +5707,6 @@
     "lastChecked": "2026-12-30T10:50:25.344Z"
   },
   {
-    "tmdbId": 1437396,
-    "title": "Your Mother Your Mother Your Mother",
-    "year": "2026",
-    "director": "Bassam Tariq",
-    "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
-    "synopsis": "À Houston, Latif, tueur à gages musulman et père de trois enfants, perd brutalement sa femme. Lorsque son nouveau-né refuse le lait maternisé, il se lance à la recherche d'Une nourrice, une démarche qui le conduit sur la piste d’un ex-militaire devenu prédicateur radical à la tête d’une milice d’extrême droite. Tandis que son ancien employeur tente de le ramener dans le milieu, Latif est entraîné dans un conflit qui menace sa famille autant que ses convictions.",
-    "genres": [
-      "Crime",
-      "Thriller",
-      "Drame"
-    ],
-    "cast": [
-      "Mahershala Ali",
-      "John Cho",
-      "Giancarlo Esposito",
-      "Abubakr Ali",
-      "Laith Nakli"
-    ],
-    "tmdbRating": 6.503,
-    "tmdbVotes": 178,
-    "letterboxdRating": 3.82,
-    "letterboxdVotes": 149480,
-    "imdbId": "tt35856037",
-    "letterboxdUrl": "https://letterboxd.com/film/your-mother-your-mother-your-mother/",
-    "providers": {
-      "abonnement": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads"
-      ],
-      "vod": []
-    },
-    "availableSince": "2026-12-30T10:50:25.629Z",
-    "wantedBy": null,
-    "addedAt": "2026-10-23T13:30:00.867Z",
-    "updatedAt": "2026-10-23T13:30:00.867Z",
-    "lastChecked": "2026-12-30T10:50:25.757Z",
-    "wm": {
-      "status": "mismatch",
-      "families": [
-        "prime"
-      ],
-      "missing": [
-        "prime"
-      ],
-      "id": 1951891,
-      "checkedAt": "2026-12-30T10:51:01.791Z"
-    }
-  },
-  {
     "tmdbId": 9874,
     "title": "Cobra",
     "year": "1986",
