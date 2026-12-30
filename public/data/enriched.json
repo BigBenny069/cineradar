@@ -9323,5 +9323,42 @@
     "addedAt": "2026-12-30T07:40:45.868Z",
     "updatedAt": "2026-12-30T07:40:45.868Z",
     "lastChecked": "2026-12-30T07:40:48.053Z"
+  },
+  {
+    "tmdbId": 281,
+    "title": "Strange Days",
+    "year": "1995",
+    "director": "Kathryn Bigelow",
+    "poster": "https://image.tmdb.org/t/p/w500/tI9ikzf6VOhgArBnF2lPcOUOB9Y.jpg",
+    "synopsis": "Los Angeles 1999. Lenny Nero, flic déchu, mi-dandy, mi-gangster, s'est reconverti dans le trafic de vidéos très perfectionnées qui permettent de revivre n'importe quelle situation par procuration. Un jour, il découvre une vidéo révélant l'identité des meurtriers d'un leader noir.",
+    "genres": [
+      "Science-Fiction",
+      "Thriller"
+    ],
+    "cast": [
+      "Ralph Fiennes",
+      "Angela Bassett",
+      "Juliette Lewis",
+      "Tom Sizemore",
+      "Michael Wincott"
+    ],
+    "tmdbRating": 7,
+    "tmdbVotes": 1673,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0114558",
+    "letterboxdUrl": "https://letterboxd.com/film/strange-days/",
+    "providers": {
+      "abonnement": [],
+      "vod": [
+        "Sooner",
+        "Molotov TV"
+      ]
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-30T07:42:16.715Z",
+    "updatedAt": "2026-12-30T07:42:16.715Z",
+    "lastChecked": "2026-12-30T07:42:19.296Z"
   }
 ]
