@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { normalizeText, toPosterSize, getPlatformSearchUrl, mapToCinemaisonPlatform, formatRelativeDate, getInitialView, looksLikeLetterboxdLink, pickBestTmdbMatch, filterMoviesByTitle, describeLetterboxdSource, applyPendingChanges, getWatchmodeBadge, describeWatchmodeMismatch, isReportedUnavailable, splitHomeSections, getProviderLogoUrl, isMediathequeOnly, MEDIATHEQUE_PLATFORM } from "./App.jsx";
+import { normalizeText, toPosterSize, getPlatformSearchUrl, mapToCinemaisonPlatform, formatRelativeDate, getInitialView, looksLikeLetterboxdLink, pickBestTmdbMatch, filterMoviesByTitle, describeLetterboxdSource, applyPendingChanges, getWatchmodeBadge, describeWatchmodeMismatch, isReportedUnavailable, splitHomeSections, getProviderLogoUrl, isMediathequeOnly, MEDIATHEQUE_PLATFORM, formatMovieLine } from "./App.jsx";
 
 describe("normalizeText", () => {
   it("retire les accents, met en minuscule, retire les espaces superflus", () => {
@@ -353,5 +353,16 @@ describe("getProviderLogoUrl", () => {
     expect(getProviderLogoUrl(undefined, "Netflix")).toBeNull();
     expect(getProviderLogoUrl({ X: "https://evil.example/x.png" }, "X")).toBeNull();
     expect(getProviderLogoUrl({ X: 42 }, "X")).toBeNull();
+  });
+});
+
+describe("formatMovieLine", () => {
+  it("film : année · réalisateur", () => {
+    expect(formatMovieLine({ year: "1984", director: "Sergio Leone" })).toBe("1984 · Sergio Leone");
+  });
+  it("série : année · Série · saisons · créateur", () => {
+    expect(formatMovieLine({ mediaType: "tv", year: "1991", seasons: 4, director: "Michael Jacobs" })).toBe("1991 · Série · 4 saisons · Michael Jacobs");
+    expect(formatMovieLine({ mediaType: "tv", year: "1991", seasons: 1, director: "X" })).toBe("1991 · Série · 1 saison · X");
+    expect(formatMovieLine({ mediaType: "tv", year: "1991", director: "" })).toBe("1991 · Série");
   });
 });

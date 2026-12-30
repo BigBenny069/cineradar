@@ -1,3 +1,4 @@
+import { mediaTypeOf, detailsUrl, normalizeDetails } from "./_shared/tmdb-details.cjs";
 import { checkRateLimit, recordFailedAttempt, recordSuccess, getClientIdentifier } from "./_shared/rateLimiter.cjs";
 
 import { normalize, DEFAULT_ENABLED, createIsMySubscription } from "./_shared/subscriptions.cjs";
@@ -118,12 +119,23 @@ export default async function handler(req, res) {
   const token = process.env.GITHUB_TOKEN;
 
   try {
-    const detailsUrl = `https://api.themoviedb.org/3/movie/${tmdbId}?api_key=${apiKey}&language=fr-FR&append_to_response=credits,watch/providers`;
-    const detailsRes = await fetch(detailsUrl);
+    const enrichedUrl = `https://api.github.com/repos/${repo}/contents/public/data/enriched.json`;
+    const { content: enrichedList, sha: enrichedSha } = await githubGet(enrichedUrl, token);
+    const list = enrichedList || [];
+    const existingIndex = list.findIndex((m) => String(m.tmdbId) === String(tmdbId));
+    const existing = existingIndex >= 0 ? list[existingIndex] : null;
+    if (!existing) {
+      return res.status(404).json({ error: "Cette fiche n'existe pas dans enriched.json" });
+    }
+
+    // Film ou série : la fiche existante le dit (les numéros TMDB des films et
+    // des séries sont deux listes séparées).
+    const mediaType = mediaTypeOf(existing);
+    const detailsRes = await fetch(detailsUrl(tmdbId, mediaType, apiKey));
     if (!detailsRes.ok) {
       return res.status(500).json({ error: `TMDB a répondu ${detailsRes.status}` });
     }
-    const details = await detailsRes.json();
+    const details = normalizeDetails(await detailsRes.json(), mediaType);
 
     const settingsUrl = `https://api.github.com/repos/${repo}/contents/data/settings.json`;
     let enabledKeys = DEFAULT_ENABLED;
@@ -148,15 +160,6 @@ export default async function handler(req, res) {
     const cast = (details.credits?.cast || []).slice(0, 5).map((c) => c.name);
     const posterUrl = details.poster_path ? `https://image.tmdb.org/t/p/w500${details.poster_path}` : null;
 
-    const enrichedUrl = `https://api.github.com/repos/${repo}/contents/public/data/enriched.json`;
-    const { content: enrichedList, sha: enrichedSha } = await githubGet(enrichedUrl, token);
-    const list = enrichedList || [];
-    const existingIndex = list.findIndex((m) => String(m.tmdbId) === String(tmdbId));
-    const existing = existingIndex >= 0 ? list[existingIndex] : null;
-    if (!existing) {
-      return res.status(404).json({ error: "Cette fiche n'existe pas dans enriched.json" });
-    }
-
     // On préserve la disponibilité connue si elle existait déjà et reste
     // valable, sinon on marque une nouvelle disponibilité à partir de
     // maintenant — même logique que le robot.
@@ -164,6 +167,7 @@ export default async function handler(req, res) {
 
     const updatedEntry = {
       ...existing,
+      ...(mediaType === "tv" ? { seasons: details.number_of_seasons || existing.seasons || null } : {}),
       title: details.title,
       year: details.release_date?.slice(0, 4) || existing.year,
       director: director?.name || existing.director,

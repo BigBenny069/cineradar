@@ -10,6 +10,7 @@ const { applyReportEvaluation } = require("../api/_shared/reports.cjs");
 const { savePending, loadPending, clearPending } = require("../api/_shared/pending-notification.cjs");
 const { checkMediatheque, PLATFORM_NAME: MN_PLATFORM } = require("../api/_shared/mediatheque.cjs");
 const { lookupLetterboxd, isUnresolvedLink } = require("../api/_shared/letterboxd-titles.cjs");
+const { mediaTypeOf, detailsUrl, normalizeDetails } = require("../api/_shared/tmdb-details.cjs");
 const { collectProviderLogos, sortedLogoMap } = require("../api/_shared/provider-logos.cjs");
 
 function loadSettings() {
@@ -409,13 +410,12 @@ async function collectLetterboxdTitles(details, movie) {
   return [...new Set(titles.filter(Boolean))].slice(0, 4);
 }
 
-async function getDetails(id) {
-  const url = `${BASE}/movie/${id}?api_key=${API_KEY}&language=fr-FR&append_to_response=credits,watch/providers`;
-  const res = await fetch(url);
+async function getDetails(id, mediaType = "movie") {
+  const res = await fetch(detailsUrl(id, mediaType, API_KEY));
   if (!res.ok) {
-    throw new Error(`TMDB a répondu ${res.status} pour le film ${id}`);
+    throw new Error(`TMDB a répondu ${res.status} pour ${mediaType === "tv" ? "la série" : "le film"} ${id}`);
   }
-  return res.json();
+  return normalizeDetails(await res.json(), mediaType);
 }
 
 function splitProviders(fr) {
@@ -698,7 +698,8 @@ async function main() {
       });
       continue;
     }
-    const details = await getDetails(found.id);
+    const mediaType = mediaTypeOf(movie);
+    const details = await getDetails(found.id, mediaType);
 
     // Mémorise le tmdbId dès la première synchronisation (pas seulement à
     // l'édition) : ça fiabilise tout futur matching (édition, suppression)
@@ -730,7 +731,7 @@ async function main() {
     // de CinéRadar (voir api/_shared/mediatheque.cjs). Jamais bloquant, et en
     // cas d'échec on garde le résultat précédent.
     let mn = null;
-    if (MN_ENABLED) {
+    if (MN_ENABLED && mediaType === "movie") {
       const res = await checkMediatheque(
         { title: details.title, altTitle: movie.title, year: details.release_date?.slice(0, 4) || movie.year, director: director?.name || movie.director },
         previousMn[details.id],
@@ -824,6 +825,7 @@ async function main() {
       letterboxdUrl: movie.letterboxdUrl || null,
       providers,
       ...(mn ? { mn } : {}),
+      ...(mediaType === "tv" ? { mediaType: "tv", seasons: details.number_of_seasons || null } : {}),
       availableSince: availableSinceValue,
       wantedBy: movie.wantedBy || null,
       // "addedAt" ne change jamais après la création (contrairement à
@@ -879,7 +881,7 @@ async function main() {
   // Jamais bloquant : sans clé, en cas de quota atteint ou de panne, le
   // passage continue normalement et les anciens résultats sont conservés.
   try {
-    const wmStats = await applyWatchmodeChecks(output, loadPreviousWm(), {
+    const wmStats = await applyWatchmodeChecks(output.filter((e) => e.mediaType !== "tv"), loadPreviousWm(), {
       apiKey: process.env.WATCHMODE_API_KEY,
       log: console.log,
     });

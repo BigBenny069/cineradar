@@ -535,6 +535,15 @@ export const MEDIATHEQUE_PLATFORM = "Médiathèque numérique";
 
 // Film dont la SEULE plateforme d'abonnement est la Médiathèque numérique :
 // il va dans sa ligne dédiée et pas dans « Disponible ».
+// Ligne « année · réalisateur » ; pour une série : année · Série · saisons · créateur.
+export function formatMovieLine(movie) {
+  if (movie && movie.mediaType === "tv") {
+    const parts = [movie.year, movie.seasons ? `Série · ${movie.seasons} saison${movie.seasons > 1 ? "s" : ""}` : "Série", movie.director];
+    return parts.filter(Boolean).join(" · ");
+  }
+  return `${movie.year} · ${movie.director}`;
+}
+
 export function isMediathequeOnly(movie) {
   const ab = movie?.providers?.abonnement || [];
   return ab.length > 0 && ab.every((p) => p === MEDIATHEQUE_PLATFORM);
@@ -1734,7 +1743,7 @@ function MovieCard({ movie, onOpen }) {
           {movie.title}
         </div>
         <div style={{ fontFamily: F.mono, fontSize: 9, color: T.muted, marginTop: 3 }}>
-          {movie.year} · {movie.director}
+          {formatMovieLine(movie)}
         </div>
       </div>
     </button>
@@ -2114,7 +2123,7 @@ function DetailView({ movie, onBack, onEdit, onDeleted, onRemoved, onUpdated, on
               {movie.title}
             </div>
             <div style={{ fontFamily: F.mono, fontSize: 12, color: T.muted, marginTop: 6 }}>
-              {movie.year} · {movie.director}
+              {formatMovieLine(movie)}
             </div>
             <div style={{ display: "flex", gap: 8, marginTop: 12, flexWrap: "wrap" }}>
               {(movie.genres || []).map((g) => (
@@ -2227,7 +2236,7 @@ function DetailView({ movie, onBack, onEdit, onDeleted, onRemoved, onUpdated, on
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8 }}>
             <div style={{ padding: 12, background: T.surface, border: `${T.borderWidth}px solid ${T.line}`, borderRadius: T.radiusSm }}>
               <div style={{ fontFamily: F.mono, fontSize: 9, color: T.muted }}>
-                RÉALISATION
+                {movie.mediaType === "tv" ? "CRÉATION" : "RÉALISATION"}
               </div>
               <div style={{ fontFamily: F.mono, fontSize: 13, color: T.cream, marginTop: 4 }}>
                 {movie.director}
