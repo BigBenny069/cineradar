@@ -9348,5 +9348,49 @@
     "addedAt": "2026-12-31T12:29:24.658Z",
     "updatedAt": "2026-12-31T12:29:24.658Z",
     "lastChecked": "2026-12-31T21:24:30.866Z"
+  },
+  {
+    "tmdbId": 4256,
+    "title": "Scary Movie 3",
+    "year": "2003",
+    "director": "David Zucker",
+    "poster": "https://image.tmdb.org/t/p/w500/xKj6r2pmdBScuEWBDYOhZ3gh9zS.jpg",
+    "synopsis": "Pour Cindy, jeune et jolie reporter, le compte à rebours a déjà commencé. Parce qu'elle a visionné la cassette au pouvoir démoniaque, elle sait qu'il ne lui reste plus que sept jours à vivre. Si elle ne veut pas finir comme sa copine Brenda, elle doit absolument découvrir le secret de cette effroyable prophétie. Mais l'énigme est loin d'être simple et Cindy doit faire face à d'autres mystérieux phénomènes. Pourquoi les extraterrestres ont-ils laissé un étrange message géant dans le champ de Tom ?  Pourquoi le Président des États-Unis est-il en train de virer barge ?  Face aux épreuves, face aux stupéfiantes découvertes qui l'attendent, Cindy va devoir faire preuve de courage et résister au délire ambiant.",
+    "genres": [
+      "Comédie"
+    ],
+    "cast": [
+      "Anna Faris",
+      "Regina Hall",
+      "Simon Rex",
+      "Anthony Anderson",
+      "Charlie Sheen"
+    ],
+    "tmdbRating": 5.978,
+    "tmdbVotes": 4811,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0306047",
+    "letterboxdUrl": "https://letterboxd.com/film/scary-movie-3/",
+    "providers": {
+      "abonnement": [
+        "Netflix",
+        "Netflix Standard with Ads",
+        "Paramount Plus",
+        "Paramount+ Amazon Channel",
+        "Paramount Plus Premium"
+      ],
+      "vod": [
+        "Apple TV Store",
+        "Canal VOD",
+        "Amazon Video",
+        "Pathé Home"
+      ]
+    },
+    "availableSince": "2026-12-31T22:35:34.266Z",
+    "wantedBy": null,
+    "addedAt": "2026-12-31T22:35:32.238Z",
+    "updatedAt": "2026-12-31T22:35:32.238Z",
+    "lastChecked": "2026-12-31T22:35:34.266Z"
   }
 ]
