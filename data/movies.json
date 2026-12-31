@@ -1968,5 +1968,14 @@
     "addedAt": "2026-12-31T12:29:24.658Z",
     "updatedAt": "2026-12-31T12:29:24.658Z",
     "tmdbId": 11315
+  },
+  {
+    "title": "Scary Movie 3",
+    "year": 2003,
+    "director": "David Zucker",
+    "letterboxdUrl": "https://letterboxd.com/film/scary-movie-3/",
+    "addedAt": "2026-12-31T22:35:32.238Z",
+    "updatedAt": "2026-12-31T22:35:32.238Z",
+    "tmdbId": 4256
   }
 ]
