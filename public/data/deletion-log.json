@@ -1,12 +1,5 @@
 [
   {
-    "title": "Chérie, j'ai agrandi le bébé",
-    "year": 1992,
-    "tmdbId": 11158,
-    "reason": "manuel",
-    "deletedAt": "2026-08-31T12:04:13.157Z"
-  },
-  {
     "title": "1984",
     "year": 1984,
     "tmdbId": 9314,
@@ -703,5 +696,12 @@
     "tmdbId": 18311,
     "reason": "manuel",
     "deletedAt": "2026-12-30T17:31:18.926Z"
+  },
+  {
+    "title": "The Surrender",
+    "year": 2025,
+    "tmdbId": 1339206,
+    "reason": "manuel",
+    "deletedAt": "2026-12-31T18:46:06.618Z"
   }
 ]
