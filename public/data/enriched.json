@@ -9348,41 +9348,5 @@
     "addedAt": "2026-12-31T12:29:24.658Z",
     "updatedAt": "2026-12-31T12:29:24.658Z",
     "lastChecked": "2026-12-31T16:37:04.633Z"
-  },
-  {
-    "tmdbId": 1339206,
-    "title": "The Surrender",
-    "year": "2025",
-    "director": "Julia Max",
-    "poster": "https://image.tmdb.org/t/p/w500/t45V9B1kSvwVpupWie1t9e1YWXe.jpg",
-    "synopsis": "Une mère de famille engage un mystérieux étranger pour ramener son mari d'entre les morts. Le rituel de résurrection échappe à tout contrôle, la mère et sa fille doivent concilier leurs différences afin de rester en vie.",
-    "genres": [
-      "Drame",
-      "Horreur"
-    ],
-    "cast": [
-      "Kate Burton",
-      "Colby Minifie",
-      "Neil Sandilands",
-      "Vaughn Armstrong",
-      "Mia Ellis"
-    ],
-    "tmdbRating": 5.964,
-    "tmdbVotes": 84,
-    "letterboxdRating": 2.85,
-    "letterboxdVotes": 13718,
-    "imdbId": "tt33270263",
-    "letterboxdUrl": "https://letterboxd.com/film/the-surrender-2025/",
-    "providers": {
-      "abonnement": [
-        "Insomnia Amazon Channel"
-      ],
-      "vod": []
-    },
-    "availableSince": "2026-12-31T16:33:07.177Z",
-    "wantedBy": null,
-    "addedAt": "2026-12-31T16:33:04.638Z",
-    "updatedAt": "2026-12-31T16:33:04.638Z",
-    "lastChecked": "2026-12-31T16:37:04.979Z"
   }
 ]
