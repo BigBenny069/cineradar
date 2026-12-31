@@ -9327,5 +9327,40 @@
     "addedAt": "2026-12-30T20:15:22.000Z",
     "updatedAt": "2026-12-30T20:15:22.000Z",
     "lastChecked": "2026-12-31T10:46:29.291Z"
+  },
+  {
+    "tmdbId": 11315,
+    "title": "Dead or Alive",
+    "year": "1999",
+    "director": "Takashi Miike",
+    "poster": "https://image.tmdb.org/t/p/w500/6XQ6ccKAwYU1cU5RJWG3UP81gId.jpg",
+    "synopsis": "Jojima est un policier qui s'est fixé comme but de mettre fin aux activités du truand Ryuichi. Mais quand il voit que le seul moyen de sauver sa fille, atteinte d'une maladie mortelle, est de réclamer l'aide d'un caïd yakuza afin de payer l'opération, Jojima n'hésite pas et pactise avec l'ennemi.  De son côté, Ryuichi a également des problèmes familiaux : son petit frère, de retour des Etats-Unis où il était parti étudier, réalise soudainement que l'argent qui a financé sa formation provient d'actions criminelles. La tension et la rage vont aller crescendo...",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "cast": [
+      "Riki Takeuchi",
+      "Shō Aikawa",
+      "Renji Ishibashi",
+      "Shingo Tsurumi",
+      "Ren Ōsugi"
+    ],
+    "tmdbRating": 6.4,
+    "tmdbVotes": 186,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0221111",
+    "letterboxdUrl": "https://letterboxd.com/film/dead-or-alive/",
+    "providers": {
+      "abonnement": [],
+      "vod": []
+    },
+    "availableSince": null,
+    "wantedBy": null,
+    "addedAt": "2026-12-31T12:29:24.658Z",
+    "updatedAt": "2026-12-31T12:29:24.658Z",
+    "lastChecked": "2026-12-31T12:29:26.934Z"
   }
 ]
