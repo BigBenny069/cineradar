@@ -9487,5 +9487,51 @@
     "addedAt": "2027-01-01T09:44:13.108Z",
     "updatedAt": "2027-01-01T09:44:13.108Z",
     "lastChecked": "2027-01-01T09:44:15.516Z"
+  },
+  {
+    "tmdbId": 604079,
+    "title": "Marche ou crève",
+    "year": "2025",
+    "director": "Francis Lawrence",
+    "poster": "https://image.tmdb.org/t/p/w500/4KXidDT9Z8w23A4r0eoRwwDPYOD.jpg",
+    "synopsis": "Dans une Amérique totalitaire instaurée après une longue guerre fratricide, 50 jeunes hommes participent à une marche d'endurance de plus de 500 kilomètres, filmée et diffusée en direct. Les marcheurs ont l'obligation de conserver un rythme constant, avec interdiction formelle de s'arrêter. Après trois avertissements consécutifs, les contrevenants sont froidement abattus. Un seul en sortira vivant, avec une somme faramineuse et un prix de son choix. Habité par un motif secret, le jeune Raymond Garraty tente sa chance, nouant sur la route un fort lien d'amitié avec l'Afro-Américain Peter McVries.",
+    "genres": [
+      "Science-Fiction",
+      "Thriller",
+      "Horreur"
+    ],
+    "cast": [
+      "Cooper Hoffman",
+      "David Jonsson",
+      "Garrett Wareing",
+      "Ben Wang",
+      "Tut Nyuot"
+    ],
+    "tmdbRating": 6.821,
+    "tmdbVotes": 2296,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt10374610",
+    "letterboxdUrl": "https://letterboxd.com/film/marche-ou-creve/",
+    "providers": {
+      "abonnement": [
+        "Canal+"
+      ],
+      "vod": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max"
+      ]
+    },
+    "availableSince": "2027-01-01T09:44:41.741Z",
+    "wantedBy": null,
+    "addedAt": "2027-01-01T09:44:39.895Z",
+    "updatedAt": "2027-01-01T09:44:39.895Z",
+    "lastChecked": "2027-01-01T09:44:41.741Z"
   }
 ]
