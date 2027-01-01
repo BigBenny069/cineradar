@@ -1,12 +1,5 @@
 [
   {
-    "title": "2001 : L'Odyssée de l'espace",
-    "year": 1968,
-    "tmdbId": 62,
-    "reason": "manuel",
-    "deletedAt": "2026-08-31T12:05:40.455Z"
-  },
-  {
     "title": "58 minutes pour vivre",
     "year": 1990,
     "tmdbId": 1573,
@@ -703,5 +696,12 @@
     "tmdbId": 4256,
     "reason": "cinemaison",
     "deletedAt": "2026-12-31T22:38:08.687Z"
+  },
+  {
+    "title": "Truman Capote",
+    "year": 2005,
+    "tmdbId": 398,
+    "reason": "manuel",
+    "deletedAt": "2027-01-01T15:21:01.495Z"
   }
 ]
