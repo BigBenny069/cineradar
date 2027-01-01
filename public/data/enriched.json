@@ -9575,5 +9575,51 @@
     "addedAt": "2027-01-01T09:45:10.402Z",
     "updatedAt": "2027-01-01T09:45:10.402Z",
     "lastChecked": "2027-01-01T09:45:12.316Z"
+  },
+  {
+    "tmdbId": 13741,
+    "title": "Seuls Two",
+    "year": "2008",
+    "director": "Ramzy Bedia",
+    "poster": "https://image.tmdb.org/t/p/w500/rTHbpk0oMY3ayHxaqwkssGlUbzR.jpg",
+    "synopsis": "Gervais, policier à Paris, maladroit et entêté, est la risée de son commissariat. Depuis des années, il file sans relâche, un esthète de la cambriole, drôle et narquois, Curtis qui, chaque fois, lui échappe et le ridiculise. Un beau matin, après une course poursuite manquée, Gervais se réveille dans une capitale vidée de tous ses habitants. Tous ? Pas tout à fait. Un second individu fonce dans les rues désertes au volant d'une Formule 1 : Curtis ! Voilà nos deux héros seuls au monde, peut-être l'occasion d'enterrer la hache de guerre et de profiter de la situation... Mais ce serait sans compter sur la droiture de Gervais et surtout sur son obstination. Pour lui, la place de Curtis est en prison et rien ne saurait le faire dévier de sa mission...",
+    "genres": [
+      "Comédie"
+    ],
+    "cast": [
+      "Ramzy Bedia",
+      "Éric Judor",
+      "Benoît Magimel",
+      "Kristin Scott Thomas",
+      "Élodie Bouchez"
+    ],
+    "tmdbRating": 5.116,
+    "tmdbVotes": 352,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt1077097",
+    "letterboxdUrl": "https://letterboxd.com/film/2-alone-in-paris/",
+    "providers": {
+      "abonnement": [
+        "Paramount Plus",
+        "Paramount+ Amazon Channel",
+        "Paramount Plus Premium"
+      ],
+      "vod": [
+        "Apple TV Store",
+        "Orange VOD",
+        "Rakuten TV",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "VIVA by videofutur",
+        "Premiere Max"
+      ]
+    },
+    "availableSince": "2027-01-01T09:45:38.286Z",
+    "wantedBy": null,
+    "addedAt": "2027-01-01T09:45:36.366Z",
+    "updatedAt": "2027-01-01T09:45:36.366Z",
+    "lastChecked": "2027-01-01T09:45:38.286Z"
   }
 ]
