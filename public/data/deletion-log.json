@@ -1,12 +1,5 @@
 [
   {
-    "title": "Akira",
-    "year": 1988,
-    "tmdbId": 149,
-    "reason": "manuel",
-    "deletedAt": "2026-08-31T12:07:02.314Z"
-  },
-  {
     "title": "Ghost in the Shell",
     "year": 1995,
     "tmdbId": 9323,
@@ -703,5 +696,12 @@
     "tmdbId": 36095,
     "reason": "manuel",
     "deletedAt": "2027-01-01T22:36:07.229Z"
+  },
+  {
+    "title": "Kaïro",
+    "year": 2001,
+    "tmdbId": 27324,
+    "reason": "manuel",
+    "deletedAt": "2027-01-01T22:36:19.797Z"
   }
 ]
