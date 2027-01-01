@@ -1,12 +1,5 @@
 [
   {
-    "title": "58 minutes pour vivre",
-    "year": 1990,
-    "tmdbId": 1573,
-    "reason": "manuel",
-    "deletedAt": "2026-08-31T12:06:04.591Z"
-  },
-  {
     "title": "Akira",
     "year": 1988,
     "tmdbId": 149,
@@ -703,5 +696,12 @@
     "tmdbId": 398,
     "reason": "manuel",
     "deletedAt": "2027-01-01T15:21:01.495Z"
+  },
+  {
+    "title": "Cure",
+    "year": 1997,
+    "tmdbId": 36095,
+    "reason": "manuel",
+    "deletedAt": "2027-01-01T22:36:07.229Z"
   }
 ]
