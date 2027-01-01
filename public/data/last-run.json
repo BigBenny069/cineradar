@@ -1,7 +1,7 @@
 {
-  "startedAt": "2027-01-01T09:52:44.790Z",
-  "finishedAt": "2027-01-01T09:54:22.973Z",
-  "trigger": "push sur movies.json",
+  "startedAt": "2027-01-01T10:57:46.361Z",
+  "finishedAt": "2027-01-01T10:59:32.077Z",
+  "trigger": "automatique",
   "status": "error",
   "moviesChecked": 230,
   "unmatchedCount": 1,
