@@ -9774,5 +9774,51 @@
       "id": 1438702,
       "checkedAt": "2027-01-01T09:50:32.362Z"
     }
+  },
+  {
+    "tmdbId": 11595,
+    "title": "48 heures de plus",
+    "year": "1990",
+    "director": "Walter Hill",
+    "poster": "https://image.tmdb.org/t/p/w500/25fqd9IXlGgco8Yy7Lv7WQuiWPJ.jpg",
+    "synopsis": "Tout va mal pour nos deux héros. S’il ne veut pas finir en prison, Jack le flic, doit trouver rapidement le dangereux malfrat Iceman. Quant à Reggie, le voyou, il finit un séjour derrière les barreaux. Et Iceman a mis sa tête à prix. Pour preuve, l’autobus qui l’éloigne du pénitencier est attaqué et fait dix‐sept tonneaux avant de s’arrêter. A contrecoeur, Reggie s’allie à Jack pour 48 heures de plus…",
+    "genres": [
+      "Action",
+      "Comédie",
+      "Crime"
+    ],
+    "cast": [
+      "Eddie Murphy",
+      "Nick Nolte",
+      "Brion James",
+      "Kevin Tighe",
+      "Ed O'Ross"
+    ],
+    "tmdbRating": 5.987,
+    "tmdbVotes": 1077,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0099044",
+    "letterboxdUrl": "https://letterboxd.com/film/another-48-hrs/",
+    "providers": {
+      "abonnement": [
+        "Paramount Plus",
+        "Paramount+ Amazon Channel",
+        "Paramount Plus Premium"
+      ],
+      "vod": [
+        "Apple TV Store",
+        "YouTube",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "Pathé Home"
+      ]
+    },
+    "availableSince": "2027-01-01T11:56:03.801Z",
+    "wantedBy": null,
+    "addedAt": "2027-01-01T11:56:01.343Z",
+    "updatedAt": "2027-01-01T11:56:01.343Z",
+    "lastChecked": "2027-01-01T11:56:03.801Z"
   }
 ]
