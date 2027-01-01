@@ -3030,45 +3030,6 @@
     "lastChecked": "2027-01-01T21:41:48.735Z"
   },
   {
-    "tmdbId": 27324,
-    "title": "Kaïro",
-    "year": "2001",
-    "director": "Kiyoshi Kurosawa",
-    "poster": "https://image.tmdb.org/t/p/w500/lnl8PKUWSXUHTMw17IPMeyk3xnL.jpg",
-    "synopsis": "Taguchi, un jeune informaticien, est retrouvé pendu dans son appartement. Sous le choc, ses collègues cherchent à en savoir plus sur ce suicide inexplicable.La victime a laissé un mystérieux message contenu dans une simple disquette. De toute évidence, celle-ci recèle un virus qui contamine ses utilisateurs et a de graves répercussions sur leur comportement.A Tokyo, l'inquiétude grandit au fur et à mesure que le virus se propage à travers les réseaux informatiques. Des petits groupes de jeunes gens tentent de résister, tandis que les disparitions se multiplient.",
-    "genres": [
-      "Horreur",
-      "Thriller",
-      "Mystère"
-    ],
-    "cast": [
-      "加藤晴彦",
-      "Kumiko Aso",
-      "Koyuki",
-      "有坂来瞳",
-      "松尾政寿"
-    ],
-    "tmdbRating": 6.703,
-    "tmdbVotes": 790,
-    "letterboxdRating": 3.69,
-    "letterboxdVotes": 205749,
-    "imdbId": "tt0286751",
-    "letterboxdUrl": "https://letterboxd.com/film/pulse-2001/",
-    "providers": {
-      "abonnement": [
-        "Shadowz Amazon Channel"
-      ],
-      "vod": [
-        "TF1+"
-      ]
-    },
-    "availableSince": "2027-01-01T15:24:14.555Z",
-    "wantedBy": null,
-    "addedAt": "2026-09-14T06:49:32.953Z",
-    "updatedAt": "2026-09-14T06:49:32.953Z",
-    "lastChecked": "2027-01-01T21:41:49.214Z"
-  },
-  {
     "tmdbId": 47620,
     "title": "Poison",
     "year": "1991",
