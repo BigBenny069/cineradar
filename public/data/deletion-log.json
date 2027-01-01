@@ -1,12 +1,5 @@
 [
   {
-    "title": "Johnny Mnemonic",
-    "year": 1995,
-    "tmdbId": 9886,
-    "reason": "manuel",
-    "deletedAt": "2026-08-31T12:21:21.382Z"
-  },
-  {
     "title": "L'Arme fatale 2",
     "year": 1989,
     "tmdbId": 942,
@@ -703,5 +696,12 @@
     "tmdbId": 1621,
     "reason": "manuel",
     "deletedAt": "2027-01-01T22:38:19.118Z"
+  },
+  {
+    "title": "The Cycle",
+    "year": 2026,
+    "tmdbId": 1290418,
+    "reason": "manuel",
+    "deletedAt": "2027-01-01T22:41:35.515Z"
   }
 ]
