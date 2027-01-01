@@ -9395,5 +9395,55 @@
     "addedAt": "2027-01-01T09:42:54.558Z",
     "updatedAt": "2027-01-01T09:42:54.558Z",
     "lastChecked": "2027-01-01T09:42:56.999Z"
+  },
+  {
+    "tmdbId": 68734,
+    "title": "Argo",
+    "year": "2012",
+    "director": "Ben Affleck",
+    "poster": "https://image.tmdb.org/t/p/w500/rFbaGeSB6Vbf0L0hbCn4FopCgQ9.jpg",
+    "synopsis": "Le 4 novembre 1979, au summum de la révolution iranienne, des militants envahissent l’ambassade américaine de Téhéran, et prennent cinquante-deux Américains en otage. Mais au milieu du chaos, six Américains réussissent à s’échapper et à se réfugier au domicile de l’ambassadeur canadien. Sachant qu’ils seront inévitablement découverts et probablement tués, un spécialiste de \"l’exfiltration\" de la CIA du nom de Tony Mendez monte un plan risqué visant à les faire sortir du pays. Un plan si incroyable qu’il ne pourrait exister qu’au cinéma.",
+    "genres": [
+      "Drame",
+      "Thriller"
+    ],
+    "cast": [
+      "Ben Affleck",
+      "Bryan Cranston",
+      "Alan Arkin",
+      "John Goodman",
+      "Victor Garber"
+    ],
+    "tmdbRating": 7.282,
+    "tmdbVotes": 9465,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt1024648",
+    "letterboxdUrl": "https://letterboxd.com/film/argo/",
+    "providers": {
+      "abonnement": [
+        "Canal+",
+        "Cine+ OCS Amazon Channel "
+      ],
+      "vod": [
+        "Molotov TV",
+        "SFR Play",
+        "Apple TV Store",
+        "Orange VOD",
+        "Rakuten TV",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max",
+        "ARTE VOD"
+      ]
+    },
+    "availableSince": "2027-01-01T09:43:44.706Z",
+    "wantedBy": null,
+    "addedAt": "2027-01-01T09:43:42.602Z",
+    "updatedAt": "2027-01-01T09:43:42.602Z",
+    "lastChecked": "2027-01-01T09:43:44.706Z"
   }
 ]
