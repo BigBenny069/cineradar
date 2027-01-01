@@ -9348,5 +9348,52 @@
     "addedAt": "2026-12-31T12:29:24.658Z",
     "updatedAt": "2026-12-31T12:29:24.658Z",
     "lastChecked": "2026-12-31T22:44:19.722Z"
+  },
+  {
+    "tmdbId": 8764,
+    "title": "Top Secret !",
+    "year": "1984",
+    "director": "Jim Abrahams",
+    "poster": "https://image.tmdb.org/t/p/w500/lWkrc7Nckxd3Ny33LlRUifgKAt.jpg",
+    "synopsis": "Nick Rivers, une star américaine du rock and roll, participe à Berlin-Est à un festival culturel international. Ce rassemblement est en fait l’instrument d’un complot fomenté par un groupe de néo-nazis nostalgiques. Nick participe, à sa façon, à la résistance qui s’organise.",
+    "genres": [
+      "Comédie"
+    ],
+    "cast": [
+      "Val Kilmer",
+      "Lucy Gutteridge",
+      "Peter Cushing",
+      "Jeremy Kemp",
+      "Christopher Villiers"
+    ],
+    "tmdbRating": 7.103,
+    "tmdbVotes": 1545,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0088286",
+    "letterboxdUrl": "https://letterboxd.com/film/top-secret/",
+    "providers": {
+      "abonnement": [
+        "Paramount Plus",
+        "Paramount+ Amazon Channel",
+        "Paramount Plus Premium"
+      ],
+      "vod": [
+        "Apple TV Store",
+        "YouTube",
+        "Rakuten TV",
+        "Canal VOD",
+        "Amazon Video",
+        "Pathé Home",
+        "VIVA by videofutur",
+        "Premiere Max",
+        "Sooner"
+      ]
+    },
+    "availableSince": "2027-01-01T09:42:56.999Z",
+    "wantedBy": null,
+    "addedAt": "2027-01-01T09:42:54.558Z",
+    "updatedAt": "2027-01-01T09:42:54.558Z",
+    "lastChecked": "2027-01-01T09:42:56.999Z"
   }
 ]
