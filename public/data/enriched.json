@@ -9621,5 +9621,50 @@
     "addedAt": "2027-01-01T09:45:36.366Z",
     "updatedAt": "2027-01-01T09:45:36.366Z",
     "lastChecked": "2027-01-01T09:45:38.286Z"
+  },
+  {
+    "tmdbId": 8452,
+    "title": "À l'aube du 6ème jour",
+    "year": "2000",
+    "director": "Roger Spottiswoode",
+    "poster": "https://image.tmdb.org/t/p/w500/x3hcz2j0MbxekZ3zQEtYk1xFBma.jpg",
+    "synopsis": "À l'heure où la génétique a fait d'énormes progrès, éradiquant les maladies et mettant fin aux famines, le pilote d'hélicoptère Adam Gibson est quelque peu perplexe quant à l'évolution du monde. Il l'est encore plus quand il découvre chez lui son clone en train de fêter son anniversaire avec sa famille…",
+    "genres": [
+      "Action",
+      "Mystère",
+      "Science-Fiction",
+      "Thriller"
+    ],
+    "cast": [
+      "Arnold Schwarzenegger",
+      "Michael Rapaport",
+      "Tony Goldwyn",
+      "Michael Rooker",
+      "Robert Duvall"
+    ],
+    "tmdbRating": 6.018,
+    "tmdbVotes": 2454,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0216216",
+    "letterboxdUrl": "https://letterboxd.com/film/the-6th-day/",
+    "providers": {
+      "abonnement": [
+        "HBO Max",
+        "HBO Max Amazon Channel"
+      ],
+      "vod": [
+        "Apple TV Store",
+        "YouTube",
+        "Rakuten TV",
+        "Sooner",
+        "Amazon Video"
+      ]
+    },
+    "availableSince": "2027-01-01T09:46:07.515Z",
+    "wantedBy": null,
+    "addedAt": "2027-01-01T09:46:05.623Z",
+    "updatedAt": "2027-01-01T09:46:05.623Z",
+    "lastChecked": "2027-01-01T09:46:07.515Z"
   }
 ]
