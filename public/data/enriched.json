@@ -9666,5 +9666,54 @@
     "addedAt": "2027-01-01T09:46:05.623Z",
     "updatedAt": "2027-01-01T09:46:05.623Z",
     "lastChecked": "2027-01-01T09:46:07.515Z"
+  },
+  {
+    "tmdbId": 1621,
+    "title": "Un fauteuil pour deux",
+    "year": "1983",
+    "director": "John Landis",
+    "poster": "https://image.tmdb.org/t/p/w500/kU21ARWABQqoY2a5VRwDxVusT9G.jpg",
+    "synopsis": "D'un côté, Louis Winthorpe III, un jeune directeur, est chargé des investissements chez Duke & Duke, une puissante banque de Philadelphie. De l'autre, Billy Ray Valentine est un noir combinard mais fauché. Tous deux vont faire l'objet d'un pari insensé, passé entre les patrons de Louis.",
+    "genres": [
+      "Comédie"
+    ],
+    "cast": [
+      "Dan Aykroyd",
+      "Eddie Murphy",
+      "Ralph Bellamy",
+      "Don Ameche",
+      "Denholm Elliott"
+    ],
+    "tmdbRating": 7.239,
+    "tmdbVotes": 3931,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0086465",
+    "letterboxdUrl": "https://letterboxd.com/film/trading-places/",
+    "providers": {
+      "abonnement": [
+        "Canal+",
+        "Cine+ OCS Amazon Channel ",
+        "Paramount Plus",
+        "Paramount+ Amazon Channel",
+        "Paramount Plus Premium"
+      ],
+      "vod": [
+        "Molotov TV",
+        "SFR Play",
+        "Apple TV Store",
+        "Orange VOD",
+        "Canal VOD",
+        "Amazon Video",
+        "Pathé Home",
+        "LaCinetek",
+        "Sooner"
+      ]
+    },
+    "availableSince": "2027-01-01T09:47:06.002Z",
+    "wantedBy": null,
+    "addedAt": "2027-01-01T09:47:04.028Z",
+    "updatedAt": "2027-01-01T09:47:04.028Z",
+    "lastChecked": "2027-01-01T09:47:06.002Z"
   }
 ]
