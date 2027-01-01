@@ -1,12 +1,5 @@
 [
   {
-    "title": "Ghost in the Shell",
-    "year": 1995,
-    "tmdbId": 9323,
-    "reason": "manuel",
-    "deletedAt": "2026-08-31T12:08:14.728Z"
-  },
-  {
     "title": "Interstellar",
     "year": 2014,
     "tmdbId": 157336,
@@ -703,5 +696,12 @@
     "tmdbId": 27324,
     "reason": "manuel",
     "deletedAt": "2027-01-01T22:36:19.797Z"
+  },
+  {
+    "title": "48 heures de plus",
+    "year": 1990,
+    "tmdbId": 11595,
+    "reason": "manuel",
+    "deletedAt": "2027-01-01T22:36:32.280Z"
   }
 ]
