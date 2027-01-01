@@ -9533,5 +9533,47 @@
     "addedAt": "2027-01-01T09:44:39.895Z",
     "updatedAt": "2027-01-01T09:44:39.895Z",
     "lastChecked": "2027-01-01T09:44:41.741Z"
+  },
+  {
+    "tmdbId": 10283,
+    "title": "Vendredi 13, chapitre 8 : L'Ultime Retour",
+    "year": "1989",
+    "director": "Rob Hedden",
+    "poster": "https://image.tmdb.org/t/p/w500/wUgGVdod8qRshQNPptBbisWgezH.jpg",
+    "synopsis": "Jason repose dans les eaux de Crystal Lake, mais deux adolescents, en jetant l'ancre de leur bateau, heurtent un câble électrique qui le ramène à la vie. Le carnage peut alors reprendre de plus belle… jusqu'à New York !",
+    "genres": [
+      "Horreur"
+    ],
+    "cast": [
+      "Jensen Daggett",
+      "Scott Reeves",
+      "Barbara Bingham",
+      "Peter Mark Richman",
+      "Martin Cummins"
+    ],
+    "tmdbRating": 4.948,
+    "tmdbVotes": 1322,
+    "letterboxdRating": null,
+    "letterboxdVotes": null,
+    "imdbId": "tt0097388",
+    "letterboxdUrl": "https://letterboxd.com/film/friday-the-13th-part-viii-jason-takes-manhattan/",
+    "providers": {
+      "abonnement": [
+        "Paramount Plus",
+        "Paramount+ Amazon Channel",
+        "Paramount Plus Premium"
+      ],
+      "vod": [
+        "Apple TV Store",
+        "Canal VOD",
+        "Sooner",
+        "Amazon Video"
+      ]
+    },
+    "availableSince": "2027-01-01T09:45:12.316Z",
+    "wantedBy": null,
+    "addedAt": "2027-01-01T09:45:10.402Z",
+    "updatedAt": "2027-01-01T09:45:10.402Z",
+    "lastChecked": "2027-01-01T09:45:12.316Z"
   }
 ]
